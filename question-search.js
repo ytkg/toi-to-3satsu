@@ -1,4 +1,5 @@
 const search = document.querySelector('#question-search');
+const clear = document.getElementById(search.id + '-clear');
 const status = document.querySelector('#question-search-status');
 const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ja')
   .replace(/[ぁ-ゖ]/g, letter => String.fromCharCode(letter.charCodeAt(0) + 0x60)).replace(/\s/g, '');
@@ -12,6 +13,7 @@ const total = themes.reduce((sum, group) => sum + group.questions.length, 0);
 status.textContent = `全${total}問`;
 search.closest('.question-search').hidden = false;
 search.addEventListener('input', () => {
+  if (clear) clear.hidden = !search.value;
   const term = normalize(search.value);
   if (term && !previous) previous = themes.map(({ theme }) => theme.open);
   let visible = 0;
@@ -43,3 +45,9 @@ function showQuestion() {
 }
 window.addEventListener('hashchange', showQuestion);
 showQuestion();
+
+clear?.addEventListener('click', () => {
+  search.value = '';
+  search.dispatchEvent(new Event('input'));
+  search.focus();
+});

@@ -2,7 +2,7 @@
 
 ひとつの問いを、違う三冊で読む。小さな本棚です。
 
-依存なしの静的サイト。GitHub Pages から公開します。ローカルでは `python3 -m http.server 8080` を起動し、`http://localhost:8080` を開いて確認します。
+Reactで静的HTMLを生成し、GitHub Pagesから公開します。日本語の書籍検索と問い検索は小さな既存スクリプトを使い、本文やリンクはJavaScriptなしで利用できます。検索欄と本詳細の操作部品はHeadless UI、見た目は既存CSSです。
 
 広告・アフィリエイトはありません。紹介文は選書の視点を記し、未読や試し読みを読了として書きません。
 
@@ -10,6 +10,6 @@
 
 問いの名前に通し番号はつけません。URLは既存のIDを維持し、新規の問いには内容に合う短い英数字のIDを設定できます。選書を見直し中の旧URLは一覧への案内を表示し、検索対象から外します。
 
-問いと選書は `data/questions.json` と `data/selections.json` で管理します。編集後は `python3 scripts/render_questions.py` を実行し、`--check` で生成結果とサイトマップを確認します。
+問いと選書は `data/questions.json` と `data/selections.json` で管理します。編集後は `npm ci`、`npm run build`、`npm run check`。生成されたHTMLとサイトマップもコミットします。プレビューは `python3 -m http.server 8080` で開けます。ページの正規URL・説明・パンくずは生成側で管理します。
 
 [本一覧](/toi-to-3satsu/books/) は公開中の選書から自動生成します。同じ本を取り上げた問いをまとめ、各問いからも該当する本へ戻れます。

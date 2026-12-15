@@ -105,3 +105,12 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .book-search p,.question-search p{margin:.35rem 0 0;font-size:.79rem;color:var(--muted)}
 
 .archive-theme li:target a{background:#eee6d7;border-left:2px solid var(--red);padding-left:.55rem;scroll-margin-top:1rem}
+
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;padding-top:.8rem;color:var(--muted);font-size:.76rem}
+.crumbs [aria-current=page]{max-width:min(55vw,34rem);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumbs ~ article .hero,.crumbs ~ .book-detail-hero{padding-top:1rem}
+
+.search-row{display:flex;gap:.45rem;align-items:center}
+.search-row input{min-width:0}
+.search-clear{min-height:44px;border:1px solid var(--line);border-radius:.25rem;padding:0 .55rem;background:var(--paper);color:var(--ink);font:inherit;font-size:.82rem;white-space:nowrap;cursor:pointer}
+.search-clear:focus-visible{outline:2px solid var(--red);outline-offset:2px}

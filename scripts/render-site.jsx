@@ -1,0 +1,284 @@
+import React from 'react';
+import { Input, Button } from '@headlessui/react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
+const BASE = 'https://ytkg.github.io/toi-to-3satsu/';
+const NAME = 'その問いに、3冊。';
+const HOME = 'ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。';
+const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
+const groups = read('data/questions.json');
+const { books, questions: selections } = read('data/selections.json');
+const covers = read('data/covers.json');
+const archive = groups.map(group => ({ ...group, live: group.questions.filter(q => Object.hasOwn(selections, q.id)) }));
+const all = groups.flatMap(group => group.questions);
+const rows = new Map();
+const sitePaths = [];
+const pages = new Map();
+const ids = new Set(all.map(q => q.id));
+const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const safeAmazon = /^https:\/\/www\.amazon\.co\.jp\/dp\/[0-9X]{10}$/;
+const fail = message => { throw new Error(message); };
+
+if (!Object.keys(selections).length || ids.size !== all.length ||
+    [...ids].some(id => !slug.test(id)) || Object.keys(selections).some(id => !ids.has(id))) {
+  fail('Invalid, duplicate or missing question IDs');
+}
+if (new Set(groups.map(g => g.id)).size !== groups.length || groups.some(g => !slug.test(g.id))) {
+  fail('Invalid or duplicate theme ID');
+}
+for (const question of all) {
+  const selection = selections[question.id];
+  if (!selection) continue;
+  if (selection.length !== 3 || new Set(selection.map(entry => entry.book)).size !== 3) {
+    fail(`Question ${question.id} must have three different books`);
+  }
+  for (const { book: key, reason } of selection) {
+    const book = books[key], cover = covers[key];
+    if (!slug.test(key) || !book?.title?.trim() || !book.author?.trim() ||
+        !safeAmazon.test(book.amazon) || new URL(book.url).protocol !== 'https:' ||
+        !cover?.publisher || !/^\d{13}\.(jpg|png|webp)$/.test(cover.file) ||
+        !existsSync(join(ROOT, 'covers', cover.file)) || reason?.length < 65 || !reason?.trim()) {
+      fail(`Incomplete selection or invalid book data: ${question.id} / ${key}`);
+    }
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(question);
+  }
+}
+
+function Seo({ path, title, description, retired = false }) {
+  return <>
+    <title>{title ? `${title} | ${NAME}` : NAME}</title>
+    {retired && <meta name="robots" content="noindex" />}
+    {path !== undefined && <link rel="canonical" href={BASE + path} />}
+    {!retired && <>
+      <meta name="description" content={description} />
+      <meta property="og:title" content={title ? `${title} | ${NAME}` : NAME} />
+      <meta property="og:description" content={description} />
+      <meta property="og:url" content={BASE + path} />
+      <meta property="og:type" content="website" />
+    </>}
+  </>;
+}
+
+function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
+  return <html lang="ja">
+    <head>
+      <meta charSet="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <Seo {...seo} />
+      <link rel="stylesheet" href={style} />
+    </head>
+    <body className={kind}>
+      <a className="skip" href="#main">本文へ</a>
+      <header className="mast"><div className="wrap mast-inner">
+        <a className="brand" href={root}>その問いに、<span>3</span>冊。</a>
+        <nav className="mast-nav" aria-label="サイト">
+          <a href={root + '#archive'}>問い一覧</a>
+          <a href={root + 'books/'} aria-current={activeBooks ? 'page' : undefined}>本から探す</a>
+        </nav>
+      </div></header>
+      <main className="wrap" id="main">{children}</main>
+      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}</footer>
+      {scripts?.map(src => <script key={src} src={src} defer />)}
+    </body>
+  </html>;
+}
+
+function Breadcrumbs({ name, path, book = false }) {
+  const entries = [[NAME, ''], ...(book ? [['本から探す', 'books/']] : []), [name, path]];
+  const json = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: entries.map(([label, href], i) => ({
+      '@type': 'ListItem', position: i + 1, name: label, item: BASE + href,
+    })),
+  };
+  return <>
+    <nav className="crumbs" aria-label="パンくずリスト">
+      <a href="../../">ホーム</a>
+      {book && <><span aria-hidden="true">›</span><a href="../">本から探す</a></>}
+      <span aria-hidden="true">›</span><span aria-current="page">{name}</span>
+    </nav>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(json).replaceAll('<', '\\u003c') }} />
+  </>;
+}
+
+function Search({ kind, label, placeholder, status }) {
+  const id = `${kind}-search`;
+  return <div className={id} hidden>
+    <label htmlFor={id}>{label}</label>
+    <div className="search-row">
+      <Input type="search" id={id} autoComplete="off" placeholder={placeholder} />
+      <Button type="button" className="search-clear" id={id + '-clear'} hidden aria-label="検索をクリア">クリア</Button>
+    </div>
+    <p id={id + '-status'} role="status">{status}</p>
+  </div>;
+}
+
+function Home() {
+  return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} scripts={['question-search.js']}>
+    <section className="hero blog-hero" aria-labelledby="blog-title">
+      <p className="issue"><span>選書帖</span></p>
+      <h1 id="blog-title">{NAME}</h1>
+      <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
+    </section>
+    <section className="blog-index" id="archive" aria-labelledby="archive-title">
+      <div className="section-heading"><h2 id="archive-title">問い一覧</h2><p>気になる言葉で探すか、テーマから選べます。</p></div>
+      <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし" />
+      <div className="q-archive">
+        {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
+          <summary>{g.title}<span>{g.live.length}件</span></summary>
+          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+        </details>)}
+      </div>
+    </section>
+    <section id="about" className="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">この本棚について</h2>
+      <p>ひとつの問いに、答えはひとつじゃない。違う角度から考えられる3冊を選んだ、小さな本棚です。順位はつけません。気になったところからどうぞ。</p>
+      <p className="editor-note">選書は出版社などの公開情報をもとにしており、読了レビューではありません。</p>
+    </section>
+  </Site>;
+}
+
+function BookIndex() {
+  const keys = [...rows.keys()].sort((a, b) => {
+    const x = books[a].title.toLowerCase(), y = books[b].title.toLowerCase();
+    return x < y ? -1 : x > y ? 1 : a.localeCompare(b);
+  });
+  return <Site root="../" style="../style.css" activeBooks scripts={['search.js']}
+    seo={{ path: 'books/', title: '本から問いを探す', description: '選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。' }}>
+    <div className="hero">
+      <p className="issue"><span>選書帖</span></p>
+      <h1>本から問いを探す</h1><p className="intro">気になる本から、その本を選んだ問いへ。</p>
+    </div>
+    <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`} />
+    <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
+      <h2><a href={`./${key}/`}>{books[key].title}</a></h2>
+      <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
+    </li>)}</ul>
+  </Site>;
+}
+
+function credit(key) {
+  const { publisher, credit } = covers[key];
+  const name = credit || books[key].author;
+  return name.includes(publisher) || name.endsWith('新潮文庫刊）') ? name : name + ' ／ ' + publisher;
+}
+
+function BookLinks({ book, detail = false }) {
+  return <div className="book-links">
+    <a className="book-link" href={book.amazon}>Amazonで見る{!detail && <span className="sr">：{book.title}</span>}</a>
+    <a className="book-link" href={book.url}>書誌・書影の出典{!detail && <span className="sr">：{book.title}</span>}</a>
+  </div>;
+}
+
+function BookCard({ entry }) {
+  const key = entry.book, book = books[key];
+  return <article className="book post-book">
+    <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
+    <div className="book-copy">
+      <h3><a href={`../../books/${key}/`}>{book.title}</a></h3>
+      <p className="byline">{credit(key)}</p>
+      <p className="blurb">{entry.reason}</p><BookLinks book={book} />
+    </div>
+  </article>;
+}
+
+function Question({ q, group }) {
+  const selection = selections[q.id];
+  const path = `questions/${q.id}/`;
+  const seo = selection ? {
+    path, title: q.text,
+    description: `「${q.text}」を違う角度から考える選書。　` + selection.map(e => `『${books[e.book].title}』`).join('、'),
+  } : { title: '選書を見直し中', retired: true };
+  return <Site root="../../" style="../../style.css" seo={seo} kind="question-post">
+    {selection ? <>
+      <Breadcrumbs name={q.text} path={path} />
+      <article aria-labelledby="question">
+        <div className="hero"><div className="hero-copy"><p className="issue"><span>{group.title}</span></p><h1 id="question">{q.text}</h1></div></div>
+        <section className="shelf" aria-labelledby="shelf-heading">
+          <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
+          <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
+        </section>
+        <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
+      </article>
+    </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
+    <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../../#q-${q.id}` : '../../#archive'}>問い一覧へ戻る</a></nav>
+  </Site>;
+}
+
+function BookDetail({ id }) {
+  const book = books[id], related = rows.get(id), path = `books/${id}/`;
+  const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
+  return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail">
+    <Breadcrumbs name={book.title} path={path} book />
+    <div className="hero book-detail-hero">
+      <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />
+      <div className="book-detail-meta">
+        <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
+        <p className="byline">{credit(id)}</p><BookLinks book={book} detail />
+      </div>
+    </div>
+    <section aria-labelledby="related-questions">
+      <div className="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
+      <ul className="related-questions">{related.map(q => <li key={q.id}><a href={`../../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+    </section>
+    <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本の一覧へ戻る</a></nav>
+  </Site>;
+}
+
+function Legacy() {
+  return <html lang="ja">
+    <head><meta charSet="utf-8" /><Seo title="問い一覧を移動しました" path="" retired />
+      <script src="legacy.js" defer />
+      <noscript><meta httpEquiv="refresh" content="0;url=../#archive" /></noscript>
+    </head>
+    <body><p><a href="../#archive">トップページの問い一覧へ</a></p></body>
+  </html>;
+}
+
+function add(path, element, indexable = true) {
+  const markup = renderToStaticMarkup(element);
+  const html = /^<!doctype html>/i.test(markup) ? markup : '<!doctype html>' + markup;
+  const expected = BASE + path;
+  if (indexable && (!html.includes(`<link rel="canonical" href="${expected}"`) ||
+      !html.includes('<meta name="description"') || html.includes('name="robots" content="noindex"'))) {
+    fail(`Bad search metadata: ${path || 'home'}`);
+  }
+  if (!indexable && !html.includes('name="robots" content="noindex"')) fail(`Non-public page lacks noindex: ${path}`);
+  pages.set(path + 'index.html', html + '\n');
+  if (indexable) sitePaths.push(path);
+}
+
+add('', <Home />);
+add('books/', <BookIndex />);
+for (const group of groups) {
+  for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
+}
+for (const id of [...rows.keys()].sort()) add(`books/${id}/`, <BookDetail id={id} />);
+add('questions/', <Legacy />, false);
+pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');
+
+const check = process.argv.includes('--check');
+for (const dir of ['questions', 'books']) {
+  for (const child of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
+    const path = `${dir}/${child.name}/index.html`;
+    if (child.isDirectory() && existsSync(join(ROOT, path)) && !pages.has(path)) fail(`Stale generated file: ${path}`);
+  }
+}
+for (const [relative, contents] of pages) {
+  const path = join(ROOT, relative);
+  if (check) {
+    if (!existsSync(path) || readFileSync(path, 'utf8') !== contents) fail(`Outdated generated file: ${relative}; run npm run build`);
+  } else {
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, contents);
+  }
+}
+console.log(`${Object.keys(selections).length} questions, ${rows.size} books, ${sitePaths.length} indexed URLs`);
