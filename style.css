@@ -83,8 +83,14 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .book-index>li{padding:1rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
 .book-index>li:target{border-top-color:var(--red)}
 .book-index h2{font-size:1.2rem;margin:0;overflow-wrap:anywhere}
-.book-index ul{margin:.3rem 0 0;padding-inline-start:1.15rem;font-size:.92rem}
-.book-index a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.book-index h2 a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.book-detail-hero{display:grid;grid-template-columns:clamp(5.25rem,19vw,11rem) minmax(0,1fr);gap:clamp(.85rem,3vw,2rem);align-items:start}
+.book-detail-cover{display:block;width:100%;height:auto}
+.book-detail-meta h1{font-size:clamp(1.35rem,4.2vw,2.75rem)}
+.book-detail-meta .byline{margin-top:.55rem}
+.related-questions{list-style:none;margin:0 0 1rem;padding:0;max-width:48rem}
+.related-questions li+li{border-top:1px solid var(--line)}
+.related-questions a{display:flex;align-items:center;min-height:44px;padding:.55rem 0;overflow-wrap:anywhere}
 @media(max-width:24rem){
 .mast-inner{gap:.4rem}
 .mast .brand{font-size:clamp(.85rem,5.2vw,1.15rem)}

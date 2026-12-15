@@ -1,4 +1,4 @@
-"""Pass the kept IDs to check(root, question_ids); raise on indexability drift."""
+"""Pass the kept IDs to check(root, question_ids, book_ids); raise on indexability drift."""
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 
@@ -23,10 +23,12 @@ class Head(HTMLParser):
             self.noindex |= "noindex" in attr.get("content", "").lower().replace(" ", "").split(",")
 
 
-def check(root, question_ids):
+def check(root, question_ids, book_ids):
     expected = {BASE: root / "index.html", f"{BASE}books/": root / "books/index.html"}
     expected.update((f"{BASE}questions/{n}/", root / "questions" / n / "index.html")
                     for n in question_ids)
+    expected.update((f"{BASE}books/{key}/", root / "books" / key / "index.html")
+                    for key in book_ids)
     tree = ET.parse(root / "sitemap.xml")
     locs = [element.text for element in tree.findall("{*}url/{*}loc")]
     if len(locs) != len(expected) or set(locs) != set(expected):

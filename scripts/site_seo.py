@@ -28,8 +28,9 @@ def page_metadata(path="", question="", books=(), *, description=None):
     ))
 
 
-def sitemap(question_ids):
+def sitemap(question_ids, book_ids):
     urls = [BASE, f"{BASE}books/"] + [f"{BASE}questions/{n}/" for n in question_ids]
+    urls += [f"{BASE}books/{key}/" for key in book_ids]
     entries = "\n".join(f"  <url><loc>{xml_escape(url)}</loc></url>" for url in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

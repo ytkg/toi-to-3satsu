@@ -1,4 +1,4 @@
-"""Build the blog's home archive, question posts, and old index redirect."""
+"""Build the question archive, book index, and individual pages."""
 import argparse
 from html import escape
 import json
@@ -25,9 +25,8 @@ def book_index(rows, books):
     entries = []
     for key in sorted(rows, key=lambda k: (books[k]["title"].casefold(), k)):
         book = books[key]
-        links = "".join(f'<li><a href="../{href}">{label}</a></li>' for href, label in rows[key])
-        entries.append(f'<li id="{book_anchor(key)}"><h2>{escape(book["title"])}</h2>'
-                       f'<p class="byline"><span class="book-author">{escape(book["author"])}</span> <span aria-hidden="true">／</span> {len(rows[key])}の問い</p><ul>{links}</ul></li>')
+        entries.append(f'<li id="{book_anchor(key)}"><h2><a href="./{key}/">{escape(book["title"])}</a></h2>'
+                       f'<p class="byline"><span class="book-author">{escape(book["author"])}</span> <span aria-hidden="true">／</span> {len(rows[key])}の問い</p></li>')
     metadata = page_metadata("books/", "本から問いを探す",
                              description="選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。")
     return f'''<!doctype html>
@@ -67,7 +66,40 @@ def book_anchor(key):
     return f"book-{key}"
 
 
+def book_credit(book, cover):
+    credit = cover.get("credit") or book["author"]
+    if cover["publisher"] not in credit and not credit.endswith("新潮文庫刊）"):
+        credit += " ／ " + cover["publisher"]
+    return escape(credit)
+
+
+def book_detail(key, book, cover, rows):
+    title = escape(book["title"])
+    details = f'''<div class="hero book-detail-hero">
+<img class="book-detail-cover" src="../../covers/{cover["file"]}" alt="" decoding="async">
+<div class="book-detail-meta">
+<p class="issue"><span>本の詳細</span></p>
+<h1>{title}</h1>
+<p class="byline">{book_credit(book, cover)}</p>
+<div class="book-links"><a class="book-link" href="{escape(book["amazon"])}">Amazonで見る</a>
+<a class="book-link" href="{escape(book["url"])}">書誌・書影の出典</a></div>
+</div>
+</div>
+<section aria-labelledby="related-questions">
+<div class="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
+<ul class="related-questions">{"".join(f'<li><a href="../../{href}">{label}</a></li>' for href, label in rows)}</ul>
+</section>'''
+    metadata = page_metadata(f"books/{key}/", book["title"],
+                             description=f'{book["author"]}『{book["title"]}』の書影・書誌と、この本を選んだ{len(rows)}の問い。')
+    nav = f'<a href="../#{book_anchor(key)}">本の一覧へ戻る</a>'
+    return nested_page(metadata, details, nav, "book-detail")
+
+
 def post(metadata, content, return_to="#archive"):
+    return nested_page(metadata, content, f'<a href="../../{return_to}">問い一覧へ戻る</a>', "question-post")
+
+
+def nested_page(metadata, content, nav, kind):
     return f'''<!doctype html>
 <html lang="ja">
 <head>
@@ -76,12 +108,12 @@ def post(metadata, content, return_to="#archive"):
 {metadata}
 <link rel="stylesheet" href="../../style.css">
 </head>
-<body class="question-post">
+<body class="{kind}">
 <a class="skip" href="#main">本文へ</a>
 {header("../../")}
 <main class="wrap" id="main">
 {content}
-<nav class="post-links" aria-label="問いの移動"><a href="../../{return_to}">問い一覧へ戻る</a></nav>
+<nav class="post-links" aria-label="一覧へ戻る">{nav}</nav>
 </main>
 <footer class="wrap footer"><a href="../../">その問いに、3冊。</a></footer>
 </body>
@@ -140,19 +172,14 @@ def render(groups, catalog, covers):
                 if len(entry["reason"]) < 65:
                     raise ValueError(f"Question {n}: explain why this book fits")
                 image = f'<img class="cover" src="../../covers/{cover["file"]}" alt="" loading="lazy" decoding="async">'
-                credit = cover.get("credit") or book["author"]
-                if cover["publisher"] not in credit and not credit.endswith("新潮文庫刊）"):
-                    credit += " ／ " + cover["publisher"]
                 items.append(
                     '<article class="book post-book">'
                     f'{image}<div class="book-copy">'
-                    f'<h3>{escape(book["title"])}</h3><p class="byline">{escape(credit)}</p>'
+                    f'<h3><a href="../../books/{key}/">{escape(book["title"])}</a></h3><p class="byline">{book_credit(book, cover)}</p>'
                     f'<p class="blurb">{escape(entry["reason"])}</p>'
                     f'<div class="book-links"><a class="book-link" href="{escape(amazon)}">Amazonで見る'
                     f'<span class="sr">：{escape(book["title"])}</span></a>'
                     f'<a class="book-link" href="{escape(book["url"])}">書誌・書影の出典'
-                    f'<span class="sr">：{escape(book["title"])}</span></a>'
-                    f'<a class="book-link" href="../../books/#{book_anchor(key)}">この本を選んだ問い'
                     f'<span class="sr">：{escape(book["title"])}</span></a></div></div></article>'
                 )
             links.append(f'<li id="q-{n}"><a href="{href}">{label}</a></li>')
@@ -193,8 +220,10 @@ location.replace(oldQuestion ? './' + oldQuestion[1] + '/' : '../#archive');
 </html>
 '''
     pages["books/index.html"] = book_index(rows, books)
-    pages["sitemap.xml"] = sitemap(kept)
-    return '<div class="q-archive">\n' + "\n".join(archives) + '\n</div>\n', pages, kept
+    for key, questions in rows.items():
+        pages[f"books/{key}/index.html"] = book_detail(key, books[key], covers[key], questions)
+    pages["sitemap.xml"] = sitemap(kept, sorted(rows))
+    return '<div class="q-archive">\n' + "\n".join(archives) + '\n</div>\n', pages, kept, sorted(rows)
 
 
 def main():
@@ -204,7 +233,7 @@ def main():
     groups = json.loads((ROOT / "data/questions.json").read_text())
     catalog = json.loads((ROOT / "data/selections.json").read_text())
     covers = json.loads((ROOT / "data/covers.json").read_text())
-    archive, pages, kept = render(groups, catalog, covers)
+    archive, pages, kept, book_ids = render(groups, catalog, covers)
     home = (ROOT / "index.html").read_text()
     head_start, head_end = "<!-- seo:start -->\n", "<!-- seo:end -->"
     head, rest = home.split(head_start)
@@ -216,10 +245,10 @@ def main():
     prefix, rest = home.split(START)
     _, suffix = rest.split(END)
     pages["index.html"] = prefix + START + archive + END + suffix
-    out = set((ROOT / "questions").glob("*/index.html"))
+    out = set((ROOT / "questions").glob("*/index.html")) | set((ROOT / "books").glob("*/index.html"))
     expected = {ROOT / path for path in pages if path.count("/") == 2}
     if out - expected:
-        raise SystemExit("Unexpected article files: " + ", ".join(str(p.parent) for p in sorted(out - expected)))
+        raise SystemExit("Unexpected content files: " + ", ".join(str(p.parent) for p in sorted(out - expected)))
     for path, html in pages.items():
         output = ROOT / path
         if args.check:
@@ -229,7 +258,7 @@ def main():
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_text(html)
 
-    check_seo(ROOT, kept)
+    check_seo(ROOT, kept, book_ids)
 
 
 if __name__ == "__main__":
