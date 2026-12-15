@@ -258,10 +258,15 @@ const recentQuestionIds = read('data/recent-questions.json');
 if (!Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
     new Set(recentQuestionIds).size !== recentQuestionIds.length) fail('Invalid recent question list');
 
+function evenlySpaced(items, limit) {
+  if (items.length <= limit) return items;
+  return Array.from({length: limit}, (_, i) => items[Math.round(i * (items.length - 1) / (limit - 1))]);
+}
+
 function SampleQuestions() {
   const examples = ['006', '043', '076'].map(editorialQuestion);
   const sampleData = archive.filter(g => g.live.length).map(g => [
-    g.title, g.live.map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
+    g.title, evenlySpaced(g.live, 10).map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
   ]);
   return <section className="examples home-discover" aria-labelledby="examples-heading">
     <h2 id="examples-heading">たとえば、こんな問い</h2>
@@ -315,9 +320,21 @@ function Home() {
     <section className="home-features" aria-labelledby="home-feature-title">
       <h2 id="home-feature-title">特集</h2>
       <ul className="feature-list" role="list">{featureSets.map(f => <li className="feature-entry" key={f.id}>
+        {f.id === 'city-water' && <img className="feature-print" src="assets/river-walk.png" alt="" width="540" height="405" loading="lazy" decoding="async" />}
         <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
       </li>)}</ul>
       <a className="feature-all" href="features/">特集をまとめて見る <span aria-hidden="true">→</span></a>
+    </section>
+    <section className="home-moods" aria-labelledby="home-moods-title">
+      <h2 id="home-moods-title">気分から読む</h2>
+      <ul role="list">{[
+        ['rest', '少し休みたい', '何もしない時間を考える'],
+        ['observe', '見慣れたものを眺め直したい', '街や身近な生きものに目を向ける'],
+        ['creativity', '何かを作りたくなった', '書くこと、描くこと、作ること'],
+        ['decision', 'うまく決められない', '迷っている時間も引き受ける'],
+      ].map(([tag, title, hint]) => <li key={tag}>
+        <a href={`tags/questions/${tag}/`}><strong>{title}</strong><span>{hint}</span></a>
+      </li>)}</ul>
     </section>
     <section className="home-find" id="archive" aria-labelledby="find-title">
       <h2 id="find-title">探す</h2>
@@ -333,6 +350,9 @@ function Home() {
   </Site>;
 }
 
+const PAGE_SIZE = 24;
+const categoryPath = (id, page = 1) => `questions/categories/${id}/${page > 1 ? `page/${page}/` : ''}`;
+
 function QuestionIndex() {
   return <Site root="../" style="../style.css" kind="archive-page" scripts={['../question-search.js']}
     seo={{ path: 'questions/', title: '問いを探す', description: '選書帖の問いを検索したり、暮らしや仕事などのカテゴリーから見つけたりできます。' }}>
@@ -341,22 +361,57 @@ function QuestionIndex() {
       <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
       <Search kind="question" label="問いの言葉で検索" placeholder="例：時間、暮らし" status={`全${questionById.size}問`}
         tagHref="../tags/questions/" tagLabel="タグから問いを探す" />
-      <div className="q-archive">
-        {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
-          <summary>{g.title}<span>{g.live.length}件</span></summary>
-          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`./${q.id}/`}>{q.text}</a></li>)}</ul>
-        </details>)}
-      </div>
+      <section id="question-results" aria-label="検索結果" hidden />
+      <nav id="category-list" className="category-list" aria-label="カテゴリー">
+        <ul role="list">{archive.filter(g => g.live.length).map(g => <li key={g.id}>
+          <a className="category-link" id={g.id} href={`../${categoryPath(g.id)}`}>
+            <span>{g.title}</span><span>{g.live.length}問</span>
+          </a>
+        </li>)}</ul>
+      </nav>
     </section>
+  </Site>;
+}
+
+function QuestionCategory({ group, page }) {
+  const pageCount = Math.ceil(group.live.length / PAGE_SIZE);
+  const offset = (page - 1) * PAGE_SIZE;
+  const entries = group.live.slice(offset, offset + PAGE_SIZE);
+  const root = page === 1 ? '../../../' : '../../../../../';
+  const pageTitle = `${group.title}${page > 1 ? `（${page}ページ目）` : ''}`;
+  const href = n => root + categoryPath(group.id, n);
+  // Keep the pager bounded without hiding links to adjacent pages or either end.
+  const numbers = [...new Set([1, page - 1, page, page + 1, pageCount])].filter(n => n > 0 && n <= pageCount).sort((a,b) => a-b);
+  return <Site root={root} style={root + 'style.css'} kind="category-page"
+    seo={{ path: categoryPath(group.id, page), title: pageTitle,
+      description: `カテゴリー「${group.title}」の問い。全${group.live.length}問中、${offset + 1}〜${offset + entries.length}問を掲載。` }}>
+    <div className="hero">
+      <p className="issue"><span>カテゴリー</span></p>
+      <h1>{group.title}</h1>
+      <p className="intro">全{group.live.length}問のうち {offset + 1}〜{offset + entries.length}問</p>
+    </div>
+    <ul className="category-results" role="list">{entries.map(q => <li id={'q-' + q.id} key={q.id}>
+      <a href={`${root}questions/${q.id}/`}>{q.text}</a>
+    </li>)}</ul>
+    {pageCount > 1 && <nav className="pagination" aria-label="ページ">
+      {page > 1 && <a rel="prev" href={href(page - 1)}>前へ</a>}
+      {numbers.map((n, i) => <React.Fragment key={n}>
+        {i > 0 && numbers[i-1] < n - 1 && <span aria-hidden="true">…</span>}
+        <a href={href(n)} aria-label={`${n}ページ目`} aria-current={n === page ? 'page' : undefined}>{n}</a>
+      </React.Fragment>)}
+      {page < pageCount && <a rel="next" href={href(page + 1)}>次へ</a>}
+    </nav>}
+    <nav className="post-links" aria-label="一覧へ戻る"><a href={root + 'questions/'}>カテゴリー一覧へ戻る</a></nav>
   </Site>;
 }
 
 function Features() {
   return <Site root="../" style="../style.css" kind="feature-page" seo={{ path: 'features/', title: '特集', description: '街や自然、人との距離。選書帖の問いを、カテゴリーの枠を越えて読みつなぐ特集です。' }}>
     <div className="hero feature-intro"><p className="issue"><span>選書帖</span></p>
-      <h1>特集</h1><p className="intro">少し離れた問いを並べると、別の景色が見えてきます。</p></div>
+      <h1>特集</h1><p className="intro">問いを三つずつ、ひとつの読み順に。散歩の途中で寄り道するように読めます。</p></div>
     <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
       <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
+      {f.id === 'city-water' && <img className="feature-print" src="../assets/river-walk.png" alt="" width="540" height="405" decoding="async" />}
       <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
       <ul>{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>)}</div>
@@ -413,27 +468,62 @@ function BookCard({ entry }) {
   </article>;
 }
 
+const questionRefs = new Map();
+const relatedBuckets = new Map();
+function relatedKey(prefix, value) {
+  return `${prefix}:${value}`;
+}
+for (const group of archive) {
+  for (const q of group.live) {
+    questionRefs.set(q.id, {q, group, order: questionRefs.size});
+    for (const key of [
+      ...tags.questions[q.id].map(tag => relatedKey('tag', tag)),
+      ...selections[q.id].map(({book}) => relatedKey('book', book)),
+    ]) {
+      if (!relatedBuckets.has(key)) relatedBuckets.set(key, []);
+      relatedBuckets.get(key).push(q.id);
+    }
+  }
+}
+
 function MoreQuestions({ q, group }) {
   const currentTags = tags.questions[q.id];
   const ownBooks = new Set(selections[q.id].map(e => e.book));
-  const matches = archive.flatMap(section => section.live.filter(other => other.id !== q.id).map(other => {
-    const sharedTags = currentTags.filter(tag => tags.questions[other.id].includes(tag));
-    const sharedBook = selections[other.id].find(e => ownBooks.has(e.book));
+  const relatedIds = new Set([
+    ...currentTags.flatMap(tag => relatedBuckets.get(relatedKey('tag', tag))),
+    ...[...ownBooks].flatMap(book => relatedBuckets.get(relatedKey('book', book))),
+  ]);
+  // Category-only matches are a fallback, never grounds for recommending another category.
+  if (relatedIds.size < 4) {
+    for (const other of group.live.slice(0, 4)) relatedIds.add(other.id);
+  }
+  relatedIds.delete(q.id);
+  const matches = [...relatedIds].map(id => {
+    const {q: other, group: section, order} = questionRefs.get(id);
+    const sharedTags = currentTags.filter(tag => tags.questions[id].includes(tag));
+    const sharedBook = selections[id].find(e => ownBooks.has(e.book));
     const sameTheme = section.id === group.id;
-    return { other, sharedTags, sharedBook, sameTheme, theme: section.title,
-      score: sharedTags.length * 4 + Number(Boolean(sharedBook)) * 2 + Number(sameTheme) };
-  })).filter(match => match.score > 0).sort((a, b) => b.score - a.score);
+    return {other, sharedTags, sharedBook, sameTheme, theme: section.title, order,
+      score: sharedTags.length * 4 + Number(Boolean(sharedBook)) * 2 + Number(sameTheme)};
+  }).sort((a, b) => b.score - a.score || a.order - b.order);
   const links = matches.slice(0, 3);
+  if (links.length === 3 && links.every(link => link.sameTheme)) {
+    const bridge = matches.find(match => !match.sameTheme && (match.sharedTags.length || match.sharedBook));
+    if (bridge) links[2] = bridge;
+  }
   if (!links.length) return null;
   const common = links[0].sharedTags.find(tag => links.every(link => link.sharedTags.includes(tag)));
   return <section className="more-questions" aria-labelledby="more-questions">
     <div className="section-heading"><h2 id="more-questions">次に読む問い</h2>
       {common && <p className="more-context">タグ「{tags.labels[common]}」から</p>}
     </div>
-    <ul role="list">{links.map(({ other, sharedTags, sharedBook, theme }) => <li key={other.id}>
+    <ul role="list">{links.map(({ other, sharedTags, sharedBook, sameTheme, theme }) => <li key={other.id}>
       <a href={`../${other.id}/`}>
-        {!common && <small>{sharedTags.length ? `タグ：${tags.labels[sharedTags[0]]}` :
-          sharedBook ? `共通の本：${books[sharedBook.book].title}` : theme}</small>}
+        {(!common || !sameTheme) && <small>{[
+          !sameTheme ? theme : '',
+          !common && (sharedTags.length ? `タグ：${tags.labels[sharedTags[0]]}` :
+            sharedBook ? `共通の本：${books[sharedBook.book].title}` : theme),
+        ].filter(Boolean).join(' ／ ')}</small>}
         <span>{other.text}</span>
       </a>
     </li>)}</ul>
@@ -451,7 +541,7 @@ function Question({ q, group }) {
     {selection ? <>
       <Breadcrumbs name={q.text} path={path} />
       <article aria-labelledby="question">
-        <div className="hero"><div className="hero-copy"><p className="issue"><span>{group.title}</span></p><h1 id="question">{q.text}</h1></div></div>
+        <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
@@ -516,13 +606,26 @@ for (const id of Object.keys(tags.labels)) {
   if (relatedBooks.length) add(`tags/books/${id}/`, <TagPage id={id} mode="books" questions={questions} relatedBooks={relatedBooks} />);
 }
 add('questions/', <QuestionIndex />);
+for (const group of archive) {
+  const pageCount = Math.ceil(group.live.length / PAGE_SIZE);
+  for (let page = 1; page <= pageCount; page++) add(categoryPath(group.id, page), <QuestionCategory group={group} page={page} />);
+}
+pages.set('questions/catalog.json', JSON.stringify({
+  groups: archive.filter(g => g.live.length).map(g => ({
+    id: g.id, title: g.title,
+    questions: g.live.map(q => [q.id, q.text, tags.questions[q.id].map(tag => tags.labels[tag])]),
+  })),
+}) + '\n');
 add('features/', <Features />);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');
 
 const check = process.argv.includes('--check');
-for (const dir of ['questions', 'books', 'tags', 'tags/questions', 'tags/books']) {
+const categoryDirs = existsSync(join(ROOT, 'questions/categories'))
+  ? readdirSync(join(ROOT, 'questions/categories'), { withFileTypes: true }).filter(dir => dir.isDirectory()).map(dir => `questions/categories/${dir.name}/page`)
+  : [];
+for (const dir of ['questions', 'questions/categories', ...categoryDirs, 'books', 'tags', 'tags/questions', 'tags/books']) {
   if (!existsSync(join(ROOT, dir))) continue;
   for (const child of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
     const path = `${dir}/${child.name}/index.html`;
