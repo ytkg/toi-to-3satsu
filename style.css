@@ -19,6 +19,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .issue span+span::before{content:"/";margin-right:.7rem;color:var(--muted)}
 h1,h2,h3{font-family:var(--serif);line-height:1.45}
 h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacing:.015em;overflow-wrap:anywhere}
+h1 span{display:inline-block}
 .intro{max-width:34em;color:var(--muted);margin:.8rem 0 0;font-family:var(--serif)}
 .section-heading{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:.45rem 0;margin:0 0 .95rem}
 .section-heading h2,.about h2{margin:0;font-size:1.12rem}
