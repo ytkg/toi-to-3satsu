@@ -516,6 +516,318 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/123528/"
   },
+  "ua-craft-object": {
+    "credit": "柳宗悦『柳宗悦コレクション２　もの』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480093325.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480093325.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480093325/"
+  },
+  "ua-daywalk": {
+    "credit": "角田光代『まひるの散歩』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101058313.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105831/105831_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/105831/"
+  },
+  "ua-delicious-life": {
+    "credit": "平松洋子『おいしい日常』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101316512.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131651/131651_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/131651/"
+  },
+  "ua-do-not-pay": {
+    "credit": "荻原博子『払ってはいけない―資産を減らす50の悪習慣―』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106107870.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610787/610787_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610787/"
+  },
+  "ua-happy-price": {
+    "credit": "角田光代『しあわせのねだん』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101058252.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105825/105825_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/105825/"
+  },
+  "ua-money-traps": {
+    "credit": "荻原博子『騙されてませんか―人生を壊すお金の「落とし穴」42―』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106108341.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610834/610834_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610834/"
+  },
+  "ua-mukoda-tokyo": {
+    "credit": "川本三郎『向田邦子と昭和の東京』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106102592.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610259/610259_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610259/"
+  },
+  "ua-rice": {
+    "credit": "土井善晴『一汁一菜でよいという提案』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101033815.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/103381/103381_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/103381/"
+  },
+  "ua-utensils": {
+    "credit": "平松洋子『決定版　一生ものの台所道具』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106021978.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/602197/602197_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/602197/"
+  },
+  "ua-wallet": {
+    "credit": "原田ひ香『財布は踊る』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101036823.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/103682/103682_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/103682/"
+  },
+  "ub-charm": {
+    "credit": "西加奈子『おまじない』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480437372.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437372.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480437372/"
+  },
+  "ub-classic-puzzles": {
+    "credit": "吉田敬一『大人のための名作パズル』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784106103056.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610305/610305_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610305/"
+  },
+  "ub-evening-drink": {
+    "credit": "飯野亮一『晩酌の誕生』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480512161.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480512161.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480512161/"
+  },
+  "ub-fashion": {
+    "credit": "平芳裕子『東大ファッション論集中講義』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480684936.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684936.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480684936/"
+  },
+  "ub-how-i-write": {
+    "credit": "群ようこ『こんな感じで書いてます』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784101159355.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/115935/115935_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/115935/"
+  },
+  "ub-renaissance": {
+    "credit": "桑木野幸司『ルネサンス　情報革命の時代』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480074744.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480074744.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480074744/"
+  },
+  "ub-toyota-shopfloor": {
+    "credit": "野地秩嘉『トヨタ 現場の「オヤジ」たち』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784106107689.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610768/610768_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610768/"
+  },
+  "ub-unusual-paintings": {
+    "credit": "三浦篤、森村泰昌『キテレツ絵画の逆襲─「日本洋画」再発見─』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784103555827.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/355582/355582_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/355582/"
+  },
+  "uc-cat-morishita": {
+    "credit": "森下典子『猫といっしょにいるだけで』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101363523.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136352/136352_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/136352/"
+  },
+  "uc-drains": {
+    "credit": "本田創・高山英男・吉村生・三土たつお『はじめての暗渠散歩』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480434814.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434814.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480434814/"
+  },
+  "uc-entomologist": {
+    "credit": "小松貴『晴れでも雨でも昆虫学者』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101041223.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/104122/104122_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/104122/"
+  },
+  "uc-far-town": {
+    "credit": "川上弘美『どこから行っても遠い町』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784104412051.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/441205/441205_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/441205/"
+  },
+  "uc-mountain-pocket": {
+    "credit": "増村征夫『ひと目で見分ける250種　高山植物ポケット図鑑』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101061214.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/106121/106121_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/106121/"
+  },
+  "uc-mountainhut": {
+    "credit": "パオロ・コニェッティ 著／関口英子 訳『フォンターネ　山小屋の生活』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784105901790.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/590179/590179_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/590179/"
+  },
+  "uc-rain-people": {
+    "credit": "伊与原新『翠雨の人』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103362159.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/336215/336215_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/336215/"
+  },
+  "uc-seasons": {
+    "credit": "湯浅浩史『日本人なら知っておきたい　四季の植物』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480069481.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480069481.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480069481/"
+  },
+  "uc-shops": {
+    "credit": "井上理津子『絶滅危惧個人商店』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480439369.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439369.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480439369/"
+  },
+  "ud-decidable": {
+    "credit": "清家洋二『決められない！』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480062505.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480062505.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480062505/"
+  },
+  "ud-decision": {
+    "credit": "ゲーリー・クライン 著／佐藤佑一 監訳『決断の法則』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480511379.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480511379.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480511379/"
+  },
+  "ud-garden": {
+    "credit": "湯本香樹実『夏の庭―The Friends―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101315119.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131511/131511_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/131511/"
+  },
+  "ud-kitchen": {
+    "credit": "吉本ばなな『キッチン』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101359137.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135913/135913_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/135913/"
+  },
+  "ud-less-life": {
+    "credit": "中島義道『人生を〈半分〉降りる』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480424129.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480424129.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480424129/"
+  },
+  "ud-letters-family": {
+    "credit": "スズキナオ『思い出せない思い出たちが僕らを家族にしてくれる』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103553618.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/355361/355361_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/355361/"
+  },
+  "ud-reflection": {
+    "credit": "岸見一郎『自省のすすめ』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480077172.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077172.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480077172/"
+  },
+  "ud-shadow": {
+    "credit": "遠藤周作『影に対して―母をめぐる物語―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101123400.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/112340/112340_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/112340/"
+  },
+  "ud-single-child": {
+    "credit": "重松清『一人っ子同盟』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101349367.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/134936/134936_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/134936/"
+  },
+  "ue-liquid": {
+    "credit": "久保田進彦『リキッド消費とは何か』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106110764.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/611076/611076_xl.jpg",
+    "publisher": "新潮新書",
+    "source": "https://www.shinchosha.co.jp/book/611076/"
+  },
+  "ue-loss": {
+    "credit": "ハワード・S・ダンフォード",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480433466.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433466.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480433466/"
+  },
+  "ue-reward": {
+    "credit": "アンナ・レンブケ 著／恩蔵絢子 訳『ドーパミン中毒』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106109690.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610969/610969_xl.jpg",
+    "publisher": "新潮新書",
+    "source": "https://www.shinchosha.co.jp/book/610969/"
+  },
   "under": {
     "credit": "岡野八代 著",
     "evidence": "https://www.hanmoto.com/bd/isbn/9784004320012",
