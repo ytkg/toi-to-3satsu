@@ -191,7 +191,10 @@ function SampleQuestions() {
   return <section className="examples" aria-labelledby="examples-heading">
     <h2 id="examples-heading">たとえば、こんな問い</h2>
     <ul role="list">{examples.map(q => <li key={q.id}>
-      <a href={`questions/${q.id}/`}><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></a>
+      <a className="example-link" href={`questions/${q.id}/`}>
+        <img className="example-cover" src={`covers/thumbs/${thumb(selections[q.id][0].book)}`} width="38" height="54" alt="" decoding="async" />
+        <span><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></span>
+      </a>
     </li>)}</ul>
   </section>;
 }
@@ -211,7 +214,7 @@ function Home() {
       <div className="q-archive">
         {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
           <summary>{g.title}<span>{g.live.length}件</span></summary>
-          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`questions/${q.id}/`} data-cover={`covers/thumbs/${thumb(selections[q.id][0].book)}`}>{q.text}</a></li>)}</ul>
         </details>)}
       </div>
     </section>

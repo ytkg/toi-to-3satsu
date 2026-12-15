@@ -49,7 +49,7 @@ document.querySelector('.q-archive').addEventListener('click', event => {
   if (event.target.closest('a')) rememberQuery(search.value);
 });
 document.querySelector('.examples')?.addEventListener('click', event => {
-  if (event.target.closest('a')) rememberQuery('');
+  if (event.target.closest('.example-link')) rememberQuery('');
 });
 function showQuestion() {
   if (!/^#q-[a-z0-9-]+$/.test(location.hash)) return;
@@ -75,7 +75,7 @@ clear?.addEventListener('click', () => {
 
 // Keep the static examples for visitors without JavaScript; shuffle on each visit.
 function shuffleExamples() {
-  const examples = [...document.querySelectorAll('.examples a')];
+  const examples = [...document.querySelectorAll('.example-link')];
   if (!examples.length) return;
   const memoryKey = '3satsu:recent-examples';
   const seen = new Set(examples.map(link => link.getAttribute('href')));
@@ -95,6 +95,7 @@ function shuffleExamples() {
     const item = choose(group.links);
     const href = item.getAttribute('href');
     link.setAttribute('href', href);
+    link.querySelector('.example-cover').src = item.dataset.cover;
     link.querySelector('.example-theme').textContent = group.title;
     link.querySelector('.example-title').textContent = item.textContent;
     return href;
