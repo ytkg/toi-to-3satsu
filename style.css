@@ -223,13 +223,11 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .mast-nav [aria-current=page]{color:var(--green);background:var(--mint)}
 .mast .brand span{color:var(--red)}
 .editor-home .wrap,.feature-page .wrap{width:min(100% - 3rem,65rem)}
-.editor-intro{padding:clamp(1.3rem,4vw,3rem) 0 clamp(1rem,2.6vw,1.8rem)}
-.editor-intro h1{font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.25}
-.editor-intro .intro{margin-top:.45rem}
-.editor-intro .issue{margin-bottom:.42rem}
+.editor-intro{padding:clamp(.8rem,2vw,1.35rem) 0}
+.editor-intro .intro{margin:0}
 .editor-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid #cfbb8b;background:#fcf1d4;border-radius:.45rem;overflow:hidden}
 .lead-copy{padding:clamp(1.2rem,3.5vw,2.8rem);align-self:center;min-width:0}
-.lead-copy h2{font-size:clamp(1.42rem,2.6vw,2.4rem);line-height:1.42;margin:0;overflow-wrap:anywhere;text-wrap:pretty}
+.lead-copy h1{font-size:clamp(1.42rem,2.6vw,2.4rem);line-height:1.42;margin:0;overflow-wrap:anywhere;text-wrap:pretty}
 .lead-copy p:not(.issue){margin:.65rem 0 0;font-size:.93rem;line-height:1.7;color:var(--muted)}
 .lead-copy .issue,.feature-entry .issue{margin-bottom:.4rem}
 .lead-link{display:inline-flex;min-height:44px;align-items:center;gap:.4em;margin-top:.65rem;font-weight:650;color:var(--green)}
@@ -301,10 +299,8 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .home-new li a:is(:hover,:focus-visible) .example-title{text-decoration:underline}
 @media(min-width:50rem){.home-new ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.15rem}}
 @media(min-width:60rem){
- .editor-intro{padding:1.9rem 0 1.35rem}
- .editor-intro h1{font-size:clamp(2.5rem,3.7vw,3.1rem)}
  .lead-copy{padding:1.8rem 2.15rem}
- .lead-copy h2{font-size:clamp(1.65rem,2.4vw,2.14rem)}
+ .lead-copy h1{font-size:clamp(1.65rem,2.4vw,2.14rem)}
  .lead-art{padding:1.6rem 2rem}
  .lead-art img{max-height:10.5rem}
  .feature-page .feature-list{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -359,4 +355,20 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 @media(min-width:60rem){
  .home-features .feature-list{grid-template-columns:1.32fr 1fr;align-items:start}
  .home-features .feature-entry:first-child{grid-row:span 2}
+}
+
+/* Small printed spots are decoration; titles and covers keep their priority. */
+.spotted-hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(5.6rem,15vw,10rem);align-items:center;gap:clamp(.6rem,3vw,1.45rem)}
+.spotted-hero>div{min-width:0}
+.editorial-spot{display:block;object-fit:contain}
+.spotted-hero>.editorial-spot{width:100%;height:auto;max-height:6.1rem;object-position:right center}
+.spotted-heading{position:relative}
+.home-moods .spotted-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.home-moods .spotted-heading>.editorial-spot{width:clamp(5rem,12vw,7.5rem);height:auto;max-height:4.5rem}
+.section-heading.spotted-heading{padding-right:3.7rem;min-height:2.5rem}
+.section-heading .small-spot{position:absolute;right:.12rem;top:50%;transform:translateY(-50%);width:3.1rem;height:2.1rem}
+.feature-print.editorial-spot{object-position:center left}
+@media(max-width:24rem){
+ .spotted-hero{grid-template-columns:minmax(0,1fr) 4.75rem}
+ .spotted-hero>.editorial-spot{max-height:3.5rem}
 }

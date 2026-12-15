@@ -83,6 +83,14 @@ function TagLinks({ list, mode }) {
   </ul>;
 }
 
+const printByFeature = {'city-water':'river-walk','changing-eyes':'magnifier','so-far-so-near':'street-house'};
+function Spot({ art, root = './', className = '', lazy = false }) {
+  const file = `assets/${art}.png`;
+  if (!existsSync(join(ROOT, file))) fail(`Missing editorial illustration: ${file}`);
+  return <img className={`editorial-spot ${className}`} src={root + file}
+    alt="" width={art === "river-walk" ? 540 : 360} height={art === "river-walk" ? 405 : 250} loading={lazy ? "lazy" : undefined} decoding="async" />;
+}
+
 function TagIndex({ mode }) {
   const isBooks = mode === 'books';
   const title = isBooks ? 'タグから本を探す' : 'タグから問いを探す';
@@ -95,7 +103,7 @@ function TagIndex({ mode }) {
     .sort((a, b) => a[1].localeCompare(b[1], 'ja'));
   return <Site root="../../" style="../../style.css" activeBooks={isBooks}
     seo={{ path: `tags/${mode}/`, title, description: isBooks ? '選書帖の本を、内容に沿ったタグで探せます。' : '選書帖の問いを、カテゴリーを横断するタグで探せます。' }}>
-    <div className="hero"><p className="issue"><span>タグ一覧</span></p><h1>{title}</h1></div>
+    <div className="hero spotted-hero"><div><p className="issue"><span>タグ一覧</span></p><h1>{title}</h1></div><Spot art="paper-tags" root="../../" /></div>
     <nav className="tag-route" aria-label="タグの探し方"><a href={isBooks ? '../questions/' : '../books/'}>{alternate}</a></nav>
     <ul className="tag-directory" role="list">
       {labels.map(([id, label]) => <li key={id}>
@@ -117,7 +125,7 @@ function TagPage({ id, mode, questions, relatedBooks }) {
   const alternateCount = isBooks ? questions.length : relatedBooks.length;
   return <Site root="../../../" style="../../../style.css" activeBooks={isBooks} kind="tag-page"
     seo={{ path, title: `${name}の${label}`, description: `選書帖のタグ「${name}」にまつわる${label} ${links.length}件。` }}>
-    <div className="hero"><p className="issue"><span>{label}のタグ</span></p><h1>{name}</h1></div>
+    <div className="hero spotted-hero"><div><p className="issue"><span>{label}のタグ</span></p><h1>{name}</h1></div><Spot art="paper-tags" root="../../../" /></div>
     <nav className="tag-jumps" aria-label="タグの探し方">
       <a href="../">タグ一覧へ</a>
       {alternateCount > 0 && <a href={`../../${alternate}/${id}/`}>
@@ -294,18 +302,16 @@ function Home() {
     ['features/', '特集を読む', '違うカテゴリーの問いをまとめて'],
   ];
   return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} kind="editor-home" scripts={['home.js']}>
-    <section className="editor-intro" aria-labelledby="blog-title">
-      <p className="issue"><span>選書帖</span></p>
-      <h1 id="blog-title">{NAME}</h1>
+    <div className="editor-intro">
       <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
-    </section>
+    </div>
     <section className="editor-lead" aria-labelledby="editor-lead-title">
       <div className="lead-art">
         {selections[lead.id].map(({book}) => <img key={book} src={`covers/editorial/${thumb(book)}`} alt="" decoding="async" />)}
       </div>
       <div className="lead-copy">
         <p className="issue"><span>今日の問い</span></p>
-        <h2 id="editor-lead-title">{lead.text}</h2>
+        <h1 id="editor-lead-title">{lead.text}</h1>
         <p className="lead-teaser">{fallbackTeaser}</p>
         <a className="lead-link" href={`questions/${lead.id}/`}>問いと3冊を読む <span aria-hidden="true">→</span></a>
       </div>
@@ -320,13 +326,13 @@ function Home() {
     <section className="home-features" aria-labelledby="home-feature-title">
       <h2 id="home-feature-title">特集</h2>
       <ul className="feature-list" role="list">{featureSets.map(f => <li className="feature-entry" key={f.id}>
-        {f.id === 'city-water' && <img className="feature-print" src="assets/river-walk.png" alt="" width="540" height="405" loading="lazy" decoding="async" />}
+        <Spot art={printByFeature[f.id]} className="feature-print" lazy />
         <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
       </li>)}</ul>
       <a className="feature-all" href="features/">特集をまとめて見る <span aria-hidden="true">→</span></a>
     </section>
     <section className="home-moods" aria-labelledby="home-moods-title">
-      <h2 id="home-moods-title">気分から読む</h2>
+      <div className="spotted-heading"><h2 id="home-moods-title">気分から読む</h2><Spot art="tea-book" lazy /></div>
       <ul role="list">{[
         ['rest', '少し休みたい', '何もしない時間を考える'],
         ['observe', '見慣れたものを眺め直したい', '街や身近な生きものに目を向ける'],
@@ -356,7 +362,7 @@ const categoryPath = (id, page = 1) => `questions/categories/${id}/${page > 1 ? 
 function QuestionIndex() {
   return <Site root="../" style="../style.css" kind="archive-page" scripts={['../question-search.js']}
     seo={{ path: 'questions/', title: '問いを探す', description: '選書帖の問いを検索したり、暮らしや仕事などのカテゴリーから見つけたりできます。' }}>
-    <div className="hero"><p className="issue"><span>選書帖</span></p><h1>問いを探す</h1></div>
+    <div className="hero spotted-hero"><div><p className="issue"><span>選書帖</span></p><h1>問いを探す</h1></div><Spot art="notebook" root="../" /></div>
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
       <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
       <Search kind="question" label="問いの言葉で検索" placeholder="例：時間、暮らし" status={`全${questionById.size}問`}
@@ -385,10 +391,11 @@ function QuestionCategory({ group, page }) {
   return <Site root={root} style={root + 'style.css'} kind="category-page"
     seo={{ path: categoryPath(group.id, page), title: pageTitle,
       description: `カテゴリー「${group.title}」の問い。全${group.live.length}問中、${offset + 1}〜${offset + entries.length}問を掲載。` }}>
-    <div className="hero">
-      <p className="issue"><span>カテゴリー</span></p>
+    <div className="hero spotted-hero">
+      <div><p className="issue"><span>カテゴリー</span></p>
       <h1>{group.title}</h1>
-      <p className="intro">全{group.live.length}問のうち {offset + 1}〜{offset + entries.length}問</p>
+      <p className="intro">全{group.live.length}問のうち {offset + 1}〜{offset + entries.length}問</p></div>
+      <Spot art="notebook" root={root} />
     </div>
     <ul className="category-results" role="list">{entries.map(q => <li id={'q-' + q.id} key={q.id}>
       <a href={`${root}questions/${q.id}/`}>{q.text}</a>
@@ -411,7 +418,7 @@ function Features() {
       <h1>特集</h1><p className="intro">問いを三つずつ、ひとつの読み順に。散歩の途中で寄り道するように読めます。</p></div>
     <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
       <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
-      {f.id === 'city-water' && <img className="feature-print" src="../assets/river-walk.png" alt="" width="540" height="405" decoding="async" />}
+      <Spot art={printByFeature[f.id]} root="../" className="feature-print" />
       <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
       <ul>{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>)}</div>
@@ -425,9 +432,9 @@ function BookIndex() {
   });
   return <Site root="../" style="../style.css" activeBooks scripts={['search.js']}
     seo={{ path: 'books/', title: '本から問いを探す', description: '選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。' }}>
-    <div className="hero">
-      <p className="issue"><span>選書帖</span></p>
-      <h1>本から問いを探す</h1>
+    <div className="hero spotted-hero">
+      <div><p className="issue"><span>選書帖</span></p><h1>本から問いを探す</h1></div>
+      <Spot art="book-stack" root="../" />
     </div>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
@@ -514,7 +521,7 @@ function MoreQuestions({ q, group }) {
   if (!links.length) return null;
   const common = links[0].sharedTags.find(tag => links.every(link => link.sharedTags.includes(tag)));
   return <section className="more-questions" aria-labelledby="more-questions">
-    <div className="section-heading"><h2 id="more-questions">次に読む問い</h2>
+    <div className="section-heading spotted-heading"><Spot art="tea-book" root="../../" className="small-spot" lazy /><h2 id="more-questions">次に読む問い</h2>
       {common && <p className="more-context">タグ「{tags.labels[common]}」から</p>}
     </div>
     <ul role="list">{links.map(({ other, sharedTags, sharedBook, sameTheme, theme }) => <li key={other.id}>
@@ -569,7 +576,7 @@ function BookDetail({ id }) {
       </div>
     </div>
     <section aria-labelledby="related-questions">
-      <div className="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
+      <div className="section-heading spotted-heading"><h2 id="related-questions">この本を選んだ問い</h2><Spot art="book-stack" root="../../" className="small-spot" lazy /></div>
       <ul className="related-questions">{related.map(q => <li key={q.id}><a href={`../../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>
     <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本の一覧へ戻る</a></nav>
