@@ -463,6 +463,94 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480837165/"
   },
+  "pa-housework": {
+    "credit": "伊藤まさこ『家事のニホヘト』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103138723.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/313872/313872_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/313872/"
+  },
+  "pa-jam": {
+    "credit": "平松洋子『夜中にジャムを煮る』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101316550.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131655/131655_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/131655/"
+  },
+  "pa-localtaste": {
+    "credit": "平松洋子『日本のすごい味―土地の記憶を食べる―』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103064749.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/306474/306474_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/306474/"
+  },
+  "pa-table-night": {
+    "credit": "角田光代『ゆうべの食卓』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101058399.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105839/105839_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/105839/"
+  },
+  "pc-comfortable-travel": {
+    "credit": "松浦弥太郎『居ごこちのよい旅』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480433459.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433459.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480433459/"
+  },
+  "pc-nameless-sign": {
+    "credit": "楠見清『無言板アート入門』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480438980.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438980.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480438980/"
+  },
+  "pc-strange-placenames": {
+    "credit": "今尾恵介『ふらり珍地名の旅』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480438959.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438959.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480438959/"
+  },
+  "pd-bright-night": {
+    "credit": "佐藤多佳子『明るい夜に出かけて』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101237367.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123736/123736_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/123736/"
+  },
+  "pd-error": {
+    "credit": "一川誠『ヒューマンエラーの心理学』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480072351.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480072351.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480072351/"
+  },
+  "pd-sleepless": {
+    "credit": "椎名誠『ぼくは眠れない』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106105937.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610593/610593_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610593/"
+  },
+  "pd-spin": {
+    "credit": "山本文緒『自転しながら公転する』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101360638.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136063/136063_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/136063/"
+  },
   "someday": {
     "credit": "ヨシタケシンスケ",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
