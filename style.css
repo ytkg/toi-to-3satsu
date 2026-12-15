@@ -139,3 +139,46 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .book-preview a span{text-wrap:balance}
 .book-preview img{width:100%;height:100%;object-fit:contain;object-position:left center}
 }
+
+/* Desktop: browse more on one screen without shrinking the reading text. */
+@media(min-width:50rem){
+  .wrap{width:min(100% - 4rem,60rem)}
+  body{font-size:.9375rem;line-height:1.65}
+  .mast-inner{min-height:3.125rem}
+  .mast .brand{font-size:1.12rem}
+  .mast-nav{column-gap:1.1rem}
+  .hero{padding:1.25rem 0 1rem}
+  .hero-copy,.question-post .hero-copy{max-width:49rem}
+  h1{font-size:clamp(1.65rem,2.35vw,2rem);line-height:1.4}
+  .issue{margin-bottom:.45rem}
+  .intro{margin-top:.4rem}
+  .crumbs{padding-top:.55rem}
+  .crumbs ~ article .hero,.crumbs ~ .book-detail-hero{padding-top:.65rem}
+  .section-heading{padding:.32rem 0;margin-bottom:.7rem}
+  .section-heading h2,.about h2{font-size:1.04rem}
+  .examples{padding-top:.45rem}
+  .examples li{padding:.28rem .85rem}
+  .examples a{font-size:.9rem}
+  .blog-index,.examples+.blog-index{margin:1rem 0 1.25rem}
+  .q-archive{gap:0 1.4rem}
+  .archive-theme summary{min-height:40px}
+  .archive-theme li a{min-height:36px;padding:.4rem .15rem}
+  .book-search,.question-search{padding:.2rem 0 .4rem;margin-bottom:.35rem}
+  .book-search input,.question-search input,.search-clear{min-height:40px}
+  .cover{width:5.5rem;height:7.75rem;margin-bottom:.5rem}
+  .book{padding:0 .95rem}
+  .book h3{font-size:1.1rem}
+  .byline{margin-bottom:.35rem}
+  .blurb,.about p{font-size:.9375rem;line-height:1.7}
+  .book-link{min-height:36px}
+  .question-post .q-note{margin:1rem 0 .55rem}
+  .post-links{padding:.55rem 0 .8rem;margin-top:.65rem}
+  .book-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.4rem;max-width:none}
+  .book-index>li{min-width:0;padding:.6rem 0}
+  .book-index h2{font-size:1.08rem}
+  .book-index h2 a{min-height:32px}
+  .book-detail-hero{grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem}
+  .book-detail-meta h1{font-size:clamp(1.65rem,2.35vw,2rem)}
+  .related-questions a{min-height:38px;padding:.4rem 0}
+  .about{margin-top:1.15rem;padding:.75rem 0 1rem}
+}
