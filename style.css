@@ -207,3 +207,5 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .tag-directory a{text-decoration:none}
 .tag-directory a span:first-child{text-decoration:underline;text-underline-offset:.2em}
 @media(min-width:50rem){.search-tools a{min-height:36px}}
+.tag-page .book-index>li:first-child{border-top:0}
+@media(min-width:50rem){.tag-page .book-index>li:nth-child(2){border-top:0}}
