@@ -75,3 +75,19 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 }
 
 .book-links{display:flex;flex-wrap:wrap;gap:0 .85rem;margin-top:auto}
+
+.mast-nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:0 .8rem}
+.mast-nav a{white-space:nowrap}
+.mast-nav [aria-current=page]{color:var(--red)}
+.book-index{max-width:46rem;list-style:none;padding:0;margin:0 0 1.6rem}
+.book-index>li{padding:1rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+.book-index>li:target{border-top-color:var(--red)}
+.book-index h2{font-size:1.2rem;margin:0;overflow-wrap:anywhere}
+.book-index ul{margin:.3rem 0 0;padding-inline-start:1.15rem;font-size:.92rem}
+.book-index a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:24rem){
+.mast-inner{gap:.4rem}
+.mast .brand{font-size:clamp(.85rem,5.2vw,1.15rem)}
+.mast-nav{gap:0 .55rem}
+.mast-nav a{font-size:.78rem}
+}

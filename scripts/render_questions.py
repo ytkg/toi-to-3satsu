@@ -13,6 +13,54 @@ START = "<!-- questions:start -->\n"
 END = "<!-- questions:end -->"
 
 
+def header(root, on_books=False):
+    books_current = ' aria-current="page"' if on_books else ''
+    return (f'<header class="mast"><div class="wrap mast-inner">'
+            f'<a class="brand" href="{root}">その問いに、<span>3</span>冊。</a>'
+            f'<nav class="mast-nav" aria-label="サイト"><a href="{root}#archive">問い一覧</a>'
+            f'<a href="{root}books/"{books_current}>本一覧</a></nav></div></header>')
+
+
+def book_index(rows, books):
+    entries = []
+    for key in sorted(rows, key=lambda k: (books[k]["title"].casefold(), k)):
+        book = books[key]
+        links = "".join(f'<li><a href="../{href}">{label}</a></li>' for href, label in rows[key])
+        entries.append(f'<li id="{book_anchor(key)}"><h2>{escape(book["title"])}</h2>'
+                       f'<p class="byline">{escape(book["author"])}</p><ul>{links}</ul></li>')
+    metadata = page_metadata("books/", "本から問いを探す",
+                             description="選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。")
+    return f'''<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{metadata}
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+{header("../", on_books=True)}
+<main class="wrap" id="main">
+<div class="hero">
+<p class="issue"><span>選書帖</span></p>
+<h1>本から問いを探す</h1>
+<p class="intro">気になる本から、その本を選んだ問いへ。</p>
+</div>
+<ul class="book-index" role="list">{''.join(entries)}</ul>
+</main>
+<footer class="wrap footer"><a href="../">その問いに、3冊。</a></footer>
+</body>
+</html>
+'''
+
+
+def book_anchor(key):
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key):
+        raise ValueError(f"Invalid book ID: {key}")
+    return f"book-{key}"
+
+
 def post(metadata, content):
     return f'''<!doctype html>
 <html lang="ja">
@@ -24,7 +72,7 @@ def post(metadata, content):
 </head>
 <body class="question-post">
 <a class="skip" href="#main">本文へ</a>
-<header class="mast"><div class="wrap mast-inner"><a class="brand" href="../../">その問いに、<span>3</span>冊。</a><a href="../../#archive">問い一覧</a></div></header>
+{header("../../")}
 <main class="wrap" id="main">
 {content}
 <nav class="post-links" aria-label="問いの移動"><a href="../../#archive">問い一覧へ戻る</a></nav>
@@ -48,7 +96,7 @@ def render(groups, catalog, covers):
         raise ValueError("Missing selections or unknown question IDs")
     if len({g["id"] for g in groups}) != len(groups):
         raise ValueError("Duplicate theme ID")
-    archives, pages = [], {}
+    archives, pages, rows = [], {}, {}
     kept = [n for n in ids if n in picks]
     for group in groups:
         slug, title = group["id"], escape(group["title"])
@@ -71,7 +119,9 @@ def render(groups, catalog, covers):
                 raise ValueError(f"Question {n}: expected three different books")
             items = []
             for entry in selection:
-                book = books[entry["book"]]
+                key = entry["book"]
+                book = books[key]
+                rows.setdefault(key, []).append((href, label))
                 url = urlsplit(book["url"])
                 if url.scheme != "https" or not url.hostname:
                     raise ValueError(f"Question {n}: invalid book reference")
@@ -95,6 +145,8 @@ def render(groups, catalog, covers):
                     f'<div class="book-links"><a class="book-link" href="{escape(amazon)}">Amazonで見る'
                     f'<span class="sr">：{escape(book["title"])}</span></a>'
                     f'<a class="book-link" href="{escape(book["url"])}">書誌・書影の出典'
+                    f'<span class="sr">：{escape(book["title"])}</span></a>'
+                    f'<a class="book-link" href="../../books/#{book_anchor(key)}">この本から問いを探す'
                     f'<span class="sr">：{escape(book["title"])}</span></a></div></div></article>'
                 )
             links.append(f'<li><a href="{href}">{label}</a></li>')
@@ -134,6 +186,7 @@ location.replace(oldQuestion ? './' + oldQuestion[1] + '/' : '../#archive');
 <body><p><a href="../#archive">トップページの問い一覧へ</a></p></body>
 </html>
 '''
+    pages["books/index.html"] = book_index(rows, books)
     pages["sitemap.xml"] = sitemap(kept)
     return '<div class="q-archive">\n' + "\n".join(archives) + '\n</div>\n', pages, kept
 
@@ -151,6 +204,9 @@ def main():
     head, rest = home.split(head_start)
     _, tail = rest.split(head_end)
     home = head + head_start + page_metadata() + "\n" + head_end + tail
+    home, count = re.subn(r'<header class="mast">.*?</header>', lambda _: header("./"), home, count=1)
+    if not count:
+        raise ValueError("Missing site header on the homepage")
     prefix, rest = home.split(START)
     _, suffix = rest.split(END)
     pages["index.html"] = prefix + START + archive + END + suffix

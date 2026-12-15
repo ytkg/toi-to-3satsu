@@ -7,11 +7,11 @@ SITE_NAME = "その問いに、3冊。"
 HOME_DESCRIPTION = "ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。"
 
 
-def page_metadata(path="", question="", books=()):
+def page_metadata(path="", question="", books=(), *, description=None):
     """Accept plain text, not pre-escaped values. No cover is used for sharing."""
     url = BASE + path
     title = f"{question} | {SITE_NAME}" if question else SITE_NAME
-    description = (
+    description = description or (
         f"「{question}」を違う角度から考える選書。　"
         + "、".join(f"『{name}』" for name in books)
         if question else HOME_DESCRIPTION
@@ -29,7 +29,7 @@ def page_metadata(path="", question="", books=()):
 
 
 def sitemap(question_ids):
-    urls = [BASE] + [f"{BASE}questions/{n}/" for n in question_ids]
+    urls = [BASE, f"{BASE}books/"] + [f"{BASE}questions/{n}/" for n in question_ids]
     entries = "\n".join(f"  <url><loc>{xml_escape(url)}</loc></url>" for url in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

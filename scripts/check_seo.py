@@ -24,7 +24,7 @@ class Head(HTMLParser):
 
 
 def check(root, question_ids):
-    expected = {BASE: root / "index.html"}
+    expected = {BASE: root / "index.html", f"{BASE}books/": root / "books/index.html"}
     expected.update((f"{BASE}questions/{n}/", root / "questions" / n / "index.html")
                     for n in question_ids)
     tree = ET.parse(root / "sitemap.xml")
