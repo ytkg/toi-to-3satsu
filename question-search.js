@@ -72,3 +72,34 @@ clear?.addEventListener('click', () => {
   search.dispatchEvent(new Event('input'));
   search.focus();
 });
+
+// Keep the static examples for visitors without JavaScript; shuffle on each visit.
+function shuffleExamples() {
+  const examples = [...document.querySelectorAll('.examples a')];
+  if (!examples.length) return;
+  const memoryKey = '3satsu:recent-examples';
+  const seen = new Set(examples.map(link => link.getAttribute('href')));
+  try {
+    const last = JSON.parse(sessionStorage.getItem(memoryKey) || '[]');
+    if (Array.isArray(last)) last.forEach(url => seen.add(url));
+  } catch { /* A fresh shuffle still works. */ }
+  const choose = items => items[Math.floor(Math.random() * items.length)];
+  const candidates = themes.map(({ theme, questions }) => ({
+    title: theme.querySelector('summary').firstChild.textContent,
+    links: questions.map(({ row }) => row.querySelector('a')).filter(link => !seen.has(link.getAttribute('href'))),
+  })).filter(group => group.links.length);
+  if (candidates.length < examples.length) return;
+  const chosen = examples.map(link => {
+    const group = choose(candidates);
+    candidates.splice(candidates.indexOf(group), 1);
+    const item = choose(group.links);
+    const href = item.getAttribute('href');
+    link.setAttribute('href', href);
+    link.querySelector('.example-theme').textContent = group.title;
+    link.querySelector('.example-title').textContent = item.textContent;
+    return href;
+  });
+  try { sessionStorage.setItem(memoryKey, JSON.stringify(chosen)); } catch { /* Storage is optional. */ }
+}
+shuffleExamples();
+window.addEventListener('pageshow', event => { if (event.persisted) shuffleExamples(); });
