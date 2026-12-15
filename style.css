@@ -19,28 +19,17 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .issue span+span::before{content:"/";margin-right:.7rem;color:var(--muted)}
 h1,h2,h3{font-family:var(--serif);line-height:1.45}
 h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacing:.015em;overflow-wrap:anywhere}
-h1 span{display:inline-block}
 .intro{max-width:34em;color:var(--muted);margin:.8rem 0 0;font-family:var(--serif)}
 .section-heading{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:.45rem 0;margin:0 0 .95rem}
 .section-heading h2,.about h2{margin:0;font-size:1.12rem}
 .books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.book{min-width:0;display:grid;grid-template-rows:auto auto 1fr;padding:0 1.2rem}
+.book{min-width:0;display:grid;grid-template-rows:auto 1fr;padding:0 1.2rem}
 .book:first-child{padding-left:0}
 .book:last-child{padding-right:0}
 .book+.book{border-left:1px solid var(--line)}
-.book-top{display:flex;align-items:baseline;gap:.55rem;color:var(--muted);font-size:.8rem}
-.number{font:700 1.12rem/1 var(--serif);color:var(--red)}
-.cover{width:5.8rem;height:8rem;margin:.65rem 0 .65rem;border:1px solid var(--line);overflow:hidden}
-.text-cover{color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:.5rem;font-family:var(--serif)}
-.book-1 .text-cover{background:#eee3d7}
-.book-2 .text-cover{background:#e9e7dc}
-.book-3 .text-cover{background:#eee4ca}
-.text-cover b{font-size:.87rem;line-height:1.4}
-.text-cover span{font-size:.61rem}
-.cover object,.cover .fallback{display:block;width:100%;height:100%;border:0}
-.cover .fallback{display:flex}
+.cover{display:block;width:6.5rem;height:9.25rem;margin:0 0 .75rem;object-fit:contain;object-position:left center}
+.cover-missing{display:grid;place-items:center;background:#f2eee5;border:1px solid var(--line);color:var(--muted);font-size:.66rem}
 .book-copy{display:flex;flex-direction:column;align-items:flex-start}
-.angle{font-size:.78rem;color:var(--red);margin:0 0 .18rem}
 .book h3{font-size:1.22rem;margin:0}
 .byline{font-size:.81rem;color:var(--muted);margin:.12rem 0 .45rem}
 .byline span{padding:0 .16em}
@@ -57,22 +46,15 @@ h1 span{display:inline-block}
 .hero{padding:1.5rem 0 1.22rem}
 .intro{margin-top:.62rem;font-size:.96rem}
 .books{grid-template-columns:1fr}
-.book,.book:first-child,.book:last-child{grid-template-columns:4.25rem minmax(0,1fr);grid-template-rows:auto auto;gap:.26rem .75rem;padding:.85rem 0}
+.book,.book:first-child,.book:last-child{grid-template-columns:4.25rem minmax(0,1fr);grid-template-rows:auto;gap:.75rem;padding:.85rem 0}
 .book:first-child{padding-top:0}
 .book+.book{border-left:0;border-top:1px solid var(--line)}
-.book-top{grid-column:1/-1}
 .cover{width:4.25rem;height:5.86rem;margin:.15rem 0 0}
-.text-cover{padding:.33rem}
-.text-cover b{font-size:.66rem}
-.text-cover span{font-size:.53rem}
 .book h3{font-size:1.14rem}
 .blurb{font-size:.91rem;margin-bottom:.2rem}
 .about{margin-top:.75rem}
 }
 
-.blog-feature{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:1.15rem 0 1rem}
-.blog-feature h2{font-size:clamp(1.25rem,2.7vw,1.65rem);margin:0}
-.blog-feature p:not(.issue){margin:.5rem 0 0;color:var(--muted);font-size:.92rem}
 .blog-index{margin:1.9rem 0}
 .blog-index .section-heading p{margin:.12rem 0 0;color:var(--muted);font-size:.85rem}
 .q-archive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.75rem;align-items:start}
@@ -89,9 +71,7 @@ h1 span{display:inline-block}
 .question-post .hero-copy{max-width:46rem}
 .question-post .q-note{margin:1.3rem 0 .8rem;font-size:.81rem;color:var(--muted)}
 .post-links{padding:.8rem 0 1.1rem;border-top:1px solid var(--line);margin-top:1rem;font-size:.9rem}
-.post-book .book-copy{grid-row:1/-1}
 @media(max-width:49.99rem){
 .q-archive{grid-template-columns:1fr}
-.book.post-book{display:block}
 .blog-index{margin:1.4rem 0}
 }
