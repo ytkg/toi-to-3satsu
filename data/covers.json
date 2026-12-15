@@ -567,6 +567,14 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480433459/"
   },
+  "pc-galaxytrain": {
+    "credit": "宮沢賢治『新編 銀河鉄道の夜』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101092058.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/109205/109205_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/109205/"
+  },
   "pc-nameless-sign": {
     "credit": "楠見清『無言板アート入門』（筑摩書房）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -598,6 +606,14 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480072351.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480072351/"
+  },
+  "pd-notice": {
+    "credit": "山鳥重『「気づく」とはどういうことか』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480071309.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480071309.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480071309/"
   },
   "pd-sleepless": {
     "credit": "椎名誠『ぼくは眠れない』（新潮社刊）",

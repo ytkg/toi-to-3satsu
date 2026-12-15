@@ -749,6 +749,218 @@
       "place",
       "observe",
       "travel"
+    ],
+    "save-the-clean-towel": [
+      "home",
+      "habit"
+    ],
+    "wash-for-return": [
+      "home",
+      "care"
+    ],
+    "where-to-eat-alone": [
+      "food",
+      "home"
+    ],
+    "borrow-a-spoon": [
+      "home",
+      "tools"
+    ],
+    "receipt-for-staples": [
+      "money",
+      "food"
+    ],
+    "spending-to-keep-place": [
+      "money",
+      "place"
+    ],
+    "leave-the-last-ten-yen": [
+      "money",
+      "friendship"
+    ],
+    "clock-cut-from-trip": [
+      "time",
+      "travel"
+    ],
+    "about-last-time": [
+      "memory",
+      "time"
+    ],
+    "what-fits-in-queue": [
+      "time",
+      "observe"
+    ],
+    "walk-away-from-explanation": [
+      "decision",
+      "dialogue"
+    ],
+    "nice-choice-twice": [
+      "decision",
+      "habit"
+    ],
+    "private-trial-first": [
+      "decision",
+      "learning"
+    ],
+    "finished-something-at-work": [
+      "work-role",
+      "decision"
+    ],
+    "extra-pair-of-hands": [
+      "care",
+      "work-role"
+    ],
+    "customer-uses-it-differently": [
+      "observe",
+      "work-role"
+    ],
+    "new-colleague-obvious-questions": [
+      "work-role",
+      "learning"
+    ],
+    "quotation-in-someone-elses-mouth": [
+      "language",
+      "reading"
+    ],
+    "title-that-does-not-explain": [
+      "language",
+      "creativity"
+    ],
+    "dictionary-entry-example": [
+      "language",
+      "learning"
+    ],
+    "no-favorite-book": [
+      "reading",
+      "memory"
+    ],
+    "deliberately-leave-a-trace": [
+      "craft",
+      "memory"
+    ],
+    "lose-the-tool-learn-the-motion": [
+      "tools",
+      "learning"
+    ],
+    "rule-you-choose-not-to-use": [
+      "play",
+      "decision"
+    ],
+    "many-versions-of-one-character": [
+      "creativity",
+      "play"
+    ],
+    "games-without-a-scorekeeper": [
+      "play",
+      "observe"
+    ],
+    "family-photo-absent": [
+      "family",
+      "memory"
+    ],
+    "family-returned-room": [
+      "family",
+      "home"
+    ],
+    "family-every-year": [
+      "family",
+      "habit"
+    ],
+    "friendship-unequal-address": [
+      "friendship",
+      "dialogue"
+    ],
+    "friendship-old-referral": [
+      "friendship",
+      "memory"
+    ],
+    "friendship-return-book": [
+      "friendship",
+      "gift"
+    ],
+    "care-weekday-number": [
+      "care",
+      "dialogue"
+    ],
+    "care-third-party-story": [
+      "care",
+      "dialogue"
+    ],
+    "care-dropped-off-kit": [
+      "care",
+      "food"
+    ],
+    "family-ordinary-record": [
+      "family",
+      "memory"
+    ],
+    "friendship-host-signup": [
+      "friendship",
+      "habit"
+    ],
+    "care-quiet-sharing": [
+      "care",
+      "home"
+    ],
+    "last-bus-view": [
+      "travel",
+      "time",
+      "place"
+    ],
+    "address-of-a-bridge": [
+      "place",
+      "observe",
+      "travel"
+    ],
+    "travel-late-arrival": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "quiet-platform": [
+      "travel",
+      "time",
+      "observe"
+    ],
+    "changing-street-front": [
+      "place",
+      "observe",
+      "travel"
+    ],
+    "footprint-on-path": [
+      "nature",
+      "observe",
+      "travel"
+    ],
+    "flowers-in-map-work": [
+      "nature",
+      "observe",
+      "seasons"
+    ],
+    "cloud-next-town": [
+      "nature",
+      "observe",
+      "memory"
+    ],
+    "river-without-bridge": [
+      "place",
+      "travel",
+      "observe"
+    ],
+    "tide-lookout": [
+      "nature",
+      "place",
+      "observe"
+    ],
+    "mountain-halfway-around": [
+      "nature",
+      "travel",
+      "decision"
+    ],
+    "town-from-souvenir-counter": [
+      "travel",
+      "place",
+      "food"
     ]
   },
   "books": {
@@ -1214,6 +1426,14 @@
     "pa-unbuyable": [
       "food",
       "memory"
+    ],
+    "pc-galaxytrain": [
+      "travel",
+      "creativity"
+    ],
+    "pd-notice": [
+      "observe",
+      "learning"
     ]
   }
 }

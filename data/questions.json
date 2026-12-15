@@ -90,6 +90,22 @@
       {
         "id": "energy-cancel-plan",
         "text": "一度した約束を翌日には重く感じたとき、昨日の自分と今日の自分のどちらを信じる？"
+      },
+      {
+        "id": "save-the-clean-towel",
+        "text": "洗ったばかりのタオルをいちばん下に戻す。なぜ家の中でも順番を守りたくなる？"
+      },
+      {
+        "id": "wash-for-return",
+        "text": "出かける前に洗い物を片づけると、帰ってきた自分は何に助けられる？"
+      },
+      {
+        "id": "where-to-eat-alone",
+        "text": "家に食卓があるのに、台所で立ったまま食べたくなる日はどんな日？"
+      },
+      {
+        "id": "borrow-a-spoon",
+        "text": "隣から道具を借りて済ませる暮らしは、どんな条件なら気楽に続く？"
       }
     ]
   },
@@ -160,6 +176,22 @@
       {
         "id": "notice-workflow",
         "text": "毎日同じ仕事をしている人は、どんな小さな違いで「きょうはおかしい」と気づく？"
+      },
+      {
+        "id": "finished-something-at-work",
+        "text": "誰かに止められたわけでもない仕事を、自分で「ここまで」と決めるのはなぜ難しい？"
+      },
+      {
+        "id": "extra-pair-of-hands",
+        "text": "忙しそうな同僚を見て、手を貸すのと仕事を取り上げるのはどこで分かれる？"
+      },
+      {
+        "id": "customer-uses-it-differently",
+        "text": "作った人が想定しなかった使い方をされたら、それは失敗？ それとも発見？"
+      },
+      {
+        "id": "new-colleague-obvious-questions",
+        "text": "入ったばかりの人にしか聞けない質問を、職場はどうすれば聞き逃さずに済む？"
       }
     ]
   },
@@ -254,6 +286,54 @@
       {
         "id": "shared-grief-anniversary",
         "text": "同じ人を亡くしたのに、思い出す日が違うのはなぜ？"
+      },
+      {
+        "id": "family-photo-absent",
+        "text": "家族写真を見返すとき、写っていない撮影役のことを思い出せる？"
+      },
+      {
+        "id": "family-returned-room",
+        "text": "実家に残っている自分の部屋を、もう別の用途に使っていいと伝えるのはなぜ照れくさい？"
+      },
+      {
+        "id": "family-every-year",
+        "text": "毎年恒例だった家族の集まりを一度休んだら、何を引き継ぎたいかが見えてくる？"
+      },
+      {
+        "id": "friendship-unequal-address",
+        "text": "大人数の集まりでは親しいのに、二人きりだと話せない。そんな相手を友達と呼ぶ？"
+      },
+      {
+        "id": "friendship-old-referral",
+        "text": "友達を「昔からの友達」と紹介するとき、最近知ったその人のことも紹介できている？"
+      },
+      {
+        "id": "friendship-return-book",
+        "text": "借りていた本を返すとき、読み終わらなかったと正直に言うと何が変わる？"
+      },
+      {
+        "id": "care-weekday-number",
+        "text": "「困ったときはいつでも連絡して」より、「水曜の夕方なら出られる」のほうが頼みやすい？"
+      },
+      {
+        "id": "care-third-party-story",
+        "text": "誰かを支えている話を聞いてもらいたいとき、相手の事情をどこまで話していい？"
+      },
+      {
+        "id": "care-dropped-off-kit",
+        "text": "気遣って渡したおかずの容器を、返さなくていいと最初から言うと何が違う？"
+      },
+      {
+        "id": "family-ordinary-record",
+        "text": "家族の日々を残すなら、祝い事の写真とふだんの買い物メモでは、どちらが十年後にうれしい？"
+      },
+      {
+        "id": "friendship-host-signup",
+        "text": "集まる日はいつも同じ人が決めている。幹事を交代すると、会の楽しさはどう変わる？"
+      },
+      {
+        "id": "care-quiet-sharing",
+        "text": "支える相手のそばで自分の好きなことをするのは、付き添っていることになる？"
       }
     ]
   },
@@ -340,6 +420,34 @@
       {
         "id": "public-vs-photo",
         "text": "写真でよく見る広場に立つと、写真にはなかった何を最初に感じる？"
+      },
+      {
+        "id": "last-bus-view",
+        "text": "終バスの時刻を調べてから歩くと、同じ町の広さが変わるのはなぜ？"
+      },
+      {
+        "id": "address-of-a-bridge",
+        "text": "橋を渡っただけで町の雰囲気が切り替わるとき、境目は川の上にある？"
+      },
+      {
+        "id": "travel-late-arrival",
+        "text": "日が暮れてから知らない町に着くと、最初に何を目印にしたくなる？"
+      },
+      {
+        "id": "quiet-platform",
+        "text": "人が少ない駅で待っていると、通過する列車まで気になるのはなぜ？"
+      },
+      {
+        "id": "changing-street-front",
+        "text": "一本の通りで、店の正面とは反対側を歩くと何が見える？"
+      },
+      {
+        "id": "river-without-bridge",
+        "text": "見えているのに歩いて渡れない対岸は、近所と呼べる？"
+      },
+      {
+        "id": "town-from-souvenir-counter",
+        "text": "土産物売り場だけ見て、訪れた町のことをどこまで想像できる？"
       }
     ]
   },
@@ -414,6 +522,22 @@
       {
         "id": "same-book-other-storyteller",
         "text": "あらすじを知っている本でも、語ってくれる人が違うと読みたくなるのはなぜ？"
+      },
+      {
+        "id": "quotation-in-someone-elses-mouth",
+        "text": "本の一節だけ抜き出すと、書いた人とは別の人の考えに見えるのはなぜ？"
+      },
+      {
+        "id": "title-that-does-not-explain",
+        "text": "中身を言い当てていない題名のほうが、読み終わるとしっくりくることはある？"
+      },
+      {
+        "id": "dictionary-entry-example",
+        "text": "辞書の意味ではまだわからなかった言葉が、用例を一つ読んで使えるようになるのはなぜ？"
+      },
+      {
+        "id": "no-favorite-book",
+        "text": "好きな本を一冊だけ聞かれると、実際に好きな本より説明しやすい本を選んでしまう？"
       }
     ]
   },
@@ -488,6 +612,18 @@
       {
         "id": "equal-split-after-order",
         "text": "割り勘だと知っていたら頼まなかった料理の話は、いつなら切り出せる？"
+      },
+      {
+        "id": "receipt-for-staples",
+        "text": "毎週買う物が少しずつ値上がりしたとき、最初にそれを知らせるのは何？"
+      },
+      {
+        "id": "spending-to-keep-place",
+        "text": "長く続いてほしい店で買うものは、いま自分に必要なものでなくてもいい？"
+      },
+      {
+        "id": "leave-the-last-ten-yen",
+        "text": "少額すぎて回収しなかった立て替えを、あとから気にするのはなぜ？"
       }
     ]
   },
@@ -554,6 +690,18 @@
       {
         "id": "date-on-backside",
         "text": "昔の写真の裏に日付を書くと、思い出せることと忘れることは変わる？"
+      },
+      {
+        "id": "clock-cut-from-trip",
+        "text": "旅の帰り道は同じ時間かかるのに、行きより早く感じる日は何が違う？"
+      },
+      {
+        "id": "about-last-time",
+        "text": "毎年やっていたことの最後の年を、そのときにはなぜ覚えておけない？"
+      },
+      {
+        "id": "what-fits-in-queue",
+        "text": "列に並ばなくてよくなったら、並んでいる人たちの間にあった何がなくなる？"
       }
     ]
   },
@@ -628,6 +776,26 @@
       {
         "id": "mountain-hut-limits",
         "text": "山小屋では、便利さを少し手放すと何が見えてくる？"
+      },
+      {
+        "id": "footprint-on-path",
+        "text": "足跡しか見つからなかった日も、生きものを見に行ったと言える？"
+      },
+      {
+        "id": "flowers-in-map-work",
+        "text": "花が咲いている場所を地図に書き続けると、何の地図になっていく？"
+      },
+      {
+        "id": "cloud-next-town",
+        "text": "隣町では雨だったとあとで聞くと、自分の見た雲を思い返すのはなぜ？"
+      },
+      {
+        "id": "tide-lookout",
+        "text": "海がよく見える場所を探すとき、地図に加えて何を確かめる？"
+      },
+      {
+        "id": "mountain-halfway-around",
+        "text": "頂上まで行かずに折り返した山でも、次に来たくなるのはなぜ？"
       }
     ]
   },
@@ -714,6 +882,26 @@
       {
         "id": "picture-before-caption",
         "text": "作品の説明を先に読むと、自分の目で見る楽しさは減る？"
+      },
+      {
+        "id": "deliberately-leave-a-trace",
+        "text": "修理した跡を消さずに残すと、そのものの見え方はどう変わる？"
+      },
+      {
+        "id": "lose-the-tool-learn-the-motion",
+        "text": "愛用の道具が使えなくなったとき、自分が覚えていたのは道具の使い方だけだったと気づく？"
+      },
+      {
+        "id": "rule-you-choose-not-to-use",
+        "text": "遊びで使える近道を知っていても、あえて通りたくないときは何を楽しんでいる？"
+      },
+      {
+        "id": "many-versions-of-one-character",
+        "text": "同じ登場人物を描き直すたびに顔が変わるとき、何が残ればその人だと言える？"
+      },
+      {
+        "id": "games-without-a-scorekeeper",
+        "text": "点数をつけない遊びで、前より上手になったことはどうすればわかる？"
       }
     ]
   },
@@ -780,6 +968,18 @@
       {
         "id": "sharing-choice-with-future",
         "text": "一年後の自分に選び直す権利を残すなら、今日の決め方はどう変わる？"
+      },
+      {
+        "id": "walk-away-from-explanation",
+        "text": "説明すれば理解してもらえそうでも、あえて自分の選択を説明しないことはある？"
+      },
+      {
+        "id": "nice-choice-twice",
+        "text": "人から筋のいい選択だと褒められると、次も同じ選び方をしたくなる？"
+      },
+      {
+        "id": "private-trial-first",
+        "text": "続けるかどうかを決める前に、誰にも言わず一度だけ試してみる意味はある？"
       }
     ]
   }
