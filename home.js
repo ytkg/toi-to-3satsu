@@ -27,6 +27,7 @@ function shuffleExamples() {
   const memoryKey = '3satsu:recent-examples';
   const seen = new Set(examples.map(link => link.getAttribute('href')));
   seen.add(document.querySelector('.lead-link').getAttribute('href'));
+  document.querySelectorAll('.home-new a').forEach(link => seen.add(link.getAttribute('href')));
   try {
     const last = JSON.parse(sessionStorage.getItem(memoryKey) || '[]');
     if (Array.isArray(last)) last.forEach(url => seen.add(url));

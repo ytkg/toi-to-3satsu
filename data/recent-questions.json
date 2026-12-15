@@ -1,6 +1,9 @@
-[
-  "quiet-platform",
-  "date-on-backside",
-  "mountain-halfway-around",
-  "games-without-a-scorekeeper"
-]
+{
+  "updated": "2026-12-15",
+  "ids": [
+    "quiet-platform",
+    "date-on-backside",
+    "mountain-halfway-around",
+    "games-without-a-scorekeeper"
+  ]
+}

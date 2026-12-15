@@ -16,4 +16,4 @@ Reactで静的HTMLを生成し、GitHub Pagesから公開します。日本語�
 
 横断タグは `data/tags.json` で管理します。既存のテーマ（カテゴリー）とは別に、公開する問いと本へそれぞれ1〜3個を設定します。
 
-トップの「新着の問い」は `data/recent-questions.json` を新しい順に更新します。日替わりの「今日の問い」は既存の問いから日本時間で選ぶ別枠です。問い一覧は `/questions/`、横断する選書特集は `/features/` です。
+トップの「新着の問い」は `data/recent-questions.json` の `ids` を新しい順に並べ、`updated` に実際の追加日を入れます。日替わりの「今日の問い」は既存の問いから日本時間で選ぶ別枠です。問い一覧は `/questions/`、横断する選書特集は `/features/` です。

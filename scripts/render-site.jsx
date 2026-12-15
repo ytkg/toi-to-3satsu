@@ -255,16 +255,21 @@ const dailyLead = [
   ['034', '通っていた人にとって、その店は買い物の場所だけだったのでしょうか。閉じた扉の向こうを考えます。'],
   ['079', '何月かを見なくても、もうその季節だとわかるときがあります。自分が拾っている手がかりを探す3冊です。'],
   ['041', '行ったことがない場所にも、もう自分なりの眺めがある。知らない土地にどうしてそんな風景を持てるのか考えます。'],
-  ['quiet-platform', '次の便を待っているだけなのに、乗るつもりのない列車に目が行く。目的地の手前にある旅を考える3冊です。'],
+  ['036', '予定どおりに歩いた道より、曲がり損ねて入った道のほうが妙に残る。覚えているのは景色か、見つけたときの驚きか。'],
   ['footprint-on-path', '姿は見えなくても、何かが通った跡は見つかる。見たことと、そこから想像したことを分けてみます。'],
   ['river-without-bridge', '見える距離と、歩ける距離。川を挟んで、二つの近さを見比べる3冊です。'],
   ['wild-seed-in-pot', '抜くつもりで近づいたら、思ったより見事な葉だった。予定しなかったものと暮らす話です。'],
   ['picture-before-caption', '解説の言葉を一つ借りると、自分の目で見ていたものはどう変わるのか。作品と説明のあいだを歩きます。'],
-  ['date-on-backside', '日付を残すと、その前後まで思い出せることがあります。逆に、記録に収まらなかったものはどこに置けるでしょう。'],
+  ['063', 'カメラを向けなかった日のことは、どこから思い出せるのでしょう。写っていないものを手がかりに、記憶をたどる3冊です。'],
 ];
-const recentQuestionIds = read('data/recent-questions.json');
-if (!Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
+const {updated: recentDate, ids: recentQuestionIds} = read('data/recent-questions.json');
+if (!/^\d{4}-\d{2}-\d{2}$/.test(recentDate) || !Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
     new Set(recentQuestionIds).size !== recentQuestionIds.length) fail('Invalid recent question list');
+recentQuestionIds.forEach(editorialQuestion);
+const newQuestionIds = new Set(recentQuestionIds);
+const dailyChoices = dailyLead.filter(([id]) => !newQuestionIds.has(id));
+if (dailyChoices.length < 2) fail('Not enough previous questions for daily picks');
+const dateLabel = recentDate.split('-').slice(1).map(Number).join('/');
 
 function evenlySpaced(items, limit) {
   if (items.length <= limit) return items;
@@ -272,9 +277,12 @@ function evenlySpaced(items, limit) {
 }
 
 function SampleQuestions() {
-  const examples = ['006', '043', '076'].map(editorialQuestion);
-  const sampleData = archive.filter(g => g.live.length).map(g => [
-    g.title, evenlySpaced(g.live, 10).map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
+  const sampleGroups = archive.map(g => [g, g.live.filter(q => !newQuestionIds.has(q.id))])
+    .filter(([, questions]) => questions.length);
+  const examples = sampleGroups.map(([, questions]) => questions.find(q => q.id !== dailyChoices[0][0]))
+    .filter(Boolean).slice(0, 3).map(q => editorialQuestion(q.id));
+  const sampleData = sampleGroups.map(([g, questions]) => [
+    g.title, evenlySpaced(questions, 10).map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
   ]);
   return <section className="examples home-discover" aria-labelledby="examples-heading">
     <h2 id="examples-heading">たとえば、こんな問い</h2>
@@ -286,13 +294,13 @@ function SampleQuestions() {
     </li>)}</ul>
     <script type="application/json" id="home-samples" dangerouslySetInnerHTML={{__html: JSON.stringify({
       samples: sampleData, categories: archive.map(g => g.id),
-      daily: dailyLead.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => thumb(book))]),
+      daily: dailyChoices.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => thumb(book))]),
     }).replaceAll('<', '\\u003c')}} />
   </section>;
 }
 
 function Home() {
-  const [fallbackId, fallbackTeaser] = dailyLead[0];
+  const [fallbackId, fallbackTeaser] = dailyChoices[0];
   const lead = editorialQuestion(fallbackId);
   const routes = [
     ['questions/', '問いから探す', '気になる言葉やカテゴリーから'],
@@ -317,7 +325,7 @@ function Home() {
       </div>
     </section>
     <section className="home-new" aria-labelledby="home-new-title">
-      <h2 id="home-new-title">新着の問い</h2>
+      <div className="fresh-heading"><h2 id="home-new-title">新着の問い</h2><time dateTime={recentDate}>{dateLabel} 更新</time></div>
       <ul role="list">{recentQuestionIds.slice(0, 4).map(editorialQuestion).map(q => <li key={q.id}>
         <a href={`questions/${q.id}/`}><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></a>
       </li>)}</ul>
@@ -326,8 +334,8 @@ function Home() {
     <section className="home-features" aria-labelledby="home-feature-title">
       <h2 id="home-feature-title">特集</h2>
       <ul className="feature-list" role="list">{featureSets.map(f => <li className="feature-entry" key={f.id}>
-        <Spot art={printByFeature[f.id]} className="feature-print" lazy />
         <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
+        <Spot art={printByFeature[f.id]} className="feature-print" lazy />
       </li>)}</ul>
       <a className="feature-all" href="features/">特集をまとめて見る <span aria-hidden="true">→</span></a>
     </section>
@@ -364,7 +372,7 @@ function QuestionIndex() {
     seo={{ path: 'questions/', title: '問いを探す', description: '選書帖の問いを検索したり、暮らしや仕事などのカテゴリーから見つけたりできます。' }}>
     <div className="hero spotted-hero"><div><p className="issue"><span>選書帖</span></p><h1>問いを探す</h1></div><Spot art="notebook" root="../" /></div>
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
-      <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
+      <h2 className="sr" id="archive-title">問い一覧</h2>
       <Search kind="question" label="問いの言葉で検索" placeholder="例：時間、暮らし" status={`全${questionById.size}問`}
         tagHref="../tags/questions/" tagLabel="タグから問いを探す" />
       <section id="question-results" aria-label="検索結果" hidden />
@@ -418,8 +426,8 @@ function Features() {
       <h1>特集</h1><p className="intro">問いを三つずつ、ひとつの読み順に。散歩の途中で寄り道するように読めます。</p></div>
     <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
       <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
-      <Spot art={printByFeature[f.id]} root="../" className="feature-print" />
       <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
+      <Spot art={printByFeature[f.id]} root="../" className="feature-print" />
       <ul>{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>)}</div>
   </Site>;
@@ -431,9 +439,9 @@ function BookIndex() {
     return x < y ? -1 : x > y ? 1 : a.localeCompare(b);
   });
   return <Site root="../" style="../style.css" activeBooks scripts={['search.js']}
-    seo={{ path: 'books/', title: '本から問いを探す', description: '選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。' }}>
+    seo={{ path: 'books/', title: '本から探す', description: '選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。' }}>
     <div className="hero spotted-hero">
-      <div><p className="issue"><span>選書帖</span></p><h1>本から問いを探す</h1></div>
+      <div><p className="issue"><span>選書帖</span></p><h1>本から探す</h1><p className="intro">本を選ぶと、その本を取り上げた問いが読めます。</p></div>
       <Spot art="book-stack" root="../" />
     </div>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
@@ -537,6 +545,20 @@ function MoreQuestions({ q, group }) {
   </section>;
 }
 
+function FeatureReadingOrder({ id }) {
+  const features = featureSets.filter(feature => feature.ids.includes(id));
+  if (!features.length) return null;
+  return <nav className="feature-reading" aria-label="特集の読み順">{features.map(feature => {
+    const step = feature.ids.indexOf(id);
+    const nextId = feature.ids[step + 1], next = nextId && editorialQuestion(nextId);
+    return <div className="feature-step" key={feature.id}>
+      <p><span>特集</span> <a href={`../../features/#${feature.id}`}>{feature.title}</a>
+        <span className="feature-position">{step + 1} / {feature.ids.length}</span></p>
+      {next && <a className="feature-next" href={`../${next.id}/`}>次の問い：{next.text} <span aria-hidden="true">→</span></a>}
+    </div>;
+  })}</nav>;
+}
+
 function Question({ q, group }) {
   const selection = selections[q.id];
   const path = `questions/${q.id}/`;
@@ -551,11 +573,16 @@ function Question({ q, group }) {
         <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
+          <details className="selection-toc">
+            <summary>3冊の書名を見る</summary>
+            <ol>{selection.map(({book}) => <li key={book}><a href={`#selection-${book}`}>{books[book].title}</a></li>)}</ol>
+          </details>
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
         <TagLinks list={tags.questions[q.id]} mode="questions" />
       </article>
+      <FeatureReadingOrder id={q.id} />
       <MoreQuestions q={q} group={group} />
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
     <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../#q-${q.id}` : '../'}>問い一覧へ戻る</a></nav>
@@ -576,7 +603,7 @@ function BookDetail({ id }) {
       </div>
     </div>
     <section aria-labelledby="related-questions">
-      <div className="section-heading spotted-heading"><h2 id="related-questions">この本を選んだ問い</h2><Spot art="book-stack" root="../../" className="small-spot" lazy /></div>
+      <div className="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
       <ul className="related-questions">{related.map(q => <li key={q.id}><a href={`../../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>
     <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本の一覧へ戻る</a></nav>
