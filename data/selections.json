@@ -1,0 +1,1701 @@
+{
+  "books": {
+    "art": {
+      "title": "いのちの車窓から",
+      "author": "星野源",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028046991"
+    },
+    "biblia": {
+      "title": "ビブリア古書堂の事件手帖 ～栞子さんと奇妙な客人たち～",
+      "author": "三上延",
+      "url": "https://www.kadokawa.co.jp/product/201101000190/"
+    },
+    "bird": {
+      "title": "僕には鳥の言葉がわかる",
+      "author": "鈴木俊貴",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033880717"
+    },
+    "body": {
+      "title": "ぼくはイエローでホワイトで、ちょっとブルー",
+      "author": "ブレイディみかこ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000134-I000421026"
+    },
+    "bookviews": {
+      "title": "本屋百景 独立系書店をめぐりめぐる",
+      "author": "井上理津子",
+      "url": "https://www.kodansha.co.jp/book/products/0000424281"
+    },
+    "bugs": {
+      "title": "バッタを倒しにアフリカへ",
+      "author": "前野ウルド浩太郎",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000038-I3977798"
+    },
+    "cat": {
+      "title": "旅猫リポート",
+      "author": "有川浩",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I024048301"
+    },
+    "chance": {
+      "title": "偶然性の問題",
+      "author": "九鬼周造",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001098576"
+    },
+    "chat": {
+      "title": "聞く技術 聞いてもらう技術",
+      "author": "東畑開人",
+      "url": "https://www.chikumashobo.co.jp/product/9784480075093/"
+    },
+    "chih": {
+      "title": "千年の読書",
+      "author": "三砂慶明",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031889499"
+    },
+    "choice": {
+      "title": "選択の科学",
+      "author": "シーナ・アイエンガー",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011032701"
+    },
+    "city": {
+      "title": "アメリカ大都市の死と生",
+      "author": "ジェイン・ジェイコブズ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010857531"
+    },
+    "conv": {
+      "title": "コンビニ人間",
+      "author": "村田沙耶香",
+      "url": "https://books.bunshun.jp/ud/book/num/9784167911300"
+    },
+    "cook": {
+      "title": "きのう何食べた？",
+      "author": "よしながふみ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029711025"
+    },
+    "creative": {
+      "title": "The Creative Habit",
+      "author": "トワイラ・サープ",
+      "url": "https://www.simonandschuster.com/books/The-Creative-Habit/Twyla-Tharp/9781439106563"
+    },
+    "diary": {
+      "title": "富士日記",
+      "author": "武田百合子",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E5%AF%8C%E5%A3%AB%E6%97%A5%E8%A8%98+%E6%AD%A6%E7%94%B0%E7%99%BE%E5%90%88%E5%AD%90"
+    },
+    "earth": {
+      "title": "植物はすごい",
+      "author": "田中修",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023802795"
+    },
+    "end": {
+      "title": "反応しない練習",
+      "author": "草薙龍瞬",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026589689"
+    },
+    "forest": {
+      "title": "樹木たちの知られざる生活",
+      "author": "ペーター・ヴォールレーベン",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028164402"
+    },
+    "friend": {
+      "title": "友だち幻想",
+      "author": "菅野仁",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009316611"
+    },
+    "frugal": {
+      "title": "節約の王道",
+      "author": "林望",
+      "url": "https://ci.nii.ac.jp/ncid/BA91717974"
+    },
+    "game": {
+      "title": "遊びと人間",
+      "author": "ロジェ・カイヨワ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002039969"
+    },
+    "gamework": {
+      "title": "ゲームデザイン脳 桝田省治の発想とワザ",
+      "author": "桝田省治",
+      "url": "https://gihyo.jp/book/2010/978-4-7741-4192-3"
+    },
+    "give": {
+      "title": "贈与論",
+      "author": "マルセル・モース",
+      "url": "https://www.chikumashobo.co.jp/product/9784480091994/"
+    },
+    "grow": {
+      "title": "マインドセット",
+      "author": "キャロル・S・ドゥエック",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027008335"
+    },
+    "habit": {
+      "title": "ジェームズ・クリアー式 複利で伸びる1つの習慣",
+      "author": "ジェームズ・クリアー",
+      "url": "https://www.panrolling.com/books/ph/ph91.html"
+    },
+    "hand": {
+      "title": "手の倫理",
+      "author": "伊藤亜紗",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030655149"
+    },
+    "house": {
+      "title": "家守綺譚",
+      "author": "梨木香歩",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004341915"
+    },
+    "idea": {
+      "title": "アイデアのつくり方",
+      "author": "ジェームス・W・ヤング",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001948091"
+    },
+    "letters": {
+      "title": "翻訳できない世界のことば",
+      "author": "エラ・フランシス・サンダース",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000038-I3512635"
+    },
+    "long": {
+      "title": "長いお別れ",
+      "author": "中島京子",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E9%95%B7%E3%81%84%E3%81%8A%E5%88%A5%E3%82%8C+%E4%B8%AD%E5%B3%B6%E4%BA%AC%E5%AD%90"
+    },
+    "machibook": {
+      "title": "まちの本屋",
+      "author": "田口幹人",
+      "url": "https://www.poplar.co.jp/book/search/result/archive/8101380.html"
+    },
+    "man": {
+      "title": "夜と霧",
+      "author": "ヴィクトール・E・フランクル",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E5%A4%9C%E3%81%A8%E9%9C%A7"
+    },
+    "map": {
+      "title": "地図と拳",
+      "author": "小川哲",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000073-I12933628"
+    },
+    "meal": {
+      "title": "日日是好日",
+      "author": "森下典子",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009760478"
+    },
+    "memory": {
+      "title": "失われた時を求めて",
+      "author": "マルセル・プルースト",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001270654"
+    },
+    "money": {
+      "title": "お金のむこうに人がいる",
+      "author": "田内学",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031682124"
+    },
+    "nature": {
+      "title": "センス・オブ・ワンダー",
+      "author": "レイチェル・カーソン",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033374371"
+    },
+    "never": {
+      "title": "読んでいない本について堂々と語る方法",
+      "author": "ピエール・バイヤール",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009980270"
+    },
+    "not": {
+      "title": "しないことリスト",
+      "author": "pha",
+      "url": "https://www.hanmoto.com/bd/isbn/9784479307235"
+    },
+    "other": {
+      "title": "他者と働く",
+      "author": "宇田川元一",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029964459"
+    },
+    "path": {
+      "title": "キャリア・アンカー",
+      "author": "エドガー・H・シャイン",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%BB%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%BC+%E3%82%A8%E3%83%89%E3%82%AC%E3%83%BC%E3%83%BBH%E3%83%BB%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3"
+    },
+    "play": {
+      "title": "ホモ・ルーデンス",
+      "author": "ヨハン・ホイジンガ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I34211100676781"
+    },
+    "quiet": {
+      "title": "内向型人間の時代",
+      "author": "スーザン・ケイン",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000038-I2208036"
+    },
+    "repair": {
+      "title": "The Right to Repair",
+      "author": "アーロン・パーザナウスキー",
+      "url": "https://www.cambridge.org/core/books/right-to-repair/D4FBBD5AE06602029E8680BDC7FA93A6"
+    },
+    "sea": {
+      "title": "魚食の人類史 出アフリカから日本列島へ",
+      "author": "島泰三",
+      "url": "https://www.nhk-book.co.jp/detail/000000912642020.html"
+    },
+    "sense": {
+      "title": "目の見えない人は世界をどう見ているのか",
+      "author": "伊藤亜紗",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026290734"
+    },
+    "steal": {
+      "title": "クリエイティブの授業",
+      "author": "オースティン・クレオン",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%81%AE%E6%8E%88%E6%A5%AD+%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%AF%E3%83%AC%E3%82%AA%E3%83%B3"
+    },
+    "stuff": {
+      "title": "ぼくたちに、もうモノは必要ない。",
+      "author": "佐々木典士",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026417316"
+    },
+    "team": {
+      "title": "恐れのない組織",
+      "author": "エイミー・C・エドモンドソン",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031236445"
+    },
+    "time": {
+      "title": "モモ",
+      "author": "ミヒャエル・エンデ",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E3%83%A2%E3%83%A2"
+    },
+    "today": {
+      "title": "今日の人生",
+      "author": "益田ミリ",
+      "url": "https://mishimasha.com/books/9784903908946/"
+    },
+    "town": {
+      "title": "路上観察学入門",
+      "author": "赤瀬川原平・藤森照信・南伸坊 編",
+      "url": "https://www.chikumashobo.co.jp/product/9784480853158/"
+    },
+    "train": {
+      "title": "東京の生活史",
+      "author": "岸政彦 編",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031608184"
+    },
+    "travel": {
+      "title": "深夜特急",
+      "author": "沢木耕太郎",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E6%B7%B1%E5%A4%9C%E7%89%B9%E6%80%A5+%E6%B2%A2%E6%9C%A8%E8%80%95%E5%A4%AA%E9%83%8E"
+    },
+    "under": {
+      "title": "ケアの倫理",
+      "author": "岡野八代",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033234035"
+    },
+    "value": {
+      "title": "なぜこの店で買ってしまうのか ―ショッピングの科学―",
+      "author": "パコ・アンダーヒル",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000090406/"
+    },
+    "walk": {
+      "title": "歩くという哲学",
+      "author": "フレデリック・グロ",
+      "url": "https://www.yamakei.co.jp/products/2823350020.html"
+    },
+    "write": {
+      "title": "文章読本",
+      "author": "谷崎潤一郎",
+      "url": "https://ndlsearch.ndl.go.jp/search?keyword=%E6%96%87%E7%AB%A0%E8%AA%AD%E6%9C%AC+%E8%B0%B7%E5%B4%8E%E6%BD%A4%E4%B8%80%E9%83%8E"
+    }
+  },
+  "questions": {
+    "002": [
+      {
+        "book": "today",
+        "reason": "何でもない一日の手触りを拾う。"
+      },
+      {
+        "book": "time",
+        "reason": "効率で測れない時間を守る。"
+      },
+      {
+        "book": "not",
+        "reason": "やらないことを先に決める。"
+      }
+    ],
+    "003": [
+      {
+        "book": "stuff",
+        "reason": "残した物に選択が表れる。"
+      },
+      {
+        "book": "give",
+        "reason": "誰に渡すかに注目する。"
+      },
+      {
+        "book": "repair",
+        "reason": "手放す以外の選択肢を考える。"
+      }
+    ],
+    "004": [
+      {
+        "book": "diary",
+        "reason": "記録から当時の視線を取り戻す。"
+      },
+      {
+        "book": "memory",
+        "reason": "小さな物が記憶を呼び戻す。"
+      },
+      {
+        "book": "stuff",
+        "reason": "物と過去の自分を分けてみる。"
+      }
+    ],
+    "005": [
+      {
+        "book": "cook",
+        "reason": "献立の反復から二人の違いを読む。"
+      },
+      {
+        "book": "meal",
+        "reason": "同じ形のなかの季節差を知る。"
+      },
+      {
+        "book": "diary",
+        "reason": "質素な日々の食事にも記録する違いがある。"
+      }
+    ],
+    "006": [
+      {
+        "book": "time",
+        "reason": "節約した時間の行き先を疑う。"
+      },
+      {
+        "book": "habit",
+        "reason": "一日を細かな行動の積み重ねで見る。"
+      },
+      {
+        "book": "today",
+        "reason": "効率に表れない一日を描く。"
+      }
+    ],
+    "007": [
+      {
+        "book": "house",
+        "reason": "住まいを人間だけの所有物として見ない。"
+      },
+      {
+        "book": "stuff",
+        "reason": "落ち着くために足すのでなく減らす。"
+      },
+      {
+        "book": "under",
+        "reason": "物だけでなく支え合いから安心を考える。"
+      }
+    ],
+    "008": [
+      {
+        "book": "habit",
+        "reason": "意志より続く仕組みに注目する。"
+      },
+      {
+        "book": "meal",
+        "reason": "型を繰り返すうちに違いがわかる。"
+      },
+      {
+        "book": "not",
+        "reason": "自分を責める前に習慣の前提を問う。"
+      }
+    ],
+    "009": [
+      {
+        "book": "time",
+        "reason": "空白にこそ時間の感触がある。"
+      },
+      {
+        "book": "walk",
+        "reason": "予定の外を歩く意味を考える。"
+      },
+      {
+        "book": "not",
+        "reason": "予定を入れないことを選択として扱う。"
+      }
+    ],
+    "010": [
+      {
+        "book": "cook",
+        "reason": "味付けに二人の暮らしが重なる。"
+      },
+      {
+        "book": "give",
+        "reason": "料理を一方通行でない贈り物として見る。"
+      },
+      {
+        "book": "diary",
+        "reason": "一緒に食べる相手が記録の温度を変える。"
+      }
+    ],
+    "011": [
+      {
+        "book": "repair",
+        "reason": "しまう以外の守り方を知る。"
+      },
+      {
+        "book": "stuff",
+        "reason": "使わない愛着を問い直す。"
+      },
+      {
+        "book": "meal",
+        "reason": "道具を反復の中で大切にする。"
+      }
+    ],
+    "012": [
+      {
+        "book": "path",
+        "reason": "どんな条件なら仕事が自分に合うか考える。"
+      },
+      {
+        "book": "play",
+        "reason": "仕事の外で遊びが保つ自由を読む。"
+      },
+      {
+        "book": "art",
+        "reason": "作る仕事と暮らしの境目を見る。"
+      }
+    ],
+    "013": [
+      {
+        "book": "habit",
+        "reason": "成果だけでなく次につながる行動を数える。"
+      },
+      {
+        "book": "time",
+        "reason": "速さと豊かさを別々に測る。"
+      },
+      {
+        "book": "not",
+        "reason": "今日進めないものを選ぶ。"
+      }
+    ],
+    "014": [
+      {
+        "book": "quiet",
+        "reason": "考える間を置くから聞こえる声がある。"
+      },
+      {
+        "book": "chat",
+        "reason": "質問する前に聞かれる安心を作る。"
+      },
+      {
+        "book": "team",
+        "reason": "発言しないほうが得な仕組みを疑う。"
+      }
+    ],
+    "015": [
+      {
+        "book": "other",
+        "reason": "違う役割の相手と関係を作り直す。"
+      },
+      {
+        "book": "under",
+        "reason": "任せることと見捨てることを分ける。"
+      },
+      {
+        "book": "team",
+        "reason": "一人の手柄ではなく学習を支える。"
+      }
+    ],
+    "016": [
+      {
+        "book": "team",
+        "reason": "早い失敗報告を不利にしない。"
+      },
+      {
+        "book": "grow",
+        "reason": "失敗を能力の証明から学びに動かす。"
+      },
+      {
+        "book": "other",
+        "reason": "責任の押しつけでなく前提の違いを見る。"
+      }
+    ],
+    "017": [
+      {
+        "book": "grow",
+        "reason": "技能の巧拙と学びの支援を分ける。"
+      },
+      {
+        "book": "habit",
+        "reason": "上手な人の暗黙の手順を小さくする。"
+      },
+      {
+        "book": "other",
+        "reason": "教える相手とは違う前提で働いている。"
+      }
+    ],
+    "018": [
+      {
+        "book": "under",
+        "reason": "見えにくい支えを価値として数える。"
+      },
+      {
+        "book": "money",
+        "reason": "値段の先に働く人を置く。"
+      },
+      {
+        "book": "train",
+        "reason": "記録されにくい仕事を生活の語りから拾う。"
+      }
+    ],
+    "019": [
+      {
+        "book": "hand",
+        "reason": "触れる行為にしかない調整を見る。"
+      },
+      {
+        "book": "meal",
+        "reason": "型や手間が変化を知らせる。"
+      },
+      {
+        "book": "repair",
+        "reason": "直す余地が奪われる不便を見直す。"
+      }
+    ],
+    "020": [
+      {
+        "book": "quiet",
+        "reason": "刺激の少ない時間を必要とする人から考える。"
+      },
+      {
+        "book": "friend",
+        "reason": "一人でいる権利とつながりを両立させる。"
+      },
+      {
+        "book": "chat",
+        "reason": "孤立を人数でなく話せる相手から考える。"
+      }
+    ],
+    "021": [
+      {
+        "book": "path",
+        "reason": "名刺より働き続けたい理由を言葉にする。"
+      },
+      {
+        "book": "conv",
+        "reason": "仕事と人格が重なる場面から問う。"
+      },
+      {
+        "book": "money",
+        "reason": "受け取る人に何を渡しているかで語る。"
+      }
+    ],
+    "022": [
+      {
+        "book": "end",
+        "reason": "返信を待つ時間の自分の反応を見る。"
+      },
+      {
+        "book": "friend",
+        "reason": "連絡頻度と関係の濃さを分ける。"
+      },
+      {
+        "book": "chat",
+        "reason": "欲しかったのが回答か理解かを見直す。"
+      }
+    ],
+    "023": [
+      {
+        "book": "friend",
+        "reason": "頻度より無理なくつながれる距離。"
+      },
+      {
+        "book": "cat",
+        "reason": "移動の先で過去の関係が姿を見せる。"
+      },
+      {
+        "book": "art",
+        "reason": "会っていない時間も含めた親しさ。"
+      }
+    ],
+    "024": [
+      {
+        "book": "chat",
+        "reason": "理解したと言う前に聞く。"
+      },
+      {
+        "book": "hand",
+        "reason": "身体の違いを勝手に埋めない。"
+      },
+      {
+        "book": "other",
+        "reason": "異なる前提を見えるところまで出す。"
+      }
+    ],
+    "025": [
+      {
+        "book": "chat",
+        "reason": "近さとは別に聞いてもらえる余地を作る。"
+      },
+      {
+        "book": "friend",
+        "reason": "同じ相手を完全に理解することを前提にしない。"
+      },
+      {
+        "book": "cook",
+        "reason": "一緒に食べる日常と口に出せないこと。"
+      }
+    ],
+    "026": [
+      {
+        "book": "long",
+        "reason": "家族に積み重なる記憶と役割の変化。"
+      },
+      {
+        "book": "diary",
+        "reason": "暮らしの小さな癖から関係を見直す。"
+      },
+      {
+        "book": "body",
+        "reason": "親の言葉と子の経験が一致しないとき。"
+      }
+    ],
+    "027": [
+      {
+        "book": "friend",
+        "reason": "関係を戻さずに距離を取れる。"
+      },
+      {
+        "book": "end",
+        "reason": "相手の応答とは別に自分の反応を扱う。"
+      },
+      {
+        "book": "man",
+        "reason": "変えられない過去とこれからの態度を分ける。"
+      }
+    ],
+    "028": [
+      {
+        "book": "quiet",
+        "reason": "一人が回復になることを思い出す。"
+      },
+      {
+        "book": "chat",
+        "reason": "相談するまで相手を待てる関係。"
+      },
+      {
+        "book": "friend",
+        "reason": "接近と離脱を繰り返せる距離。"
+      }
+    ],
+    "029": [
+      {
+        "book": "cook",
+        "reason": "わざわざ話題を作らない食卓を読む。"
+      },
+      {
+        "book": "hand",
+        "reason": "言葉だけではない相手との調整。"
+      },
+      {
+        "book": "friend",
+        "reason": "沈黙を親しさの試験にしなくていい。"
+      }
+    ],
+    "030": [
+      {
+        "book": "give",
+        "reason": "返し切れない贈り物の働き。"
+      },
+      {
+        "book": "today",
+        "reason": "一見小さなやりとりが残る理由。"
+      },
+      {
+        "book": "cat",
+        "reason": "道中で出会う相手が旅の輪郭を変える。"
+      }
+    ],
+    "031": [
+      {
+        "book": "cat",
+        "reason": "異なる道を歩いても語れる記憶。"
+      },
+      {
+        "book": "friend",
+        "reason": "同じ暮らしをしなくても残る距離。"
+      },
+      {
+        "book": "long",
+        "reason": "同じ記憶を共有できなくなった先の関係。"
+      }
+    ],
+    "032": [
+      {
+        "book": "town",
+        "reason": "使い慣れた道筋の外で見える物。"
+      },
+      {
+        "book": "walk",
+        "reason": "目的地のない移動を試す。"
+      },
+      {
+        "book": "city",
+        "reason": "道に出る安心が生まれる条件を読む。"
+      }
+    ],
+    "033": [
+      {
+        "book": "train",
+        "reason": "名所ではなく住民の語りから街を知る。"
+      },
+      {
+        "book": "city",
+        "reason": "見に来る人と使い続ける人の違い。"
+      },
+      {
+        "book": "travel",
+        "reason": "移動者に見える風景と見えない暮らし。"
+      }
+    ],
+    "034": [
+      {
+        "book": "machibook",
+        "reason": "店と街の関係を現場から見る。"
+      },
+      {
+        "book": "city",
+        "reason": "店が往来や居合わせを支えること。"
+      },
+      {
+        "book": "train",
+        "reason": "街の変化を一人ずつの記憶から見る。"
+      }
+    ],
+    "035": [
+      {
+        "book": "bookviews",
+        "reason": "繰り返し訪ねたくなる場所の個性。"
+      },
+      {
+        "book": "city",
+        "reason": "通りの目と顔見知りが生む安心。"
+      },
+      {
+        "book": "conv",
+        "reason": "仕事場が自分の場所になる例。"
+      }
+    ],
+    "036": [
+      {
+        "book": "walk",
+        "reason": "徒歩の遅さが考える余裕を作る。"
+      },
+      {
+        "book": "town",
+        "reason": "移動の途中の物を主役にする。"
+      },
+      {
+        "book": "memory",
+        "reason": "道の感覚がつくる私的な地図。"
+      }
+    ],
+    "037": [
+      {
+        "book": "travel",
+        "reason": "荷物を減らしたとき見える旅の段取り。"
+      },
+      {
+        "book": "stuff",
+        "reason": "持ち物に託した安心を数え直す。"
+      },
+      {
+        "book": "walk",
+        "reason": "移動を所有より身軽さから見る。"
+      }
+    ],
+    "038": [
+      {
+        "book": "conv",
+        "reason": "旅先でも同じ手順で動ける店の安心。"
+      },
+      {
+        "book": "travel",
+        "reason": "未知の場所で休息を取る人を読む。"
+      },
+      {
+        "book": "cook",
+        "reason": "慣れた味が落ち着く理由を食卓から考える。"
+      }
+    ],
+    "039": [
+      {
+        "book": "train",
+        "reason": "一つの街に重なる別々の人生。"
+      },
+      {
+        "book": "town",
+        "reason": "見慣れた風景にまだ見落としがある。"
+      },
+      {
+        "book": "house",
+        "reason": "動かない家に思わぬものが訪れる。"
+      }
+    ],
+    "040": [
+      {
+        "book": "city",
+        "reason": "車内から見えない歩道の人の使い方。"
+      },
+      {
+        "book": "walk",
+        "reason": "足の速さが風景の縮尺を変える。"
+      },
+      {
+        "book": "town",
+        "reason": "看板や段差を見逃さない目を借りる。"
+      }
+    ],
+    "041": [
+      {
+        "book": "map",
+        "reason": "地図が現地より先に想像を作る。"
+      },
+      {
+        "book": "travel",
+        "reason": "旅の計画と実際の道筋を比べる。"
+      },
+      {
+        "book": "memory",
+        "reason": "足を運ぶ前に景色が記憶の一部になる。"
+      }
+    ],
+    "042": [
+      {
+        "book": "sense",
+        "reason": "見えること以外の表現を借りる。"
+      },
+      {
+        "book": "letters",
+        "reason": "ぴったりの言葉が外の言語にあるかもしれない。"
+      },
+      {
+        "book": "cook",
+        "reason": "味わいを場面ごと描いて渡す。"
+      }
+    ],
+    "043": [
+      {
+        "book": "cat",
+        "reason": "呼ぶ言葉に世話する側の関係が出る。"
+      },
+      {
+        "book": "letters",
+        "reason": "呼び分けが見せる関係の細部。"
+      },
+      {
+        "book": "conv",
+        "reason": "役割の名前が人を見る枠になる。"
+      }
+    ],
+    "044": [
+      {
+        "book": "diary",
+        "reason": "書いた時点で昨日と今日が区切られる。"
+      },
+      {
+        "book": "today",
+        "reason": "小さな日常を見つける練習になる。"
+      },
+      {
+        "book": "art",
+        "reason": "暮らしを言葉に整える過程を見る。"
+      }
+    ],
+    "045": [
+      {
+        "book": "memory",
+        "reason": "何を読んだかより、いつの自分かを問う。"
+      },
+      {
+        "book": "never",
+        "reason": "本との関係は読了だけではない。"
+      },
+      {
+        "book": "grow",
+        "reason": "同じ作品に別の見方が身につく。"
+      }
+    ],
+    "046": [
+      {
+        "book": "chih",
+        "reason": "一冊を自分の暮らしに引き寄せる起点。"
+      },
+      {
+        "book": "write",
+        "reason": "感想の曖昧さを文の細部から考える。"
+      },
+      {
+        "book": "never",
+        "reason": "完璧な説明よりどんな本として記憶するか。"
+      }
+    ],
+    "047": [
+      {
+        "book": "steal",
+        "reason": "影響を隠さず組み直す作り方。"
+      },
+      {
+        "book": "write",
+        "reason": "自分の文に型が混ざることを考える。"
+      },
+      {
+        "book": "idea",
+        "reason": "離れた素材の組み合わせとして見る。"
+      }
+    ],
+    "048": [
+      {
+        "book": "letters",
+        "reason": "ひとことで呼べると気づく感情がある。"
+      },
+      {
+        "book": "sense",
+        "reason": "名のなかった感覚の区別を知る。"
+      },
+      {
+        "book": "body",
+        "reason": "新しく知った言葉で身近な社会を見直す。"
+      }
+    ],
+    "049": [
+      {
+        "book": "write",
+        "reason": "省略と余白を文章の働きとして考える。"
+      },
+      {
+        "book": "diary",
+        "reason": "書かれた具体物から省かれた部分を想像する。"
+      },
+      {
+        "book": "never",
+        "reason": "書かれていない背景を読者が補う。"
+      }
+    ],
+    "050": [
+      {
+        "book": "never",
+        "reason": "読んでいない、途中まで、忘れたを分ける。"
+      },
+      {
+        "book": "not",
+        "reason": "やめてもいい理由を自分で決める。"
+      },
+      {
+        "book": "chih",
+        "reason": "本と自分の生活の合う時期を見直す。"
+      }
+    ],
+    "051": [
+      {
+        "book": "memory",
+        "reason": "話すたび記憶の一部が手前に出る。"
+      },
+      {
+        "book": "long",
+        "reason": "繰り返し語ることが関係を支える。"
+      },
+      {
+        "book": "train",
+        "reason": "本人の語りから人生の節目を聞く。"
+      }
+    ],
+    "052": [
+      {
+        "book": "frugal",
+        "reason": "価格と買ったあとに払う手間を分ける。"
+      },
+      {
+        "book": "repair",
+        "reason": "直せる物の寿命を価格に足す。"
+      },
+      {
+        "book": "money",
+        "reason": "数字以外にどんな働きがあるか考える。"
+      }
+    ],
+    "053": [
+      {
+        "book": "give",
+        "reason": "返礼を含む物のやりとりを知る。"
+      },
+      {
+        "book": "cook",
+        "reason": "料理を受け取るのは味だけではない。"
+      },
+      {
+        "book": "hand",
+        "reason": "受け渡しに含まれる配慮を見る。"
+      }
+    ],
+    "054": [
+      {
+        "book": "not",
+        "reason": "買わないことを我慢でなく手入れとして見る。"
+      },
+      {
+        "book": "stuff",
+        "reason": "余白が日々の使い方を変える。"
+      },
+      {
+        "book": "value",
+        "reason": "買いたくなる空間の仕掛けに気づく。"
+      }
+    ],
+    "055": [
+      {
+        "book": "habit",
+        "reason": "解約する手順をまだ習慣にしていないと見る。"
+      },
+      {
+        "book": "choice",
+        "reason": "前の選択を惰性で残しているか考える。"
+      },
+      {
+        "book": "not",
+        "reason": "使わないものを用途から見直す。"
+      }
+    ],
+    "056": [
+      {
+        "book": "machibook",
+        "reason": "書店ごとに異なる選書と街との関係を読む。"
+      },
+      {
+        "book": "bookviews",
+        "reason": "同じ本を扱う店でも違う棚がある。"
+      },
+      {
+        "book": "biblia",
+        "reason": "古書に値段以外の来歴を見つける。"
+      }
+    ],
+    "057": [
+      {
+        "book": "choice",
+        "reason": "すでに払ったお金と次の選択を分ける。"
+      },
+      {
+        "book": "play",
+        "reason": "遊びを義務にしていないか考える。"
+      },
+      {
+        "book": "not",
+        "reason": "趣味をやめることの実益を書き出す。"
+      }
+    ],
+    "058": [
+      {
+        "book": "repair",
+        "reason": "買い替え以外を選べる権利を読む。"
+      },
+      {
+        "book": "give",
+        "reason": "受け継いだ物に誰の手が残るかを見る。"
+      },
+      {
+        "book": "stuff",
+        "reason": "残す価値と持ち続けるコストを分ける。"
+      }
+    ],
+    "059": [
+      {
+        "book": "give",
+        "reason": "値札のないやりとりにも返礼が生まれる。"
+      },
+      {
+        "book": "end",
+        "reason": "気が重いという反応に気づく。"
+      },
+      {
+        "book": "money",
+        "reason": "お金以外に人が費やす時間を考える。"
+      }
+    ],
+    "060": [
+      {
+        "book": "stuff",
+        "reason": "買ったあとの満足と次の欲しさを見直す。"
+      },
+      {
+        "book": "choice",
+        "reason": "選び終えた人が選び直したくなる理由。"
+      },
+      {
+        "book": "today",
+        "reason": "達成のあとに残った一日を見る。"
+      }
+    ],
+    "061": [
+      {
+        "book": "habit",
+        "reason": "報酬が次の負担になっていないか考える。"
+      },
+      {
+        "book": "not",
+        "reason": "ご褒美の前の義務を見直す。"
+      },
+      {
+        "book": "time",
+        "reason": "時間を借りて時間を返す暮らしから離れる。"
+      }
+    ],
+    "062": [
+      {
+        "book": "time",
+        "reason": "子どもの目から時間の奪われ方を見る。"
+      },
+      {
+        "book": "nature",
+        "reason": "初めて気づく夏の細部を探す。"
+      },
+      {
+        "book": "memory",
+        "reason": "長さを時計でなく記憶の密度から考える。"
+      }
+    ],
+    "063": [
+      {
+        "book": "diary",
+        "reason": "写真がなくても温度や会話は書き残せる。"
+      },
+      {
+        "book": "memory",
+        "reason": "意図しないきっかけで戻る一日。"
+      },
+      {
+        "book": "sense",
+        "reason": "視覚以外に何が残るかを考える。"
+      }
+    ],
+    "064": [
+      {
+        "book": "choice",
+        "reason": "保留にすると何が見えるかを考える。"
+      },
+      {
+        "book": "time",
+        "reason": "急いで答えることだけを価値にしない。"
+      },
+      {
+        "book": "walk",
+        "reason": "考えがまとまる前の時間の働きを読む。"
+      }
+    ],
+    "065": [
+      {
+        "book": "memory",
+        "reason": "暦上の距離と心の距離を分ける。"
+      },
+      {
+        "book": "diary",
+        "reason": "実際の日付に記憶を照らす。"
+      },
+      {
+        "book": "habit",
+        "reason": "似た日が続くと節目が減る点を考える。"
+      }
+    ],
+    "066": [
+      {
+        "book": "memory",
+        "reason": "味覚から意図しない記憶が開く小説。"
+      },
+      {
+        "book": "sense",
+        "reason": "景色以外から世界を思い出す方法。"
+      },
+      {
+        "book": "diary",
+        "reason": "食べ物や空気が日付より先に残る。"
+      }
+    ],
+    "067": [
+      {
+        "book": "time",
+        "reason": "効率に回収されない時間に目を向ける。"
+      },
+      {
+        "book": "walk",
+        "reason": "歩行に目的を置かない時間の使い方。"
+      },
+      {
+        "book": "today",
+        "reason": "何かをしない午後の出来事を数える。"
+      }
+    ],
+    "068": [
+      {
+        "book": "map",
+        "reason": "地図にあるものと載らない暮らしを分ける。"
+      },
+      {
+        "book": "train",
+        "reason": "同じ街が別の人には違っていたと知る。"
+      },
+      {
+        "book": "memory",
+        "reason": "昔の場所へ戻って再会する自分を考える。"
+      }
+    ],
+    "069": [
+      {
+        "book": "chance",
+        "reason": "必然でなかった出来事に役割を見つける。"
+      },
+      {
+        "book": "travel",
+        "reason": "予定外の道筋が旅を作る。"
+      },
+      {
+        "book": "art",
+        "reason": "回り道の出来事を文章として受け取る。"
+      }
+    ],
+    "070": [
+      {
+        "book": "creative",
+        "reason": "習慣として作り続けながら区切る手がかり。"
+      },
+      {
+        "book": "not",
+        "reason": "まだ続ける理由を一つずつ外してみる。"
+      },
+      {
+        "book": "habit",
+        "reason": "完了させる動きを作業から分ける。"
+      }
+    ],
+    "071": [
+      {
+        "book": "time",
+        "reason": "時間を空白として扱わない寓話。"
+      },
+      {
+        "book": "meal",
+        "reason": "待つ工程に季節や身体が見える。"
+      },
+      {
+        "book": "walk",
+        "reason": "移動や間を結果のためだけに使わない。"
+      }
+    ],
+    "072": [
+      {
+        "book": "earth",
+        "reason": "毎日の植物に注目する場所を増やす。"
+      },
+      {
+        "book": "nature",
+        "reason": "よく知った場所を初見のように見る。"
+      },
+      {
+        "book": "habit",
+        "reason": "日々は小さい差でも積み上がると考える。"
+      }
+    ],
+    "073": [
+      {
+        "book": "house",
+        "reason": "失ったものが家の一部であり続ける物語。"
+      },
+      {
+        "book": "give",
+        "reason": "物を通して誰と時間を分けたかを考える。"
+      },
+      {
+        "book": "stuff",
+        "reason": "捨てることと記憶を捨てることを分ける。"
+      }
+    ],
+    "074": [
+      {
+        "book": "cat",
+        "reason": "人が猫に与える名前と猫の見る関係。"
+      },
+      {
+        "book": "bird",
+        "reason": "呼びかける前に相手の伝え方に耳を傾ける。"
+      },
+      {
+        "book": "nature",
+        "reason": "観察するだけのものに愛着が生まれるとき。"
+      }
+    ],
+    "075": [
+      {
+        "book": "walk",
+        "reason": "同じ移動でも心身の状態は違う。"
+      },
+      {
+        "book": "nature",
+        "reason": "見に行くたび季節を細部から比べる。"
+      },
+      {
+        "book": "forest",
+        "reason": "山の木々の小さな関係に注目する。"
+      }
+    ],
+    "076": [
+      {
+        "book": "bugs",
+        "reason": "ただの虫から観察相手になるまで。"
+      },
+      {
+        "book": "nature",
+        "reason": "名前の前後で注意がどう変わるか。"
+      },
+      {
+        "book": "town",
+        "reason": "日ごろ通る場所を観察地に変える。"
+      }
+    ],
+    "077": [
+      {
+        "book": "nature",
+        "reason": "天気を身体で楽しむ視点。"
+      },
+      {
+        "book": "meal",
+        "reason": "湿度や音を季節の一部として思い出す。"
+      },
+      {
+        "book": "today",
+        "reason": "雨に良し悪しをつける日常の場面。"
+      }
+    ],
+    "078": [
+      {
+        "book": "earth",
+        "reason": "植物の都合を仕組みから知る。"
+      },
+      {
+        "book": "under",
+        "reason": "世話の必要と決定権を区別する。"
+      },
+      {
+        "book": "forest",
+        "reason": "他の生きものとの関係の中で育つ姿を見る。"
+      }
+    ],
+    "079": [
+      {
+        "book": "meal",
+        "reason": "茶の道具や稽古から季節を見分ける。"
+      },
+      {
+        "book": "nature",
+        "reason": "毎日の空気や色から季節を探る。"
+      },
+      {
+        "book": "bird",
+        "reason": "鳥の声を季節の手がかりにする。"
+      }
+    ],
+    "080": [
+      {
+        "book": "bird",
+        "reason": "同じ鳴き声にも違う役割を聞く。"
+      },
+      {
+        "book": "sense",
+        "reason": "人の会話だけを音の中心にしない。"
+      },
+      {
+        "book": "nature",
+        "reason": "あたりが静かになって初めて聞こえるものを探す。"
+      }
+    ],
+    "081": [
+      {
+        "book": "sea",
+        "reason": "食べることから海との関係をたどる。"
+      },
+      {
+        "book": "cook",
+        "reason": "魚が食卓に来るときの暮らしに触れる。"
+      },
+      {
+        "book": "nature",
+        "reason": "生きている生物としてもう一度見る。"
+      }
+    ],
+    "082": [
+      {
+        "book": "play",
+        "reason": "有用性だけでは説明できない文化として読む。"
+      },
+      {
+        "book": "game",
+        "reason": "遊びの種類と面白さの差を見分ける。"
+      },
+      {
+        "book": "art",
+        "reason": "大人になっても好きなことを語る文章。"
+      }
+    ],
+    "083": [
+      {
+        "book": "grow",
+        "reason": "上達を能力の採点から離す。"
+      },
+      {
+        "book": "play",
+        "reason": "競争しない遊びの余地を思い出す。"
+      },
+      {
+        "book": "creative",
+        "reason": "結果より始める習慣を置く。"
+      }
+    ],
+    "084": [
+      {
+        "book": "creative",
+        "reason": "他人の評価以前の手順を持つ。"
+      },
+      {
+        "book": "diary",
+        "reason": "見せる予定のない記録に残る視点。"
+      },
+      {
+        "book": "art",
+        "reason": "作品になる前の感覚を言葉にする。"
+      }
+    ],
+    "085": [
+      {
+        "book": "game",
+        "reason": "規則が遊びの境界を作る。"
+      },
+      {
+        "book": "gamework",
+        "reason": "いつもの選択に意味をつける設計を読む。"
+      },
+      {
+        "book": "town",
+        "reason": "いつもの道を別のものとして見る。"
+      }
+    ],
+    "086": [
+      {
+        "book": "gamework",
+        "reason": "負けた後も選び直したくなる仕組み。"
+      },
+      {
+        "book": "grow",
+        "reason": "失敗を次の練習に読み替える。"
+      },
+      {
+        "book": "game",
+        "reason": "競争だけではない繰り返す理由を区別する。"
+      }
+    ],
+    "087": [
+      {
+        "book": "creative",
+        "reason": "道具より毎回の選択に注目する。"
+      },
+      {
+        "book": "idea",
+        "reason": "手持ちの素材を何と組み合わせるか。"
+      },
+      {
+        "book": "steal",
+        "reason": "どの影響を残すかに作者が出る。"
+      }
+    ],
+    "088": [
+      {
+        "book": "other",
+        "reason": "違う前提の相手から見え方を借りる。"
+      },
+      {
+        "book": "creative",
+        "reason": "作り手の手順と公開の時期を分ける。"
+      },
+      {
+        "book": "team",
+        "reason": "未完成を出しても罰を受けない環境を考える。"
+      }
+    ],
+    "089": [
+      {
+        "book": "steal",
+        "reason": "真似を隠すのでなく複数の影響を交ぜる。"
+      },
+      {
+        "book": "write",
+        "reason": "書き手の声と受け継いだ型を比べる。"
+      },
+      {
+        "book": "idea",
+        "reason": "同じ要素を違う組み合わせに置く。"
+      }
+    ],
+    "090": [
+      {
+        "book": "choice",
+        "reason": "選択肢が多いと決めづらくなる場面を読む。"
+      },
+      {
+        "book": "game",
+        "reason": "制限があるから遊べる例を知る。"
+      },
+      {
+        "book": "creative",
+        "reason": "始め方だけ先に決めて自由を残す。"
+      }
+    ],
+    "091": [
+      {
+        "book": "idea",
+        "reason": "答えだけでなく見つけ方を覚える。"
+      },
+      {
+        "book": "gamework",
+        "reason": "仕組みを理解した瞬間の面白さを考える。"
+      },
+      {
+        "book": "grow",
+        "reason": "結果より次にも使える学びに注目する。"
+      }
+    ],
+    "092": [
+      {
+        "book": "team",
+        "reason": "失敗が報告できれば最初の試行が変わる。"
+      },
+      {
+        "book": "gamework",
+        "reason": "再挑戦できる設計から勇気を考える。"
+      },
+      {
+        "book": "grow",
+        "reason": "一度の結果を能力の確定とみなさない。"
+      }
+    ],
+    "093": [
+      {
+        "book": "choice",
+        "reason": "選ばなかったものの魅力と不満を分ける。"
+      },
+      {
+        "book": "path",
+        "reason": "今の役割で守れている価値を言葉にする。"
+      },
+      {
+        "book": "chance",
+        "reason": "別の経路もあり得たことを考える。"
+      }
+    ],
+    "094": [
+      {
+        "book": "not",
+        "reason": "続けた時間より次に必要かを問う。"
+      },
+      {
+        "book": "grow",
+        "reason": "やめることを能力の敗北と分ける。"
+      },
+      {
+        "book": "path",
+        "reason": "続けたい条件がまだ残っているか考える。"
+      }
+    ],
+    "095": [
+      {
+        "book": "diary",
+        "reason": "当時の約束をした暮らしまで見直す。"
+      },
+      {
+        "book": "path",
+        "reason": "役割が変わっても残る価値を探す。"
+      },
+      {
+        "book": "not",
+        "reason": "昔の自分が決めた義務を棚卸しする。"
+      }
+    ],
+    "096": [
+      {
+        "book": "long",
+        "reason": "変わっていく人との関係に何が残るか。"
+      },
+      {
+        "book": "habit",
+        "reason": "変えたい行動と守りたい足場を分ける。"
+      },
+      {
+        "book": "body",
+        "reason": "成長に合わせて周囲との距離が変わる様子。"
+      }
+    ],
+    "097": [
+      {
+        "book": "choice",
+        "reason": "結果が出る前にどの条件で選んだか考える。"
+      },
+      {
+        "book": "man",
+        "reason": "選べない条件の中でも後の態度を考える。"
+      },
+      {
+        "book": "chance",
+        "reason": "偶然の出来事をどう位置づけるかを読む。"
+      }
+    ],
+    "098": [
+      {
+        "book": "art",
+        "reason": "好きなものを言葉にすると変化も見える。"
+      },
+      {
+        "book": "play",
+        "reason": "楽しみを義務にしないための距離。"
+      },
+      {
+        "book": "friend",
+        "reason": "好きだった相手や場所との距離を変える。"
+      }
+    ],
+    "099": [
+      {
+        "book": "chance",
+        "reason": "偶然が人生の説明に変わるときを考える。"
+      },
+      {
+        "book": "travel",
+        "reason": "予定になかった出会いが旅の中心になる。"
+      },
+      {
+        "book": "train",
+        "reason": "語り直しによって出来事が節目になる。"
+      }
+    ],
+    "100": [
+      {
+        "book": "other",
+        "reason": "新しい考えを伝える前に認識の差を扱う。"
+      },
+      {
+        "book": "team",
+        "reason": "意見を撤回しても不利益がない場を考える。"
+      },
+      {
+        "book": "grow",
+        "reason": "判断を更新することを失敗とみなさない。"
+      }
+    ],
+    "101": [
+      {
+        "book": "choice",
+        "reason": "迷い続けることと判断の誤りを分ける。"
+      },
+      {
+        "book": "end",
+        "reason": "後悔の反応を結論として急がない。"
+      },
+      {
+        "book": "chance",
+        "reason": "選んだあとにも偶然の余地が続く。"
+      }
+    ]
+  }
+}

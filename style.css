@@ -87,3 +87,18 @@ h1 span{display:inline-block}
 .q-themes ul{grid-template-columns:repeat(2,minmax(0,1fr))}
 .q-groups{grid-template-columns:1fr;gap:1rem}
 }
+
+.q-note{font-size:.81rem;color:var(--muted);margin:.45rem 0 0}
+.q-group .q-list>li{display:block;padding:0}
+.q-list summary{display:grid;grid-template-columns:1.9rem minmax(0,1fr) auto;gap:.3rem;align-items:baseline;cursor:pointer;list-style:none;padding:.6rem 0;min-height:44px}
+.q-list summary::-webkit-details-marker{display:none}
+.q-list summary:hover,.q-list details[open] summary{color:var(--red)}
+.q-list summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.q-count{font-size:.72rem;white-space:nowrap;color:var(--muted)}
+.q-count::after{content:" ＋"}
+details[open] .q-count::after{content:" −"}
+.q-group .q-picks{list-style:none;margin:.05rem 0 .7rem 2.2rem;padding:0 .65rem;border-left:1px solid var(--red)}
+.q-picks>li{display:block;padding:.55rem 0;font-size:.86rem}
+.q-picks h3{font-weight:700;font-size:1rem;margin:0 0 .1rem}
+.q-picks p{margin:0}
+.q-picks .q-author{font-size:.77rem;color:var(--muted);margin-bottom:.17rem}

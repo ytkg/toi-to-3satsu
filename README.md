@@ -14,4 +14,6 @@
 | 9784903908946 | 今日の人生 | [書影利用可・連絡不要](https://www.hanmoto.com/bd/isbn/978-4-903908-94-6) |
 | 9784479307235 | しないことリスト | [利用可否不明・文字カード](https://www.hanmoto.com/bd/isbn/9784479307235) |
 
-選書済みの初回とは別に、`questions/index.html` に未選書の問いを100件掲載しています。
+選書済みの初回とは別に、`questions/index.html` に問いを100件、各3冊の選書とともに掲載しています。
+
+問いと選書は `data/questions.json` と `data/selections.json` で管理します。編集後は `python3 scripts/render_questions.py` を実行し、`--check` で生成結果の一致を確認します。
