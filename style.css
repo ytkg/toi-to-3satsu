@@ -59,8 +59,9 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .archive-theme{border-bottom:1px solid var(--line)}
 .archive-theme summary{display:flex;align-items:center;gap:.65rem;cursor:pointer;list-style:none;min-height:47px;font-weight:650}
 .archive-theme summary::-webkit-details-marker{display:none}
-.archive-theme summary::before{content:"＋";font-size:.82rem;color:var(--red)}
-.archive-theme[open] summary::before{content:"−"}
+.archive-theme summary::before{content:"";flex:0 0 .82rem;height:.82rem;color:var(--red);background:linear-gradient(currentColor,currentColor) center/.62rem 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px .62rem no-repeat}
+.archive-theme[open] summary::before{background-size:.62rem 2px,0 0}
+@media(forced-colors:active){.archive-theme summary::before{color:ButtonText;forced-color-adjust:none}}
 .archive-theme summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .archive-theme summary span{font-size:.78rem;font-weight:400;color:var(--muted);margin-left:auto}
 .archive-theme ul{list-style:none;margin:0 0 .65rem;padding:0}
