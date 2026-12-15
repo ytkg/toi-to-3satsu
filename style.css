@@ -79,11 +79,11 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .mast-nav a{white-space:nowrap}
 .mast-nav [aria-current=page]{color:var(--red)}
 .book-index{max-width:46rem;list-style:none;padding:0;margin:0 0 1.6rem}
-.book-index>li{padding:1rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+.book-index>li{padding:.68rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
 .book-index>li:target{border-top-color:var(--red)}
-.book-index h2{font-size:1.2rem;margin:0;overflow-wrap:anywhere}
+.book-index :is(h2,h3){font-size:1.2rem;margin:0;overflow-wrap:anywhere}
 .book-index-link{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:.7rem;min-height:52px;text-decoration:none}
-.book-index-link:hover h2,.book-index-link:focus-visible h2{text-decoration:underline}
+.book-index-link:hover :is(h2,h3),.book-index-link:focus-visible :is(h2,h3){text-decoration:underline}
 .book-index-link .byline{margin:.22rem 0 0}
 .book-index-cover{display:block;width:36px;height:52px;object-fit:contain}
 .book-detail-hero{display:grid;grid-template-columns:clamp(5.25rem,19vw,11rem) minmax(0,1fr);gap:clamp(.85rem,3vw,2rem);align-items:start}
@@ -166,7 +166,7 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
   .post-links{padding:.55rem 0 .8rem;margin-top:.65rem}
   .book-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.4rem;max-width:none}
   .book-index>li{min-width:0;padding:.6rem 0}
-  .book-index h2{font-size:1.08rem}
+  .book-index :is(h2,h3){font-size:1.08rem}
   .book-detail-hero{grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem}
   .book-detail-meta h1{font-size:clamp(1.65rem,2.35vw,2rem)}
   .related-questions a{min-height:38px;padding:.4rem 0}
@@ -197,3 +197,13 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .tag-directory a{display:flex;justify-content:space-between;align-items:center;gap:.6rem;min-height:44px;border-bottom:1px solid var(--line)}
 .tag-directory a span+span{color:var(--muted);font-size:.8rem;white-space:nowrap}
 @media(min-width:50rem){.tag-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.search-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 .65rem;width:min(100%,26rem)}
+.search-tools p{margin:0}
+.search-tools a{display:inline-flex;align-items:center;min-height:44px;font-size:.81rem;margin-left:auto}
+.question-post .tag-links{margin:.25rem 0 0}
+.more-context{margin:.1rem 0 0;color:var(--muted);font-size:.8rem}
+.book-detail-meta .tag-links{margin:.28rem 0 0}
+.tag-directory a{text-decoration:none}
+.tag-directory a span:first-child{text-decoration:underline;text-underline-offset:.2em}
+@media(min-width:50rem){.search-tools a{min-height:36px}}

@@ -1,4 +1,5 @@
 import React from 'react';
+import { createHash } from 'node:crypto';
 import { Input, Button } from '@headlessui/react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -6,6 +7,11 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
+const revisions = new Map();
+function versioned(src, file) {
+  if (!revisions.has(file)) revisions.set(file, createHash('sha256').update(readFileSync(join(ROOT, file))).digest('hex').slice(0, 12));
+  return `${src}?v=${revisions.get(file)}`;
+}
 const BASE = 'https://ytkg.github.io/toi-to-3satsu/';
 const NAME = 'その問いに、3冊。';
 const HOME = 'ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。';
@@ -65,9 +71,9 @@ if (Object.entries(tags.labels).some(([id, label]) => !slug.test(id) || !label?.
 checkTags(tags.questions, Object.keys(selections), 'question');
 checkTags(tags.books, [...rows.keys()], 'book');
 
-function TagLinks({ list }) {
+function TagLinks({ list, mode }) {
   return <ul className="tag-links" aria-label="タグ" role="list">
-    {list.map(id => <li key={id}><a href={`../../tags/${id}/`}>{tags.labels[id]}</a></li>)}
+    {list.map(id => <li key={id}><a href={`../../tags/${mode}/${id}/`}>{tags.labels[id]}</a></li>)}
   </ul>;
 }
 
@@ -87,31 +93,53 @@ function TagIndex({ mode }) {
     <nav className="tag-route" aria-label="タグの探し方"><a href={isBooks ? '../questions/' : '../books/'}>{alternate}</a></nav>
     <ul className="tag-directory" role="list">
       {labels.map(([id, label]) => <li key={id}>
-        <a href={`../${id}/#tag-${mode}`}><span>{label}</span><span>{counts.get(id)}{isBooks ? '冊' : '問'}</span></a>
+        <a href={`./${id}/`}><span>{label}</span><span>{counts.get(id)}{isBooks ? '冊' : '問'}</span></a>
       </li>)}
     </ul>
   </Site>;
 }
 
-function TagPage({ id, questions, relatedBooks }) {
-  const name = tags.labels[id], path = `tags/${id}/`;
-  const lists = [
-    { id: 'questions', label: '問い', links: questions.map(q => ({ key: q.id, path: `questions/${q.id}/`, title: q.text })) },
-    { id: 'books', label: '本', links: relatedBooks.map(k => ({ key: k, path: `books/${k}/`, title: books[k].title, author: books[k].author })) },
-  ];
-  return <Site root="../../" style="../../style.css" kind="tag-page"
-    seo={{ path, title: `${name}の本と問い`, description: `「${name}」にまつわる問いと本。テーマを横断して選書を探せます。` }}>
-    <div className="hero"><p className="issue"><span>タグ</span></p><h1>{name}</h1></div>
-    {lists.every(section => section.links.length) && <nav className="tag-jumps" aria-label="このタグの掲載内容">
-      {lists.map(({ id, label, links }) => <a key={id} href={`#tag-${id}`}>{label} {links.length}件 ↓</a>)}
-    </nav>}
-    {lists.filter(section => section.links.length).map(({ id, label, links }) => <section key={id} aria-labelledby={`tag-${id}`}>
-      <div className="section-heading"><h2 id={`tag-${id}`}>{label}</h2></div>
-      <ul className="tag-results" role="list">{links.map(item => <li key={item.key}>
-        <a href={`../../${item.path}`}>{item.title}</a>
-        {item.author && <span className="byline">{item.author}</span>}
+function TagPage({ id, mode, questions, relatedBooks }) {
+  const name = tags.labels[id];
+  const isBooks = mode === 'books';
+  const label = isBooks ? '本' : '問い';
+  const path = `tags/${mode}/${id}/`;
+  const links = isBooks
+    ? relatedBooks.map(k => ({ key: k, path: `books/${k}/`, title: books[k].title, author: books[k].author, cover: thumb(k) }))
+    : questions.map(q => ({ key: q.id, path: `questions/${q.id}/`, title: q.text }));
+  const alternate = isBooks ? 'questions' : 'books';
+  const alternateCount = isBooks ? questions.length : relatedBooks.length;
+  return <Site root="../../../" style="../../../style.css" activeBooks={isBooks} kind="tag-page"
+    seo={{ path, title: `${name}の${label}`, description: `選書帖のタグ「${name}」にまつわる${label} ${links.length}件。` }}>
+    <div className="hero"><p className="issue"><span>{label}のタグ</span></p><h1>{name}</h1></div>
+    <nav className="tag-jumps" aria-label="タグの探し方">
+      <a href="../">タグ一覧へ</a>
+      {alternateCount > 0 && <a href={`../../${alternate}/${id}/`}>
+        同じタグの{isBooks ? '問い' : '本'}を見る
+      </a>}
+    </nav>
+    <section aria-labelledby="tag-results">
+      <div className="section-heading"><h2 id="tag-results">{label} {links.length}{isBooks ? '冊' : '問'}</h2></div>
+      <ul className={isBooks ? "book-index" : "tag-results"} role="list">{links.map(item => <li key={item.key}>
+        {isBooks ? <a className="book-index-link" href={`../../../${item.path}`}>
+          <img className="book-index-cover" src={`../../../covers/thumbs/${item.cover}`}
+            alt="" width="36" height="52" loading="lazy" decoding="async" />
+          <div><h3>{item.title}</h3><p className="byline">{item.author}</p></div>
+        </a> : <a href={`../../../${item.path}`}>{item.title}</a>}
       </li>)}</ul>
-    </section>)}
+    </section>
+  </Site>;
+}
+
+function LegacyTag({ id, questions, relatedBooks }) {
+  const name = tags.labels[id];
+  return <Site root="../../" style="../../style.css" kind="tag-page"
+    seo={{ title: `${name}の本と問い`, retired: true }}>
+    <div className="hero"><p className="issue"><span>タグ</span></p><h1>{name}</h1></div>
+    <nav className="tag-jumps" aria-label="タグの探し方">
+      {questions.length > 0 && <a id="tag-questions" href={`../questions/${id}/`}>このタグの問いを探す</a>}
+      {relatedBooks.length > 0 && <a id="tag-books" href={`../books/${id}/`}>このタグの本を探す</a>}
+    </nav>
   </Site>;
 }
 
@@ -136,7 +164,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
       <meta charSet="utf-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <Seo {...seo} />
-      <link rel="stylesheet" href={style} />
+      <link rel="stylesheet" href={versioned(style, "style.css")} />
     </head>
     <body className={kind}>
       <a className="skip" href="#main">本文へ</a>
@@ -149,7 +177,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
       </div></header>
       <main className="wrap" id="main">{children}</main>
       <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}</footer>
-      {scripts?.map(src => <script key={src} src={src} defer />)}
+      {scripts?.map(src => <script key={src} src={versioned(src, (seo.path || "") + src)} defer />)}
     </body>
   </html>;
 }
@@ -173,16 +201,19 @@ function Breadcrumbs({ name, path, book = false }) {
   </>;
 }
 
-function Search({ kind, label, placeholder, status }) {
+function Search({ kind, label, placeholder, status, tagHref, tagLabel }) {
   const id = `${kind}-search`;
-  return <div className={id} hidden>
+  return <><div className={id} hidden>
     <label htmlFor={id}>{label}</label>
     <div className="search-row">
       <Input type="search" id={id} autoComplete="off" placeholder={placeholder} />
       <Button type="button" className="search-clear" id={id + '-clear'} hidden aria-label="検索をクリア">クリア</Button>
     </div>
-    <p id={id + '-status'} role="status">{status}</p>
-  </div>;
+    <div className="search-tools">
+      <p id={id + '-status'} role="status">{status}</p>
+      <a href={tagHref}>{tagLabel}</a>
+    </div>
+  </div><noscript><p className="tag-route"><a href={tagHref}>{tagLabel}</a></p></noscript></>;
 }
 
 function SampleQuestions() {
@@ -209,8 +240,8 @@ function Home() {
     <SampleQuestions />
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
       <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
-      <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし" />
-      <p className="tag-route"><a href="tags/questions/">タグから問いを探す</a></p>
+      <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし"
+        tagHref="tags/questions/" tagLabel="タグから問いを探す" />
       <div className="q-archive">
         {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
           <summary>{g.title}<span>{g.live.length}件</span></summary>
@@ -237,8 +268,8 @@ function BookIndex() {
       <p className="issue"><span>選書帖</span></p>
       <h1>本から問いを探す</h1>
     </div>
-    <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`} />
-    <p className="tag-route"><a href="../tags/books/">タグから本を探す</a></p>
+    <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
+      tagHref="../tags/books/" tagLabel="タグから本を探す" />
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
       <a className="book-index-link" href={`./${key}/`}>
         <img className="book-index-cover" src={`../covers/thumbs/${thumb(key)}`} alt="" width="36" height="52" loading="lazy" decoding="async" />
@@ -288,12 +319,15 @@ function MoreQuestions({ q, group }) {
   })).filter(match => match.score > 0).sort((a, b) => b.score - a.score);
   const links = matches.slice(0, 3);
   if (!links.length) return null;
+  const common = links[0].sharedTags.find(tag => links.every(link => link.sharedTags.includes(tag)));
   return <section className="more-questions" aria-labelledby="more-questions">
-    <div className="section-heading"><h2 id="more-questions">次に読む問い</h2></div>
+    <div className="section-heading"><h2 id="more-questions">次に読む問い</h2>
+      {common && <p className="more-context">タグ「{tags.labels[common]}」から</p>}
+    </div>
     <ul role="list">{links.map(({ other, sharedTags, sharedBook, theme }) => <li key={other.id}>
       <a href={`../${other.id}/`}>
-        <small>{sharedTags.length ? `共通のタグ：${tags.labels[sharedTags[0]]}` :
-          sharedBook ? `共通の本：${books[sharedBook.book].title}` : `同じカテゴリー：${theme}`}</small>
+        {!common && <small>{sharedTags.length ? `タグ：${tags.labels[sharedTags[0]]}` :
+          sharedBook ? `共通の本：${books[sharedBook.book].title}` : theme}</small>}
         <span>{other.text}</span>
       </a>
     </li>)}</ul>
@@ -316,8 +350,8 @@ function Question({ q, group }) {
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
-        <TagLinks list={tags.questions[q.id]} />
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
+        <TagLinks list={tags.questions[q.id]} mode="questions" />
       </article>
       <MoreQuestions q={q} group={group} />
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
@@ -335,7 +369,7 @@ function BookDetail({ id }) {
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p><BookLinks book={book} detail />
-        <TagLinks list={tags.books[id]} />
+        <TagLinks list={tags.books[id]} mode="books" />
       </div>
     </div>
     <section aria-labelledby="related-questions">
@@ -381,7 +415,9 @@ for (const id of Object.keys(tags.labels)) {
   const questions = all.filter(q => tags.questions[q.id]?.includes(id));
   const relatedBooks = [...rows.keys()].filter(k => tags.books[k].includes(id));
   if (!questions.length && !relatedBooks.length) fail(`Unused tag: ${id}`);
-  add(`tags/${id}/`, <TagPage id={id} questions={questions} relatedBooks={relatedBooks} />);
+  add(`tags/${id}/`, <LegacyTag id={id} questions={questions} relatedBooks={relatedBooks} />, false);
+  if (questions.length) add(`tags/questions/${id}/`, <TagPage id={id} mode="questions" questions={questions} relatedBooks={relatedBooks} />);
+  if (relatedBooks.length) add(`tags/books/${id}/`, <TagPage id={id} mode="books" questions={questions} relatedBooks={relatedBooks} />);
 }
 add('questions/', <Legacy />, false);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
@@ -389,7 +425,7 @@ pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');
 
 const check = process.argv.includes('--check');
-for (const dir of ['questions', 'books', 'tags']) {
+for (const dir of ['questions', 'books', 'tags', 'tags/questions', 'tags/books']) {
   if (!existsSync(join(ROOT, dir))) continue;
   for (const child of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
     const path = `${dir}/${child.name}/index.html`;
