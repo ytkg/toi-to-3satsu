@@ -1,4 +1,36 @@
 {
+  "a-chopsticks": {
+    "credit": "石田千『箸もてば』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480438256.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438256.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480438256/"
+  },
+  "a-eat-together": {
+    "credit": "筒井ともみ『もういちど、あなたと食べたい』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101311340.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131134/131134_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/131134/"
+  },
+  "a-mukoda-home": {
+    "credit": "向田邦子・向田和子『向田邦子 暮しの愉しみ』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106021039.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/602103/602103_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/602103/"
+  },
+  "a-soup-road": {
+    "credit": "土井善晴『一汁一菜でよいと至るまで』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106109508.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610950/610950_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610950/"
+  },
   "abacus": {
     "credit": "渋沢栄一 著／守屋淳 訳",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -6,6 +38,70 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480065353.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480065353/"
+  },
+  "b-creative-gene": {
+    "credit": "小島秀夫『創作する遺伝子―僕が愛したMEMEたち―』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784101016412.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/101641/101641_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/101641/"
+  },
+  "b-eccentric-art": {
+    "credit": "辻惟雄『奇想の図譜』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480089090.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480089090.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480089090/"
+  },
+  "b-mathplay": {
+    "credit": "森毅『新版　数学プレイ・マップ』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480099983.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480099983.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480099983/"
+  },
+  "b-my-father": {
+    "credit": "矢部太郎『ぼくのお父さん』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784103512141.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/351214/351214_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/351214/"
+  },
+  "b-not-angry": {
+    "credit": "武田砂鉄『べつに怒ってない』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480440785.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440785.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480440785/"
+  },
+  "b-novelist": {
+    "credit": "村上春樹『職業としての小説家』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784101001692.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/100169/100169_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/100169/"
+  },
+  "b-old-new-work": {
+    "credit": "島田潤一郎『古くてあたらしい仕事』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
+    "file": "9784101051819.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105181/105181_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/105181/"
+  },
+  "b-translation": {
+    "credit": "鴻巣友季子『翻訳ってなんだろう？』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480683236.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480683236.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480683236/"
   },
   "being-read": {
     "credit": "桜庭一樹",
@@ -23,6 +119,78 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/352681/"
   },
+  "c-carers": {
+    "credit": "澁谷智子『ヤングケアラーってなんだろう』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480684240.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684240.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480684240/"
+  },
+  "c-dialogue": {
+    "credit": "細川英雄『対話をデザインする』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480072290.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480072290.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480072290/"
+  },
+  "c-friendship": {
+    "credit": "重松清『きみの友だち』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101349220.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/134922/134922_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/134922/"
+  },
+  "c-listen": {
+    "credit": "鷲田清一『「聴く」ことの力』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480096685.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480096685.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480096685/"
+  },
+  "c-own-work": {
+    "credit": "西村佳哲『自分の仕事をつくる』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480425577.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480425577.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480425577/"
+  },
+  "c-relating": {
+    "credit": "西村佳哲『かかわり方のまなび方』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480432032.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432032.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480432032/"
+  },
+  "c-teach": {
+    "credit": "樋口裕一『「教える技術」の鍛え方』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480430533.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430533.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480430533/"
+  },
+  "c-unplanned": {
+    "credit": "浅生鴨『選ばない仕事選び』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480685391.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685391.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480685391/"
+  },
+  "c-witch": {
+    "credit": "梨木香歩『西の魔女が死んだ』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101253329.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125332/125332_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/125332/"
+  },
   "chat": {
     "credit": "東畑開人／著",
     "evidence": "https://openbd.jp/terms/",
@@ -39,6 +207,158 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480075338/"
   },
+  "d-araki": {
+    "credit": "荒木経惟『荒木経惟 トーキョー・アルキ』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106021893.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/602189/602189_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/602189/"
+  },
+  "d-espresso": {
+    "credit": "獅子文六『コーヒーと恋愛』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480430496.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430496.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480430496/"
+  },
+  "d-fishing": {
+    "credit": "佐野雅昭『日本人が知らない漁業の大問題』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106106125.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610612/610612_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/610612/"
+  },
+  "d-fishsushi": {
+    "credit": "関谷文吉『魚味求真』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480436290.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436290.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480436290/"
+  },
+  "d-garden": {
+    "credit": "山崎ナオコーラ『ベランダ園芸で考えたこと』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480435941.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435941.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480435941/"
+  },
+  "d-mountains": {
+    "credit": "深田久弥『日本百名山』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101220024.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/122002/122002_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/122002/"
+  },
+  "d-salmon": {
+    "credit": "森田健太郎『サケマス物語』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480077202.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077202.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480077202/"
+  },
+  "d-swallow": {
+    "credit": "沢木耕太郎『旅のつばくろ』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101235356.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123535/123535_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/123535/"
+  },
+  "d-travelpower": {
+    "credit": "沢木耕太郎『旅する力―深夜特急ノート―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101235189.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123518/123518_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/123518/"
+  },
+  "d-weeds": {
+    "credit": "柳宗民『柳宗民の雑草ノオト』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480090508.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480090508.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480090508/"
+  },
+  "e-forget": {
+    "credit": "外山滋比古『忘却の整理学』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480842909.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480842909.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480842909/"
+  },
+  "e-life-map": {
+    "credit": "橋本努『「人生の地図」のつくり方』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480864833.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480864833.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480864833/"
+  },
+  "e-map": {
+    "credit": "鈴木浩三『地形で見る江戸・東京発展史』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480075178.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075178.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480075178/"
+  },
+  "e-mistakes": {
+    "credit": "畑村洋太郎『やらかした時にどうするか』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480684295.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684295.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480684295/"
+  },
+  "e-own-time": {
+    "credit": "長田弘『自分の時間へ』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480439765.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439765.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480439765/"
+  },
+  "e-poplar": {
+    "credit": "湯本香樹実『ポプラの秋』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101315126.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131512/131512_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/131512/"
+  },
+  "e-proust": {
+    "credit": "マルセル・プルースト 著／角田光代・芳川泰久 編訳『失われた時を求めて　全一冊』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784105910037.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/591003/591003_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/591003/"
+  },
+  "e-watermelon": {
+    "credit": "江國香織『すいかの匂い』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101339160.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/133916/133916_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/133916/"
+  },
+  "e-what-time": {
+    "credit": "池内了 著／ヨシタケシンスケ 絵『時間とは何か』（新潮文庫刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480440570.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440570.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480440570/"
+  },
   "errors": {
     "credit": "森毅",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -54,6 +374,22 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480026842.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480026842/"
+  },
+  "f-cat-lily": {
+    "credit": "谷崎潤一郎『猫と庄造と二人のおんな』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101005058.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/100505/100505_xl.jpg",
+    "publisher": "新潮文庫",
+    "source": "https://www.shinchosha.co.jp/book/100505/"
+  },
+  "f-cat-name": {
+    "credit": "夏目漱石『吾輩は猫である』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101010014.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/101001/101001_xl.jpg",
+    "publisher": "新潮文庫",
+    "source": "https://www.shinchosha.co.jp/book/101001/"
   },
   "forest-notes": {
     "credit": "酒井駒子",

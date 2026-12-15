@@ -91,3 +91,11 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .mast-nav{gap:0 .55rem}
 .mast-nav a{font-size:.78rem}
 }
+
+.book-search,.question-search{padding:.4rem 0 .6rem;margin-bottom:.5rem}
+.book-search label,.question-search label{display:block;font-weight:650;font-size:.86rem;margin-bottom:.25rem}
+.book-search input,.question-search input{display:block;width:min(100%,26rem);min-height:44px;padding:.4rem .55rem;border:1px solid var(--line);border-radius:.25rem;background:#fff;color:var(--ink);font:inherit}
+.book-search input:focus-visible,.question-search input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.book-search p,.question-search p{margin:.35rem 0 0;font-size:.79rem;color:var(--muted)}
+
+.archive-theme li:target a{background:#eee6d7;border-left:2px solid var(--red);padding-left:.55rem;scroll-margin-top:1rem}

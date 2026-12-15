@@ -18,7 +18,7 @@ def header(root, on_books=False):
     return (f'<header class="mast"><div class="wrap mast-inner">'
             f'<a class="brand" href="{root}">その問いに、<span>3</span>冊。</a>'
             f'<nav class="mast-nav" aria-label="サイト"><a href="{root}#archive">問い一覧</a>'
-            f'<a href="{root}books/"{books_current}>本一覧</a></nav></div></header>')
+            f'<a href="{root}books/"{books_current}>本から探す</a></nav></div></header>')
 
 
 def book_index(rows, books):
@@ -27,7 +27,7 @@ def book_index(rows, books):
         book = books[key]
         links = "".join(f'<li><a href="../{href}">{label}</a></li>' for href, label in rows[key])
         entries.append(f'<li id="{book_anchor(key)}"><h2>{escape(book["title"])}</h2>'
-                       f'<p class="byline">{escape(book["author"])}</p><ul>{links}</ul></li>')
+                       f'<p class="byline"><span class="book-author">{escape(book["author"])}</span> <span aria-hidden="true">／</span> {len(rows[key])}の問い</p><ul>{links}</ul></li>')
     metadata = page_metadata("books/", "本から問いを探す",
                              description="選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。")
     return f'''<!doctype html>
@@ -47,9 +47,15 @@ def book_index(rows, books):
 <h1>本から問いを探す</h1>
 <p class="intro">気になる本から、その本を選んだ問いへ。</p>
 </div>
+<div class="book-search" hidden>
+<label for="book-search">書名・著者で探す</label>
+<input type="search" id="book-search" autocomplete="off" placeholder="例：モモ、益田ミリ">
+<p id="book-search-status" role="status">全{len(entries)}冊</p>
+</div>
 <ul class="book-index" role="list">{''.join(entries)}</ul>
 </main>
 <footer class="wrap footer"><a href="../">その問いに、3冊。</a></footer>
+<script src="../books/search.js" defer></script>
 </body>
 </html>
 '''
@@ -61,7 +67,7 @@ def book_anchor(key):
     return f"book-{key}"
 
 
-def post(metadata, content):
+def post(metadata, content, return_to="#archive"):
     return f'''<!doctype html>
 <html lang="ja">
 <head>
@@ -75,7 +81,7 @@ def post(metadata, content):
 {header("../../")}
 <main class="wrap" id="main">
 {content}
-<nav class="post-links" aria-label="問いの移動"><a href="../../#archive">問い一覧へ戻る</a></nav>
+<nav class="post-links" aria-label="問いの移動"><a href="../../{return_to}">問い一覧へ戻る</a></nav>
 </main>
 <footer class="wrap footer"><a href="../../">その問いに、3冊。</a></footer>
 </body>
@@ -146,10 +152,10 @@ def render(groups, catalog, covers):
                     f'<span class="sr">：{escape(book["title"])}</span></a>'
                     f'<a class="book-link" href="{escape(book["url"])}">書誌・書影の出典'
                     f'<span class="sr">：{escape(book["title"])}</span></a>'
-                    f'<a class="book-link" href="../../books/#{book_anchor(key)}">この本から問いを探す'
+                    f'<a class="book-link" href="../../books/#{book_anchor(key)}">この本を選んだ問い'
                     f'<span class="sr">：{escape(book["title"])}</span></a></div></div></article>'
                 )
-            links.append(f'<li><a href="{href}">{label}</a></li>')
+            links.append(f'<li id="q-{n}"><a href="{href}">{label}</a></li>')
             content = f'''<article aria-labelledby="question">
 <div class="hero"><div class="hero-copy">
 <p class="issue"><span>{title}</span></p>
@@ -161,7 +167,7 @@ def render(groups, catalog, covers):
 </section>
 <p class="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
 </article>'''
-            pages[f"{href}index.html"] = post(page_metadata(href, q["text"], [books[e["book"]]["title"] for e in selection]), content)
+            pages[f"{href}index.html"] = post(page_metadata(href, q["text"], [books[e["book"]]["title"] for e in selection]), content, f"#q-{n}")
         if not links:
             continue
         archives.append(
