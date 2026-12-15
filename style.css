@@ -127,7 +127,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .example-theme{display:block;margin-bottom:.15rem;font-size:.74rem;color:var(--muted)}
 .example-title{text-decoration:underline;text-underline-offset:.18em}
 .examples+.blog-index{margin-top:1rem}
-.book-preview{display:none}
 .post-book{scroll-margin-top:1rem}
 .post-book:target h3{border-left:2px solid var(--red);padding-left:.45rem}
 @media(max-width:49.99rem){
@@ -136,10 +135,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .examples li+li{border-left:0;border-top:1px solid var(--line)}
 .examples a{display:flex;flex-wrap:wrap;align-content:center;column-gap:.6rem}
 .example-theme,.example-title{flex-basis:100%;margin:0}
-.book-preview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;list-style:none;margin:0 0 .9rem;padding:0 0 .85rem;border-bottom:1px solid var(--line)}
-.book-preview a{display:grid;grid-template-rows:4.6rem auto;gap:.35rem;min-width:0;line-height:1.4;font-family:var(--serif);font-size:.82rem;overflow-wrap:anywhere}
-.book-preview a span{text-wrap:balance}
-.book-preview img{width:100%;height:100%;object-fit:contain;object-position:left center}
 }
 
 /* Desktop: browse more on one screen without shrinking the reading text. */
@@ -191,3 +186,13 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .tag-results li{border-bottom:1px solid var(--line);padding:.2rem 0}
 .tag-results a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .tag-results .byline{display:block;margin:0 0 .35rem}
+
+.more-questions{margin:1.35rem 0 0}
+.more-questions ul{display:grid;gap:.35rem 1.2rem;list-style:none;margin:0;padding:0}
+.more-questions a{display:grid;min-height:44px;gap:.12rem;padding:.45rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;text-decoration:none}
+.more-questions a:hover span,.more-questions a:focus-visible span{text-decoration:underline}
+.more-questions small{color:var(--muted);font-size:.76rem}
+.tag-jumps{display:flex;flex-wrap:wrap;gap:0 1rem;margin:0 0 .65rem}
+.tag-jumps a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
+.tag-page h2[id]{scroll-margin-top:4.5rem}
+@media(min-width:50rem){.more-questions ul{grid-template-columns:repeat(3,minmax(0,1fr))}}

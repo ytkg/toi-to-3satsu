@@ -74,14 +74,17 @@ function TagLinks({ list }) {
 function TagPage({ id, questions, relatedBooks }) {
   const name = tags.labels[id], path = `tags/${id}/`;
   const lists = [
-    { label: '問い', links: questions.map(q => ({ key: q.id, path: `questions/${q.id}/`, title: q.text })) },
-    { label: '本', links: relatedBooks.map(k => ({ key: k, path: `books/${k}/`, title: books[k].title, author: books[k].author })) },
+    { id: 'questions', label: '問い', links: questions.map(q => ({ key: q.id, path: `questions/${q.id}/`, title: q.text })) },
+    { id: 'books', label: '本', links: relatedBooks.map(k => ({ key: k, path: `books/${k}/`, title: books[k].title, author: books[k].author })) },
   ];
   return <Site root="../../" style="../../style.css" kind="tag-page"
     seo={{ path, title: `${name}の本と問い`, description: `「${name}」にまつわる問いと本。テーマを横断して選書を探せます。` }}>
     <div className="hero"><p className="issue"><span>タグ</span></p><h1>{name}</h1></div>
-    {lists.filter(section => section.links.length).map(({ label, links }) => <section key={label} aria-label={label}>
-      <div className="section-heading"><h2>{label}</h2></div>
+    {lists.every(section => section.links.length) && <nav className="tag-jumps" aria-label="このタグの掲載内容">
+      {lists.map(({ id, label, links }) => <a key={id} href={`#tag-${id}`}>{label} {links.length}件 ↓</a>)}
+    </nav>}
+    {lists.filter(section => section.links.length).map(({ id, label, links }) => <section key={id} aria-labelledby={`tag-${id}`}>
+      <div className="section-heading"><h2 id={`tag-${id}`}>{label}</h2></div>
       <ul className="tag-results" role="list">{links.map(item => <li key={item.key}>
         <a href={`../../${item.path}`}>{item.title}</a>
         {item.author && <span className="byline">{item.author}</span>}
@@ -246,15 +249,28 @@ function BookCard({ entry }) {
   </article>;
 }
 
-function BookPreview({ selection }) {
-  return <ul className="book-preview" aria-label="3冊の書影とタイトル">
-    {selection.map(({ book: key }) => <li key={key}>
-      <a href={`#selection-${key}`}>
-        <img src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
-        <span>{books[key].title}</span>
+function MoreQuestions({ q, group }) {
+  const currentTags = tags.questions[q.id];
+  const ownBooks = new Set(selections[q.id].map(e => e.book));
+  const matches = archive.flatMap(section => section.live.filter(other => other.id !== q.id).map(other => {
+    const sharedTags = currentTags.filter(tag => tags.questions[other.id].includes(tag));
+    const sharedBook = selections[other.id].find(e => ownBooks.has(e.book));
+    const sameTheme = section.id === group.id;
+    return { other, sharedTags, sharedBook, sameTheme, theme: section.title,
+      score: sharedTags.length * 4 + Number(Boolean(sharedBook)) * 2 + Number(sameTheme) };
+  })).filter(match => match.score > 0).sort((a, b) => b.score - a.score);
+  const links = matches.slice(0, 3);
+  if (!links.length) return null;
+  return <section className="more-questions" aria-labelledby="more-questions">
+    <div className="section-heading"><h2 id="more-questions">次に読む問い</h2></div>
+    <ul role="list">{links.map(({ other, sharedTags, sharedBook, theme }) => <li key={other.id}>
+      <a href={`../${other.id}/`}>
+        <small>{sharedTags.length ? `共通のタグ：${tags.labels[sharedTags[0]]}` :
+          sharedBook ? `共通の本：${books[sharedBook.book].title}` : `同じカテゴリー：${theme}`}</small>
+        <span>{other.text}</span>
       </a>
-    </li>)}
-  </ul>;
+    </li>)}</ul>
+  </section>;
 }
 
 function Question({ q, group }) {
@@ -271,12 +287,12 @@ function Question({ q, group }) {
         <div className="hero"><div className="hero-copy"><p className="issue"><span>{group.title}</span></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
-          <BookPreview selection={selection} />
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
         <TagLinks list={tags.questions[q.id]} />
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
       </article>
+      <MoreQuestions q={q} group={group} />
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
     <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../../#q-${q.id}` : '../../#archive'}>問い一覧へ戻る</a></nav>
   </Site>;
