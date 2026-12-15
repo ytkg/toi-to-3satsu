@@ -119,6 +119,17 @@ function Search({ kind, label, placeholder, status }) {
   </div>;
 }
 
+function SampleQuestions() {
+  const sampleIds = new Set(['006', '043', '076']);
+  const examples = archive.flatMap(group => group.live.filter(q => sampleIds.has(q.id)).map(q => ({ ...q, theme: group.title })));
+  return <section className="examples" aria-labelledby="examples-heading">
+    <h2 id="examples-heading">たとえば、こんな問い</h2>
+    <ul role="list">{examples.map(q => <li key={q.id}>
+      <a href={`questions/${q.id}/`}><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></a>
+    </li>)}</ul>
+  </section>;
+}
+
 function Home() {
   return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} scripts={['question-search.js']}>
     <section className="hero blog-hero" aria-labelledby="blog-title">
@@ -126,6 +137,7 @@ function Home() {
       <h1 id="blog-title">{NAME}</h1>
       <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
     </section>
+    <SampleQuestions />
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
       <div className="section-heading"><h2 id="archive-title">問い一覧</h2><p>気になる言葉で探すか、テーマから選べます。</p></div>
       <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし" />
@@ -178,7 +190,7 @@ function BookLinks({ book, detail = false }) {
 
 function BookCard({ entry }) {
   const key = entry.book, book = books[key];
-  return <article className="book post-book">
+  return <article id={'selection-' + key} className="book post-book">
     <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
     <div className="book-copy">
       <h3><a href={`../../books/${key}/`}>{book.title}</a></h3>
@@ -186,6 +198,17 @@ function BookCard({ entry }) {
       <p className="blurb">{entry.reason}</p><BookLinks book={book} />
     </div>
   </article>;
+}
+
+function BookPreview({ selection }) {
+  return <ul className="book-preview" aria-label="3冊の書影とタイトル">
+    {selection.map(({ book: key }) => <li key={key}>
+      <a href={`#selection-${key}`}>
+        <img src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
+        <span>{books[key].title}</span>
+      </a>
+    </li>)}
+  </ul>;
 }
 
 function Question({ q, group }) {
@@ -202,6 +225,7 @@ function Question({ q, group }) {
         <div className="hero"><div className="hero-copy"><p className="issue"><span>{group.title}</span></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
+          <BookPreview selection={selection} />
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>

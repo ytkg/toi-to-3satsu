@@ -32,13 +32,33 @@ search.addEventListener('input', () => {
   if (!term) previous = undefined;
   status.textContent = visible ? `${term ? '' : '全'}${visible}問` : '該当する問いはありません。';
 });
+const memory = '3satsu:question-filter';
+function rememberQuery(value) {
+  try {
+    if (value) sessionStorage.setItem(memory, value);
+    else sessionStorage.removeItem(memory);
+  } catch { /* Browsing without storage can still use search. */ }
+}
+function restoreQuery() {
+  if (search.value) return;
+  try { search.value = sessionStorage.getItem(memory) || ''; } catch { return; }
+  if (search.value) search.dispatchEvent(new Event('input'));
+}
+
+document.querySelector('.q-archive').addEventListener('click', event => {
+  if (event.target.closest('a')) rememberQuery(search.value);
+});
+document.querySelector('.examples')?.addEventListener('click', event => {
+  if (event.target.closest('a')) rememberQuery('');
+});
 function showQuestion() {
   if (!/^#q-[a-z0-9-]+$/.test(location.hash)) return;
   const row = document.getElementById(location.hash.slice(1));
   if (!row) return;
-  if (search.value) {
-    search.value = '';
-    search.dispatchEvent(new Event('input'));
+  restoreQuery();
+  if (row.hidden) {
+    requestAnimationFrame(() => search.scrollIntoView({ block: 'center' }));
+    return;
   }
   row.closest('details').open = true;
   requestAnimationFrame(() => row.scrollIntoView({ block: 'center' }));
@@ -47,6 +67,7 @@ window.addEventListener('hashchange', showQuestion);
 showQuestion();
 
 clear?.addEventListener('click', () => {
+  rememberQuery('');
   search.value = '';
   search.dispatchEvent(new Event('input'));
   search.focus();

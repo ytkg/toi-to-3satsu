@@ -20,7 +20,31 @@ search.addEventListener('input', () => {
   status.textContent = visible ? `${visible}冊` : '該当する本はありません。';
 });
 
+const memory = '3satsu:book-filter';
+function rememberQuery(value) {
+  try {
+    if (value) sessionStorage.setItem(memory, value);
+    else sessionStorage.removeItem(memory);
+  } catch { /* Browsing without storage can still use search. */ }
+}
+document.querySelector('.book-index').addEventListener('click', event => {
+  if (event.target.closest('a')) rememberQuery(search.value);
+});
+function showBook() {
+  if (!/^#book-[a-z0-9-]+$/.test(location.hash)) return;
+  const row = document.getElementById(location.hash.slice(1));
+  if (!row) return;
+  if (!search.value) {
+    try { search.value = sessionStorage.getItem(memory) || ''; } catch { /* Leave the list unfiltered. */ }
+    if (search.value) search.dispatchEvent(new Event('input'));
+  }
+  requestAnimationFrame(() => (row.hidden ? search : row).scrollIntoView({ block: 'center' }));
+}
+window.addEventListener('hashchange', showBook);
+showBook();
+
 clear?.addEventListener('click', () => {
+  rememberQuery('');
   search.value = '';
   search.dispatchEvent(new Event('input'));
   search.focus();
