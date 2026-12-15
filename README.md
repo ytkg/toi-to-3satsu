@@ -13,3 +13,5 @@ Reactで静的HTMLを生成し、GitHub Pagesから公開します。日本語�
 問いと選書は `data/questions.json` と `data/selections.json` で管理します。書影を追加・差し替えたら、Mac では `sh scripts/thumbnail-covers.sh` で一覧用の画像も更新します。編集後は `npm ci`、`npm run build`、`npm run check`。生成されたHTMLとサイトマップもコミットします。プレビューは `python3 -m http.server 8080` で開けます。ページの正規URL・説明・パンくずは生成側で管理します。
 
 [本一覧](/toi-to-3satsu/books/) は公開中の選書から自動生成します。同じ本を取り上げた問いをまとめ、各問いからも該当する本へ戻れます。
+
+横断タグは `data/tags.json` で管理します。既存のテーマ（カテゴリー）とは別に、公開する問いと本へそれぞれ1〜3個を設定します。

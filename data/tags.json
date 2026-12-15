@@ -1,0 +1,977 @@
+{
+  "labels": {
+    "time": "時間の使い方",
+    "memory": "記憶と記録",
+    "habit": "習慣",
+    "letting-go": "手放す",
+    "home": "家と居場所",
+    "food": "食卓と料理",
+    "dialogue": "伝え方",
+    "friendship": "友だちとの距離",
+    "care": "ケア",
+    "family": "家族",
+    "learning": "学び直し",
+    "craft": "ものづくり",
+    "creativity": "創作",
+    "failure": "失敗とやり直し",
+    "decision": "決める・迷う",
+    "work-role": "働き方",
+    "travel": "旅と散歩",
+    "place": "街の記憶",
+    "observe": "観察する",
+    "seasons": "季節",
+    "nature": "生きもの",
+    "reading": "読書",
+    "language": "言葉の意味",
+    "money": "お金との付き合い",
+    "gift": "贈る・受け取る",
+    "tools": "道具と手入れ",
+    "play": "遊び",
+    "rest": "休む"
+  },
+  "questions": {
+    "001": [
+      "habit",
+      "decision"
+    ],
+    "002": [
+      "rest",
+      "time"
+    ],
+    "003": [
+      "letting-go"
+    ],
+    "004": [
+      "letting-go",
+      "memory"
+    ],
+    "005": [
+      "food",
+      "habit"
+    ],
+    "006": [
+      "time"
+    ],
+    "007": [
+      "home"
+    ],
+    "008": [
+      "habit"
+    ],
+    "009": [
+      "rest",
+      "time"
+    ],
+    "010": [
+      "food",
+      "dialogue"
+    ],
+    "011": [
+      "letting-go",
+      "tools"
+    ],
+    "first-recipe": [
+      "food",
+      "habit"
+    ],
+    "whose-housework-standard": [
+      "home",
+      "care"
+    ],
+    "taste-we-stop": [
+      "food",
+      "memory"
+    ],
+    "emergency-ingredient": [
+      "food",
+      "habit"
+    ],
+    "012": [
+      "work-role",
+      "decision"
+    ],
+    "013": [
+      "work-role",
+      "time"
+    ],
+    "014": [
+      "dialogue",
+      "work-role"
+    ],
+    "015": [
+      "work-role",
+      "decision"
+    ],
+    "016": [
+      "failure",
+      "work-role"
+    ],
+    "017": [
+      "learning",
+      "work-role"
+    ],
+    "018": [
+      "work-role",
+      "care"
+    ],
+    "019": [
+      "work-role",
+      "tools"
+    ],
+    "020": [
+      "work-role",
+      "home"
+    ],
+    "021": [
+      "work-role",
+      "dialogue"
+    ],
+    "inherited-checklist": [
+      "learning",
+      "work-role"
+    ],
+    "measure-before-numbers": [
+      "work-role",
+      "observe"
+    ],
+    "022": [
+      "dialogue",
+      "friendship"
+    ],
+    "023": [
+      "friendship"
+    ],
+    "024": [
+      "dialogue",
+      "care"
+    ],
+    "025": [
+      "dialogue",
+      "friendship"
+    ],
+    "026": [
+      "family",
+      "memory"
+    ],
+    "027": [
+      "friendship",
+      "decision"
+    ],
+    "028": [
+      "friendship",
+      "rest"
+    ],
+    "029": [
+      "dialogue",
+      "friendship"
+    ],
+    "030": [
+      "care",
+      "memory"
+    ],
+    "031": [
+      "friendship",
+      "home"
+    ],
+    "care-is-not-a-debt": [
+      "care",
+      "gift"
+    ],
+    "apology-before-explanation": [
+      "dialogue",
+      "failure"
+    ],
+    "permission-to-keep-memento": [
+      "gift",
+      "memory"
+    ],
+    "032": [
+      "travel",
+      "place"
+    ],
+    "033": [
+      "travel",
+      "observe"
+    ],
+    "034": [
+      "place",
+      "memory"
+    ],
+    "035": [
+      "home",
+      "place"
+    ],
+    "036": [
+      "travel",
+      "memory"
+    ],
+    "037": [
+      "travel",
+      "letting-go"
+    ],
+    "038": [
+      "travel",
+      "home"
+    ],
+    "039": [
+      "place",
+      "observe"
+    ],
+    "040": [
+      "travel",
+      "observe"
+    ],
+    "041": [
+      "travel",
+      "memory"
+    ],
+    "buried-river": [
+      "place",
+      "observe"
+    ],
+    "shop-signs": [
+      "place",
+      "memory"
+    ],
+    "first-hour-of-travel": [
+      "travel",
+      "memory"
+    ],
+    "city-between-shop-and-home": [
+      "home",
+      "place"
+    ],
+    "042": [
+      "dialogue",
+      "language"
+    ],
+    "043": [
+      "language",
+      "friendship"
+    ],
+    "044": [
+      "memory",
+      "habit"
+    ],
+    "045": [
+      "reading",
+      "memory"
+    ],
+    "046": [
+      "reading",
+      "dialogue"
+    ],
+    "047": [
+      "language",
+      "creativity"
+    ],
+    "048": [
+      "language"
+    ],
+    "049": [
+      "language",
+      "creativity"
+    ],
+    "050": [
+      "reading",
+      "decision"
+    ],
+    "051": [
+      "dialogue",
+      "memory"
+    ],
+    "familiar-words": [
+      "family",
+      "language"
+    ],
+    "reading-final-scene-twice": [
+      "reading",
+      "observe"
+    ],
+    "recipe-reader": [
+      "food",
+      "language"
+    ],
+    "052": [
+      "money",
+      "decision"
+    ],
+    "053": [
+      "gift",
+      "money"
+    ],
+    "054": [
+      "money",
+      "letting-go"
+    ],
+    "055": [
+      "money",
+      "habit"
+    ],
+    "056": [
+      "money",
+      "place"
+    ],
+    "057": [
+      "money",
+      "letting-go"
+    ],
+    "058": [
+      "tools",
+      "money"
+    ],
+    "059": [
+      "money",
+      "friendship"
+    ],
+    "060": [
+      "money",
+      "observe"
+    ],
+    "061": [
+      "money",
+      "habit"
+    ],
+    "used-owner-marks": [
+      "tools",
+      "memory"
+    ],
+    "first-earned-money": [
+      "money",
+      "work-role"
+    ],
+    "budget-kept-promise": [
+      "money",
+      "decision"
+    ],
+    "gift-returned-tag": [
+      "gift",
+      "decision"
+    ],
+    "062": [
+      "time",
+      "memory"
+    ],
+    "063": [
+      "memory"
+    ],
+    "064": [
+      "time",
+      "decision"
+    ],
+    "065": [
+      "time",
+      "memory"
+    ],
+    "066": [
+      "memory"
+    ],
+    "067": [
+      "time",
+      "rest"
+    ],
+    "069": [
+      "failure",
+      "time"
+    ],
+    "070": [
+      "time",
+      "decision"
+    ],
+    "071": [
+      "time",
+      "rest"
+    ],
+    "remembered-by-someone-else": [
+      "memory",
+      "dialogue"
+    ],
+    "night-shift-clock": [
+      "time",
+      "place"
+    ],
+    "072": [
+      "nature",
+      "observe"
+    ],
+    "073": [
+      "nature",
+      "letting-go"
+    ],
+    "074": [
+      "nature",
+      "language"
+    ],
+    "075": [
+      "nature",
+      "travel"
+    ],
+    "076": [
+      "nature",
+      "observe"
+    ],
+    "077": [
+      "seasons",
+      "observe"
+    ],
+    "078": [
+      "nature",
+      "care"
+    ],
+    "079": [
+      "seasons",
+      "observe"
+    ],
+    "080": [
+      "nature",
+      "observe"
+    ],
+    "081": [
+      "food",
+      "nature"
+    ],
+    "wild-seed-in-pot": [
+      "nature",
+      "decision"
+    ],
+    "fish-counter-season": [
+      "food",
+      "seasons"
+    ],
+    "dark-sky-and-streetlights": [
+      "nature",
+      "observe"
+    ],
+    "082": [
+      "play"
+    ],
+    "083": [
+      "play",
+      "learning"
+    ],
+    "084": [
+      "creativity"
+    ],
+    "085": [
+      "play",
+      "travel"
+    ],
+    "086": [
+      "play",
+      "failure"
+    ],
+    "087": [
+      "craft",
+      "tools"
+    ],
+    "088": [
+      "creativity",
+      "dialogue"
+    ],
+    "089": [
+      "creativity",
+      "learning"
+    ],
+    "090": [
+      "creativity",
+      "decision"
+    ],
+    "091": [
+      "craft",
+      "learning"
+    ],
+    "rules-explain-once": [
+      "play",
+      "learning"
+    ],
+    "why-keep-flaw": [
+      "craft",
+      "failure"
+    ],
+    "camera-alone-or-with": [
+      "creativity",
+      "observe"
+    ],
+    "092": [
+      "decision",
+      "failure"
+    ],
+    "093": [
+      "decision"
+    ],
+    "094": [
+      "letting-go",
+      "decision"
+    ],
+    "095": [
+      "memory",
+      "decision"
+    ],
+    "096": [
+      "habit",
+      "decision"
+    ],
+    "097": [
+      "decision"
+    ],
+    "098": [
+      "letting-go"
+    ],
+    "099": [
+      "memory",
+      "decision"
+    ],
+    "100": [
+      "dialogue",
+      "decision"
+    ],
+    "101": [
+      "decision"
+    ],
+    "renewed-use": [
+      "tools",
+      "habit"
+    ],
+    "beginner-at-something-else": [
+      "learning",
+      "failure"
+    ]
+  },
+  "books": {
+    "a-chopsticks": [
+      "food"
+    ],
+    "a-eat-together": [
+      "food",
+      "memory"
+    ],
+    "a-mukoda-home": [
+      "home",
+      "food"
+    ],
+    "a-soup-road": [
+      "food",
+      "habit"
+    ],
+    "abacus": [
+      "work-role",
+      "money"
+    ],
+    "b-creative-gene": [
+      "creativity",
+      "reading"
+    ],
+    "b-eccentric-art": [
+      "observe",
+      "creativity"
+    ],
+    "b-mathplay": [
+      "play",
+      "learning"
+    ],
+    "b-my-father": [
+      "family",
+      "memory"
+    ],
+    "b-not-angry": [
+      "dialogue",
+      "language"
+    ],
+    "b-novelist": [
+      "creativity",
+      "work-role"
+    ],
+    "b-old-new-work": [
+      "craft",
+      "work-role"
+    ],
+    "b-translation": [
+      "language"
+    ],
+    "being-read": [
+      "reading",
+      "creativity"
+    ],
+    "body": [
+      "friendship",
+      "language"
+    ],
+    "c-carers": [
+      "care",
+      "family"
+    ],
+    "c-dialogue": [
+      "dialogue"
+    ],
+    "c-friendship": [
+      "friendship"
+    ],
+    "c-listen": [
+      "dialogue",
+      "care"
+    ],
+    "c-own-work": [
+      "work-role"
+    ],
+    "c-relating": [
+      "dialogue",
+      "learning"
+    ],
+    "c-teach": [
+      "learning",
+      "work-role"
+    ],
+    "c-unplanned": [
+      "work-role",
+      "decision"
+    ],
+    "c-witch": [
+      "family",
+      "habit"
+    ],
+    "chat": [
+      "dialogue",
+      "care"
+    ],
+    "consumption": [
+      "money"
+    ],
+    "d-araki": [
+      "place",
+      "observe",
+      "travel"
+    ],
+    "d-espresso": [
+      "food"
+    ],
+    "d-fishing": [
+      "food",
+      "nature",
+      "work-role"
+    ],
+    "d-fishsushi": [
+      "food",
+      "seasons"
+    ],
+    "d-garden": [
+      "nature",
+      "observe"
+    ],
+    "d-mountains": [
+      "travel",
+      "nature"
+    ],
+    "d-salmon": [
+      "nature",
+      "observe"
+    ],
+    "d-swallow": [
+      "travel"
+    ],
+    "d-travelpower": [
+      "travel"
+    ],
+    "d-weeds": [
+      "nature",
+      "observe"
+    ],
+    "e-forget": [
+      "memory"
+    ],
+    "e-life-map": [
+      "decision"
+    ],
+    "e-map": [
+      "place",
+      "observe"
+    ],
+    "e-mistakes": [
+      "failure"
+    ],
+    "e-own-time": [
+      "time"
+    ],
+    "e-poplar": [
+      "memory",
+      "family"
+    ],
+    "e-proust": [
+      "memory",
+      "time"
+    ],
+    "e-watermelon": [
+      "seasons",
+      "memory"
+    ],
+    "e-what-time": [
+      "time"
+    ],
+    "errors": [
+      "failure",
+      "learning"
+    ],
+    "excursion": [
+      "travel",
+      "observe"
+    ],
+    "f-cat-lily": [
+      "family",
+      "nature"
+    ],
+    "f-cat-name": [
+      "nature",
+      "observe"
+    ],
+    "forest-notes": [
+      "nature",
+      "observe"
+    ],
+    "friend": [
+      "friendship"
+    ],
+    "give": [
+      "gift"
+    ],
+    "house": [
+      "home",
+      "nature"
+    ],
+    "kind-to-self": [
+      "care"
+    ],
+    "meal": [
+      "habit",
+      "seasons"
+    ],
+    "minimal": [
+      "letting-go",
+      "home"
+    ],
+    "museum": [
+      "observe"
+    ],
+    "never": [
+      "reading"
+    ],
+    "someday": [
+      "creativity",
+      "play"
+    ],
+    "stargazing": [
+      "observe",
+      "seasons"
+    ],
+    "thoughts": [
+      "learning",
+      "creativity"
+    ],
+    "time": [
+      "time"
+    ],
+    "today": [
+      "observe"
+    ],
+    "train": [
+      "place",
+      "memory"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "under": [
+      "care"
+    ],
+    "writing-reader": [
+      "reading",
+      "language"
+    ],
+    "ue-liquid": [
+      "money",
+      "letting-go"
+    ],
+    "ue-loss": [
+      "decision",
+      "money"
+    ],
+    "ue-reward": [
+      "habit"
+    ],
+    "ub-evening-drink": [
+      "food",
+      "habit"
+    ],
+    "ud-shadow": [
+      "family",
+      "memory"
+    ],
+    "ua-craft-object": [
+      "craft",
+      "tools"
+    ],
+    "ud-decidable": [
+      "decision"
+    ],
+    "ub-toyota-shopfloor": [
+      "work-role",
+      "craft"
+    ],
+    "ud-kitchen": [
+      "food",
+      "family"
+    ],
+    "ub-charm": [
+      "family",
+      "care"
+    ],
+    "ud-garden": [
+      "friendship",
+      "care"
+    ],
+    "uc-cat-morishita": [
+      "nature",
+      "care"
+    ],
+    "uc-entomologist": [
+      "observe",
+      "nature"
+    ],
+    "uc-rain-people": [
+      "observe",
+      "work-role"
+    ],
+    "ua-mukoda-tokyo": [
+      "place",
+      "memory"
+    ],
+    "ua-rice": [
+      "food",
+      "habit"
+    ],
+    "uc-shops": [
+      "place",
+      "work-role"
+    ],
+    "uc-far-town": [
+      "place",
+      "home"
+    ],
+    "uc-drains": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "ua-happy-price": [
+      "money"
+    ],
+    "ua-do-not-pay": [
+      "money"
+    ],
+    "ua-utensils": [
+      "tools",
+      "food"
+    ],
+    "ua-wallet": [
+      "money"
+    ],
+    "uc-seasons": [
+      "seasons",
+      "nature"
+    ],
+    "ua-daywalk": [
+      "food"
+    ],
+    "ud-single-child": [
+      "family",
+      "place"
+    ],
+    "ua-money-traps": [
+      "money"
+    ],
+    "ud-less-life": [
+      "letting-go",
+      "time"
+    ],
+    "ud-reflection": [
+      "decision"
+    ],
+    "ud-decision": [
+      "decision"
+    ],
+    "ua-delicious-life": [
+      "food",
+      "seasons"
+    ],
+    "ub-fashion": [
+      "observe"
+    ],
+    "ub-how-i-write": [
+      "creativity",
+      "language"
+    ],
+    "uc-mountain-pocket": [
+      "nature",
+      "observe"
+    ],
+    "ub-classic-puzzles": [
+      "play"
+    ],
+    "ub-renaissance": [
+      "memory",
+      "reading"
+    ],
+    "ud-letters-family": [
+      "memory",
+      "family"
+    ],
+    "uc-mountainhut": [
+      "nature",
+      "home",
+      "seasons"
+    ],
+    "ub-unusual-paintings": [
+      "observe",
+      "creativity"
+    ],
+    "pa-table-night": [
+      "food",
+      "family"
+    ],
+    "pa-housework": [
+      "home",
+      "habit"
+    ],
+    "pa-localtaste": [
+      "food",
+      "place"
+    ],
+    "pa-jam": [
+      "food"
+    ],
+    "pc-strange-placenames": [
+      "travel",
+      "place",
+      "language"
+    ],
+    "pc-nameless-sign": [
+      "observe",
+      "place"
+    ],
+    "pc-comfortable-travel": [
+      "travel"
+    ],
+    "pd-spin": [
+      "decision",
+      "work-role"
+    ],
+    "pd-error": [
+      "failure"
+    ],
+    "pd-bright-night": [
+      "friendship"
+    ],
+    "pd-sleepless": [
+      "rest",
+      "habit"
+    ]
+  }
+}

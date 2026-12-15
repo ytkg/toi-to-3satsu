@@ -13,6 +13,7 @@ const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const groups = read('data/questions.json');
 const { books, questions: selections } = read('data/selections.json');
 const covers = read('data/covers.json');
+const tags = read('data/tags.json');
 const thumb = key => covers[key].file.replace(/\.[^.]+$/, '.jpg');
 const archive = groups.map(group => ({ ...group, live: group.questions.filter(q => Object.hasOwn(selections, q.id)) }));
 const all = groups.flatMap(group => group.questions);
@@ -49,6 +50,44 @@ for (const question of all) {
     if (!rows.has(key)) rows.set(key, []);
     rows.get(key).push(question);
   }
+}
+
+function checkTags(mapping, ids, type) {
+  if (Object.keys(mapping).length !== ids.length) fail(`Unexpected ${type} tag records`);
+  for (const id of ids) {
+    const list = Object.hasOwn(mapping, id) ? mapping[id] : null;
+    if (!Array.isArray(list) || !list.length || list.length > 3 || new Set(list).size !== list.length ||
+        list.some(key => !Object.hasOwn(tags.labels, key))) fail(`Invalid ${type} tags for ${id}`);
+  }
+}
+if (Object.entries(tags.labels).some(([id, label]) => !slug.test(id) || !label?.trim()) ||
+    new Set(Object.values(tags.labels)).size !== Object.keys(tags.labels).length) fail('Invalid tag labels');
+checkTags(tags.questions, Object.keys(selections), 'question');
+checkTags(tags.books, [...rows.keys()], 'book');
+
+function TagLinks({ list }) {
+  return <ul className="tag-links" aria-label="タグ" role="list">
+    {list.map(id => <li key={id}><a href={`../../tags/${id}/`}>{tags.labels[id]}</a></li>)}
+  </ul>;
+}
+
+function TagPage({ id, questions, relatedBooks }) {
+  const name = tags.labels[id], path = `tags/${id}/`;
+  const lists = [
+    { label: '問い', links: questions.map(q => ({ key: q.id, path: `questions/${q.id}/`, title: q.text })) },
+    { label: '本', links: relatedBooks.map(k => ({ key: k, path: `books/${k}/`, title: books[k].title, author: books[k].author })) },
+  ];
+  return <Site root="../../" style="../../style.css" kind="tag-page"
+    seo={{ path, title: `${name}の本と問い`, description: `「${name}」にまつわる問いと本。テーマを横断して選書を探せます。` }}>
+    <div className="hero"><p className="issue"><span>タグ</span></p><h1>{name}</h1></div>
+    {lists.filter(section => section.links.length).map(({ label, links }) => <section key={label} aria-label={label}>
+      <div className="section-heading"><h2>{label}</h2></div>
+      <ul className="tag-results" role="list">{links.map(item => <li key={item.key}>
+        <a href={`../../${item.path}`}>{item.title}</a>
+        {item.author && <span className="byline">{item.author}</span>}
+      </li>)}</ul>
+    </section>)}
+  </Site>;
 }
 
 function Seo({ path, title, description, retired = false }) {
@@ -235,6 +274,7 @@ function Question({ q, group }) {
           <BookPreview selection={selection} />
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
+        <TagLinks list={tags.questions[q.id]} />
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
       </article>
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
@@ -252,6 +292,7 @@ function BookDetail({ id }) {
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p><BookLinks book={book} detail />
+        <TagLinks list={tags.books[id]} />
       </div>
     </div>
     <section aria-labelledby="related-questions">
@@ -291,13 +332,20 @@ for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
 }
 for (const id of [...rows.keys()].sort()) add(`books/${id}/`, <BookDetail id={id} />);
+for (const id of Object.keys(tags.labels)) {
+  const questions = all.filter(q => tags.questions[q.id]?.includes(id));
+  const relatedBooks = [...rows.keys()].filter(k => tags.books[k].includes(id));
+  if (!questions.length && !relatedBooks.length) fail(`Unused tag: ${id}`);
+  add(`tags/${id}/`, <TagPage id={id} questions={questions} relatedBooks={relatedBooks} />);
+}
 add('questions/', <Legacy />, false);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');
 
 const check = process.argv.includes('--check');
-for (const dir of ['questions', 'books']) {
+for (const dir of ['questions', 'books', 'tags']) {
+  if (!existsSync(join(ROOT, dir))) continue;
   for (const child of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
     const path = `${dir}/${child.name}/index.html`;
     if (child.isDirectory() && existsSync(join(ROOT, path)) && !pages.has(path)) fail(`Stale generated file: ${path}`);
