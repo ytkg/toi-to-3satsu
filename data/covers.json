@@ -1,4 +1,20 @@
 {
+  "abacus": {
+    "credit": "渋沢栄一 著／守屋淳 訳",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480065353.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480065353.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480065353/"
+  },
+  "being-read": {
+    "credit": "桜庭一樹",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480685124.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685124.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480685124/"
+  },
   "body": {
     "credit": "ブレイディみかこ『ぼくはイエローでホワイトで、ちょっとブルー』（新潮社刊）",
     "evidence": "https://www.shinchosha.co.jp/help/ask.html",
@@ -14,6 +30,38 @@
     "image": "https://cover.openbd.jp/9784480075093.jpg",
     "publisher": "筑摩書房",
     "source": "https://api.openbd.jp/v1/get?isbn=9784480075093"
+  },
+  "consumption": {
+    "credit": "貞包英之",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480075338.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075338.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480075338/"
+  },
+  "errors": {
+    "credit": "森毅",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480022073.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480022073.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480022073/"
+  },
+  "excursion": {
+    "credit": "武田百合子",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480026842.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480026842.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480026842/"
+  },
+  "forest-notes": {
+    "credit": "酒井駒子",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480815378.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480815378.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480815378/"
   },
   "friend": {
     "credit": "菅野仁／著",
@@ -39,6 +87,14 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/429903/"
   },
+  "kind-to-self": {
+    "credit": "伊藤絵美",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480685155.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685155.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480685155/"
+  },
   "meal": {
     "credit": "森下典子『日日是好日―「お茶」が教えてくれた15のしあわせ―』（新潮文庫刊）",
     "evidence": "https://www.shinchosha.co.jp/help/ask.html",
@@ -47,13 +103,21 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/136351/"
   },
-  "nature": {
-    "credit": "レイチェル・カーソン／本文 森田真生／本文 西村ツチカ／絵",
-    "evidence": "https://openbd.jp/terms/",
-    "file": "9784480860965.jpg",
-    "image": "https://cover.openbd.jp/9784480860965.jpg",
+  "minimal": {
+    "credit": "佐々木典士",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480435743.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435743.jpg",
     "publisher": "筑摩書房",
-    "source": "https://api.openbd.jp/v1/get?isbn=9784480860965"
+    "source": "https://www.chikumashobo.co.jp/product/9784480435743/"
+  },
+  "museum": {
+    "credit": "ちいさな美術館の学芸員",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480076977.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076977.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480076977/"
   },
   "never": {
     "credit": "ピエール・バイヤール 著／大浦康介 訳",
@@ -62,6 +126,30 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480837165.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480837165/"
+  },
+  "someday": {
+    "credit": "ヨシタケシンスケ",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480440969.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440969.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480440969/"
+  },
+  "stargazing": {
+    "credit": "永田美絵",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480069719.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480069719.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480069719/"
+  },
+  "thoughts": {
+    "credit": "外山滋比古",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480439123.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439123.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480439123/"
   },
   "time": {
     "credit": "ミヒャエル・エンデ 作／大島かおり 訳",
@@ -75,14 +163,6 @@
     "file": "9784903908946.jpg",
     "publisher": "ミシマ社",
     "source": "https://www.hanmoto.com/bd/isbn/978-4-903908-94-6"
-  },
-  "town": {
-    "credit": "赤瀬川原平・藤森照信・南伸坊 編",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480853158.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480853158.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480853158/"
   },
   "train": {
     "credit": "岸政彦／編集",
@@ -107,5 +187,13 @@
     "image": "https://img.hanmoto.com/bd/img/9784004320012_600.jpg",
     "publisher": "岩波書店",
     "source": "https://www.hanmoto.com/bd/isbn/9784004320012"
+  },
+  "writing-reader": {
+    "credit": "澤田英輔",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480917430.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480917430.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480917430/"
   }
 }

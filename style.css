@@ -28,7 +28,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .book:last-child{padding-right:0}
 .book+.book{border-left:1px solid var(--line)}
 .cover{display:block;width:6.5rem;height:9.25rem;margin:0 0 .75rem;object-fit:contain;object-position:left center}
-.cover-missing{display:grid;place-items:center;background:#f2eee5;border:1px solid var(--line);color:var(--muted);font-size:.66rem}
 .book-copy{display:flex;flex-direction:column;align-items:flex-start}
 .book h3{font-size:1.22rem;margin:0}
 .byline{font-size:.81rem;color:var(--muted);margin:.12rem 0 .45rem}
@@ -66,8 +65,7 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .archive-theme summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .archive-theme summary span{font-size:.78rem;font-weight:400;color:var(--muted);margin-left:auto}
 .archive-theme ul{list-style:none;margin:0 0 .65rem;padding:0}
-.archive-theme li a{display:grid;grid-template-columns:1.8rem minmax(0,1fr);gap:.4rem;align-items:baseline;min-height:44px;padding:.5rem .15rem;font-size:.92rem;line-height:1.55}
-.q-number{font-size:.73rem;font-variant-numeric:tabular-nums;color:var(--red);text-decoration:none}
+.archive-theme li a{display:flex;align-items:center;min-height:44px;padding:.5rem .15rem;font-size:.92rem;line-height:1.55}
 .question-post .hero-copy{max-width:46rem}
 .question-post .q-note{margin:1.3rem 0 .8rem;font-size:.81rem;color:var(--muted)}
 .post-links{padding:.8rem 0 1.1rem;border-top:1px solid var(--line);margin-top:1rem;font-size:.9rem}
@@ -75,3 +73,5 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .q-archive{grid-template-columns:1fr}
 .blog-index{margin:1.4rem 0}
 }
+
+.book-links{display:flex;flex-wrap:wrap;gap:0 .85rem;margin-top:auto}

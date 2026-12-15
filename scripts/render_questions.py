@@ -7,20 +7,19 @@ import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://ytkg.github.io/toi-to-3satsu/"
+from site_seo import BASE, page_metadata, sitemap
+from check_seo import check as check_seo
 START = "<!-- questions:start -->\n"
 END = "<!-- questions:end -->"
 
 
-def post(title, url, content):
+def post(metadata, content):
     return f'''<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | その問いに、3冊。</title>
-<meta name="description" content="{title} という問いから考える3冊。">
-<link rel="canonical" href="{BASE}{url}">
+{metadata}
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body class="question-post">
@@ -43,11 +42,14 @@ def render(groups, catalog, covers):
         if key not in books or not re.fullmatch(r"\d{13}\.(?:jpg|png|webp)", filename) or not (ROOT / "covers" / filename).is_file():
             raise ValueError(f"Missing or invalid cover for book {key}")
     ids = [q["id"] for g in groups for q in g["questions"]]
-    if len(groups) != 10 or ids != [f"{i:03}" for i in range(1, 102)] or set(picks) != set(ids):
-        raise ValueError("Expected all 101 question IDs with selections")
+    if len(ids) != len(set(ids)) or not all(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", n) for n in ids):
+        raise ValueError("Invalid or repeated question IDs")
+    if not picks or not set(picks) <= set(ids):
+        raise ValueError("Missing selections or unknown question IDs")
     if len({g["id"] for g in groups}) != len(groups):
         raise ValueError("Duplicate theme ID")
     archives, pages = [], {}
+    kept = [n for n in ids if n in picks]
     for group in groups:
         slug, title = group["id"], escape(group["title"])
         qs = group["questions"]
@@ -55,7 +57,15 @@ def render(groups, catalog, covers):
             raise ValueError(f"Invalid group: {slug}")
         links = []
         for q in qs:
-            n, label = q["id"], escape(q["text"], quote=True)
+            n = q["id"]
+            href = f"questions/{n}/"
+            if n not in picks:
+                pages[f"{href}index.html"] = post(
+                    '<title>選書を見直し中 | その問いに、3冊。</title>\n<meta name="robots" content="noindex">',
+                    '<div class="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>',
+                )
+                continue
+            label = escape(q["text"])
             selection = picks[n]
             if len(selection) != 3 or len({b["book"] for b in selection}) != 3:
                 raise ValueError(f"Question {n}: expected three different books")
@@ -67,41 +77,44 @@ def render(groups, catalog, covers):
                     raise ValueError(f"Question {n}: invalid book reference")
                 if not all(v.strip() for v in (book["title"], book["author"], entry["reason"])):
                     raise ValueError(f"Question {n}: incomplete selection")
-                cover = covers.get(entry["book"])
-                if cover:
-                    image = f'<img class="cover" src="../../covers/{cover["file"]}" alt="" loading="lazy" decoding="async">'
-                    credit = cover.get("credit") or book["author"]
-                    if cover["publisher"] not in credit and not credit.endswith("新潮文庫刊）"):
-                        credit += " ／ " + cover["publisher"]
-                    credit = escape(credit)
-                else:
-                    image = '<span class="cover cover-missing" aria-hidden="true">書影未掲載</span>'
-                    credit = escape(book["author"])
+                cover = covers[entry["book"]]
+                amazon = book["amazon"]
+                if not re.fullmatch(r"https://www\.amazon\.co\.jp/dp/[0-9X]{10}", amazon):
+                    raise ValueError(f"Question {n}: invalid non-affiliate Amazon book link")
+                if len(entry["reason"]) < 65:
+                    raise ValueError(f"Question {n}: explain why this book fits")
+                image = f'<img class="cover" src="../../covers/{cover["file"]}" alt="" loading="lazy" decoding="async">'
+                credit = cover.get("credit") or book["author"]
+                if cover["publisher"] not in credit and not credit.endswith("新潮文庫刊）"):
+                    credit += " ／ " + cover["publisher"]
                 items.append(
                     '<article class="book post-book">'
                     f'{image}<div class="book-copy">'
-                    f'<h3>{escape(book["title"])}</h3><p class="byline">{credit}</p>'
+                    f'<h3>{escape(book["title"])}</h3><p class="byline">{escape(credit)}</p>'
                     f'<p class="blurb">{escape(entry["reason"])}</p>'
-                    f'<a class="book-link" href="{escape(book["url"], quote=True)}">書誌情報を見る'
-                    f'<span class="sr">：{escape(book["title"])}</span></a></div></article>'
+                    f'<div class="book-links"><a class="book-link" href="{escape(amazon)}">Amazonで見る'
+                    f'<span class="sr">：{escape(book["title"])}</span></a>'
+                    f'<a class="book-link" href="{escape(book["url"])}">書誌・書影の出典'
+                    f'<span class="sr">：{escape(book["title"])}</span></a></div></div></article>'
                 )
-            href = f"questions/{n}/"
-            links.append(f'<li><a href="{href}"><span class="q-number" aria-hidden="true">{n}</span><span>{label}</span></a></li>')
+            links.append(f'<li><a href="{href}">{label}</a></li>')
             content = f'''<article aria-labelledby="question">
 <div class="hero"><div class="hero-copy">
-<p class="issue"><span>問い {n}</span><span>{title}</span></p>
+<p class="issue"><span>{title}</span></p>
 <h1 id="question">{label}</h1>
 </div></div>
 <section class="shelf" aria-labelledby="shelf-heading">
 <div class="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
 <div class="books">{"".join(items)}</div>
 </section>
-<p class="q-note">出版社などの公開情報をもとにした選書メモです。読了レビューやランキングではありません。</p>
+<p class="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
 </article>'''
-            pages[f"{href}index.html"] = post(label, href, content)
+            pages[f"{href}index.html"] = post(page_metadata(href, q["text"], [books[e["book"]]["title"] for e in selection]), content)
+        if not links:
+            continue
         archives.append(
             f'<details class="archive-theme" id="{slug}">'
-            f'<summary>{title}<span>{len(qs)}件</span></summary><ul role="list">\n'
+            f'<summary>{title}<span>{len(links)}件</span></summary><ul role="list">\n'
             + "\n".join(links)
             + '\n</ul></details>'
         )
@@ -121,7 +134,8 @@ location.replace(oldQuestion ? './' + oldQuestion[1] + '/' : '../#archive');
 <body><p><a href="../#archive">トップページの問い一覧へ</a></p></body>
 </html>
 '''
-    return '<div class="q-archive">\n' + "\n".join(archives) + '\n</div>\n', pages
+    pages["sitemap.xml"] = sitemap(kept)
+    return '<div class="q-archive">\n' + "\n".join(archives) + '\n</div>\n', pages, kept
 
 
 def main():
@@ -131,8 +145,12 @@ def main():
     groups = json.loads((ROOT / "data/questions.json").read_text())
     catalog = json.loads((ROOT / "data/selections.json").read_text())
     covers = json.loads((ROOT / "data/covers.json").read_text())
-    archive, pages = render(groups, catalog, covers)
+    archive, pages, kept = render(groups, catalog, covers)
     home = (ROOT / "index.html").read_text()
+    head_start, head_end = "<!-- seo:start -->\n", "<!-- seo:end -->"
+    head, rest = home.split(head_start)
+    _, tail = rest.split(head_end)
+    home = head + head_start + page_metadata() + "\n" + head_end + tail
     prefix, rest = home.split(START)
     _, suffix = rest.split(END)
     pages["index.html"] = prefix + START + archive + END + suffix
@@ -148,6 +166,8 @@ def main():
         else:
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_text(html)
+
+    check_seo(ROOT, kept)
 
 
 if __name__ == "__main__":
