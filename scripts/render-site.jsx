@@ -73,7 +73,13 @@ checkTags(tags.books, [...rows.keys()], 'book');
 
 function TagLinks({ list, mode }) {
   return <ul className="tag-links" aria-label="タグ" role="list">
-    {list.map(id => <li key={id}><a href={`../../tags/${mode}/${id}/`}>{tags.labels[id]}</a></li>)}
+    {list.map(id => <li key={id}><a href={`../../tags/${mode}/${id}/`}>
+      <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinejoin="round">
+        <path d="M2.25 2.25h5.3l6 6a1.1 1.1 0 0 1 0 1.55l-3.75 3.75a1.1 1.1 0 0 1-1.55 0l-6-6z" />
+        <circle cx="5.4" cy="5.4" r=".85" />
+      </svg>
+      <span>{tags.labels[id]}</span>
+    </a></li>)}
   </ul>;
 }
 
