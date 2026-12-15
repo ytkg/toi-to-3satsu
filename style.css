@@ -55,7 +55,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 }
 
 .blog-index{margin:1.9rem 0}
-.blog-index .section-heading p{margin:.12rem 0 0;color:var(--muted);font-size:.85rem}
 .q-archive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.75rem;align-items:start}
 .archive-theme{border-bottom:1px solid var(--line)}
 .archive-theme summary{display:flex;align-items:center;gap:.65rem;cursor:pointer;list-style:none;min-height:47px;font-weight:650}
@@ -83,7 +82,10 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .book-index>li{padding:1rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
 .book-index>li:target{border-top-color:var(--red)}
 .book-index h2{font-size:1.2rem;margin:0;overflow-wrap:anywhere}
-.book-index h2 a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.book-index-link{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:.7rem;min-height:52px;text-decoration:none}
+.book-index-link:hover h2,.book-index-link:focus-visible h2{text-decoration:underline}
+.book-index-link .byline{margin:.22rem 0 0}
+.book-index-cover{display:block;width:36px;height:52px;object-fit:contain}
 .book-detail-hero{display:grid;grid-template-columns:clamp(5.25rem,19vw,11rem) minmax(0,1fr);gap:clamp(.85rem,3vw,2rem);align-items:start}
 .book-detail-cover{display:block;width:100%;height:auto}
 .book-detail-meta h1{font-size:clamp(1.35rem,4.2vw,2.75rem)}
@@ -176,7 +178,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
   .book-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.4rem;max-width:none}
   .book-index>li{min-width:0;padding:.6rem 0}
   .book-index h2{font-size:1.08rem}
-  .book-index h2 a{min-height:32px}
   .book-detail-hero{grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem}
   .book-detail-meta h1{font-size:clamp(1.65rem,2.35vw,2rem)}
   .related-questions a{min-height:38px;padding:.4rem 0}

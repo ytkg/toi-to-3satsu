@@ -13,6 +13,7 @@ const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const groups = read('data/questions.json');
 const { books, questions: selections } = read('data/selections.json');
 const covers = read('data/covers.json');
+const thumb = key => covers[key].file.replace(/\.[^.]+$/, '.jpg');
 const archive = groups.map(group => ({ ...group, live: group.questions.filter(q => Object.hasOwn(selections, q.id)) }));
 const all = groups.flatMap(group => group.questions);
 const rows = new Map();
@@ -41,7 +42,8 @@ for (const question of all) {
     if (!slug.test(key) || !book?.title?.trim() || !book.author?.trim() ||
         !safeAmazon.test(book.amazon) || new URL(book.url).protocol !== 'https:' ||
         !cover?.publisher || !/^\d{13}\.(jpg|png|webp)$/.test(cover.file) ||
-        !existsSync(join(ROOT, 'covers', cover.file)) || reason?.length < 65 || !reason?.trim()) {
+        !existsSync(join(ROOT, 'covers', cover.file)) ||
+        !existsSync(join(ROOT, 'covers', 'thumbs', thumb(key))) || reason?.length < 65 || !reason?.trim()) {
       fail(`Incomplete selection or invalid book data: ${question.id} / ${key}`);
     }
     if (!rows.has(key)) rows.set(key, []);
@@ -139,7 +141,7 @@ function Home() {
     </section>
     <SampleQuestions />
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
-      <div className="section-heading"><h2 id="archive-title">問い一覧</h2><p>気になる言葉で探すか、テーマから選べます。</p></div>
+      <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
       <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし" />
       <div className="q-archive">
         {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
@@ -165,12 +167,17 @@ function BookIndex() {
     seo={{ path: 'books/', title: '本から問いを探す', description: '選書帖に登場した本の一覧。書名と著者から、その本を取り上げた問いを探せます。' }}>
     <div className="hero">
       <p className="issue"><span>選書帖</span></p>
-      <h1>本から問いを探す</h1><p className="intro">気になる本から、その本を選んだ問いへ。</p>
+      <h1>本から問いを探す</h1>
     </div>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`} />
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
-      <h2><a href={`./${key}/`}>{books[key].title}</a></h2>
-      <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
+      <a className="book-index-link" href={`./${key}/`}>
+        <img className="book-index-cover" src={`../covers/thumbs/${thumb(key)}`} alt="" width="36" height="52" loading="lazy" decoding="async" />
+        <div>
+          <h2>{books[key].title}</h2>
+          <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
+        </div>
+      </a>
     </li>)}</ul>
   </Site>;
 }
