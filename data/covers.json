@@ -1,7 +1,111 @@
 {
+  "body": {
+    "credit": "ブレイディみかこ『ぼくはイエローでホワイトで、ちょっとブルー』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103526810.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/352681/352681_l.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/352681/"
+  },
+  "chat": {
+    "credit": "東畑開人／著",
+    "evidence": "https://openbd.jp/terms/",
+    "file": "9784480075093.jpg",
+    "image": "https://cover.openbd.jp/9784480075093.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480075093"
+  },
+  "friend": {
+    "credit": "菅野仁／著",
+    "evidence": "https://openbd.jp/terms/",
+    "file": "9784480687807.jpg",
+    "image": "https://cover.openbd.jp/9784480687807.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480687807"
+  },
+  "give": {
+    "credit": "マルセル・モース／著 吉田禎吾／翻訳 江川純一／翻訳",
+    "evidence": "https://openbd.jp/terms/",
+    "file": "9784480091994.jpg",
+    "image": "https://cover.openbd.jp/9784480091994.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480091994"
+  },
+  "house": {
+    "credit": "梨木香歩『家守綺譚』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784104299034.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/429903/429903_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/429903/"
+  },
+  "meal": {
+    "credit": "森下典子『日日是好日―「お茶」が教えてくれた15のしあわせ―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101363516.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136351/136351_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/136351/"
+  },
+  "nature": {
+    "credit": "レイチェル・カーソン／本文 森田真生／本文 西村ツチカ／絵",
+    "evidence": "https://openbd.jp/terms/",
+    "file": "9784480860965.jpg",
+    "image": "https://cover.openbd.jp/9784480860965.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480860965"
+  },
+  "never": {
+    "credit": "ピエール・バイヤール 著／大浦康介 訳",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480837165.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480837165.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480837165/"
+  },
+  "time": {
+    "credit": "ミヒャエル・エンデ 作／大島かおり 訳",
+    "evidence": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+    "file": "9784001141276.jpg",
+    "image": "https://img.hanmoto.com/bd/img/9784001141276_600.jpg",
+    "publisher": "岩波書店",
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6"
+  },
   "today": {
     "file": "9784903908946.jpg",
     "publisher": "ミシマ社",
     "source": "https://www.hanmoto.com/bd/isbn/978-4-903908-94-6"
+  },
+  "town": {
+    "credit": "赤瀬川原平・藤森照信・南伸坊 編",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480853158.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480853158.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480853158/"
+  },
+  "train": {
+    "credit": "岸政彦／編集",
+    "evidence": "https://openbd.jp/terms/",
+    "file": "9784480816832.jpg",
+    "image": "https://cover.openbd.jp/9784480816832.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480816832"
+  },
+  "travel": {
+    "credit": "沢木耕太郎『深夜特急1―香港・マカオ―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101235288.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123528/123528_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/123528/"
+  },
+  "under": {
+    "credit": "岡野八代 著",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784004320012",
+    "file": "9784004320012.jpg",
+    "image": "https://img.hanmoto.com/bd/img/9784004320012_600.jpg",
+    "publisher": "岩波書店",
+    "source": "https://www.hanmoto.com/bd/isbn/9784004320012"
   }
 }

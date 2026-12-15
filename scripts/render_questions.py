@@ -70,14 +70,17 @@ def render(groups, catalog, covers):
                 cover = covers.get(entry["book"])
                 if cover:
                     image = f'<img class="cover" src="../../covers/{cover["file"]}" alt="" loading="lazy" decoding="async">'
-                    publisher = f' ／ {escape(cover["publisher"])}' if cover.get("publisher") else ""
+                    credit = cover.get("credit") or book["author"]
+                    if cover["publisher"] not in credit and not credit.endswith("新潮文庫刊）"):
+                        credit += " ／ " + cover["publisher"]
+                    credit = escape(credit)
                 else:
                     image = '<span class="cover cover-missing" aria-hidden="true">書影未掲載</span>'
-                    publisher = ""
+                    credit = escape(book["author"])
                 items.append(
                     '<article class="book post-book">'
                     f'{image}<div class="book-copy">'
-                    f'<h3>{escape(book["title"])}</h3><p class="byline">{escape(book["author"])}{publisher}</p>'
+                    f'<h3>{escape(book["title"])}</h3><p class="byline">{credit}</p>'
                     f'<p class="blurb">{escape(entry["reason"])}</p>'
                     f'<a class="book-link" href="{escape(book["url"], quote=True)}">書誌情報を見る'
                     f'<span class="sr">：{escape(book["title"])}</span></a></div></article>'
