@@ -535,6 +535,220 @@
     "beginner-at-something-else": [
       "learning",
       "failure"
+    ],
+    "one-person-portion": [
+      "food",
+      "home"
+    ],
+    "repair-spot-light": [
+      "tools",
+      "observe"
+    ],
+    "old-label-in-drawer": [
+      "home",
+      "tools"
+    ],
+    "weekday-guest-cup": [
+      "home",
+      "rest"
+    ],
+    "full-price-no-sale": [
+      "money",
+      "time"
+    ],
+    "rent-the-fix": [
+      "money",
+      "tools"
+    ],
+    "equal-split-after-order": [
+      "money",
+      "dialogue"
+    ],
+    "hours-on-loan": [
+      "time",
+      "care"
+    ],
+    "minute-between-tasks": [
+      "time",
+      "rest"
+    ],
+    "date-on-backside": [
+      "memory",
+      "time"
+    ],
+    "temporary-house-rule": [
+      "decision",
+      "habit"
+    ],
+    "not-taking-side-yet": [
+      "decision",
+      "dialogue"
+    ],
+    "sharing-choice-with-future": [
+      "decision",
+      "time"
+    ],
+    "after-i-dont-know": [
+      "work-role",
+      "dialogue"
+    ],
+    "rules-from-my-last-job": [
+      "work-role",
+      "habit"
+    ],
+    "practice-and-pressure": [
+      "learning",
+      "failure"
+    ],
+    "notice-workflow": [
+      "work-role",
+      "observe"
+    ],
+    "footnotes-that-open-a-door": [
+      "reading",
+      "language"
+    ],
+    "voice-on-the-page": [
+      "language",
+      "dialogue"
+    ],
+    "outline-as-promise": [
+      "reading",
+      "creativity"
+    ],
+    "same-book-other-storyteller": [
+      "reading",
+      "dialogue"
+    ],
+    "collecting-without-a-project": [
+      "creativity",
+      "craft"
+    ],
+    "hidden-detail-that-matters": [
+      "creativity",
+      "observe"
+    ],
+    "what-failed-prototypes-record": [
+      "craft",
+      "failure"
+    ],
+    "share-a-solo-game": [
+      "play",
+      "dialogue"
+    ],
+    "first-picture-in-the-museum": [
+      "observe",
+      "creativity"
+    ],
+    "family-unknown-chapter": [
+      "family",
+      "memory"
+    ],
+    "family-door-keys": [
+      "family",
+      "home"
+    ],
+    "family-favorite-dish": [
+      "family",
+      "food"
+    ],
+    "friendship-good-news-first": [
+      "friendship",
+      "dialogue"
+    ],
+    "friendship-inherited-joke": [
+      "friendship",
+      "language"
+    ],
+    "care-receiving-choice": [
+      "care",
+      "decision"
+    ],
+    "care-rotating-witness": [
+      "care",
+      "observe"
+    ],
+    "care-money-envelope": [
+      "care",
+      "money",
+      "family"
+    ],
+    "shared-grief-anniversary": [
+      "family",
+      "memory",
+      "care"
+    ],
+    "sleep-boundary-message": [
+      "rest",
+      "habit"
+    ],
+    "rest-no-tally": [
+      "rest",
+      "habit"
+    ],
+    "energy-cancel-plan": [
+      "rest",
+      "decision"
+    ],
+    "town-from-window": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "shared-trip-different": [
+      "travel",
+      "memory",
+      "dialogue"
+    ],
+    "whose-placename": [
+      "place",
+      "language",
+      "memory"
+    ],
+    "move-in-museum": [
+      "observe",
+      "play",
+      "learning"
+    ],
+    "picture-before-caption": [
+      "observe",
+      "reading",
+      "learning"
+    ],
+    "street-after-rain": [
+      "place",
+      "observe",
+      "seasons"
+    ],
+    "walk-nature-slowness": [
+      "nature",
+      "observe",
+      "travel"
+    ],
+    "balcony-weather": [
+      "nature",
+      "home",
+      "observe"
+    ],
+    "keeping-insect-distance": [
+      "nature",
+      "observe",
+      "care"
+    ],
+    "mountain-hut-limits": [
+      "nature",
+      "travel",
+      "tools"
+    ],
+    "taste-name-journey": [
+      "travel",
+      "food",
+      "memory"
+    ],
+    "public-vs-photo": [
+      "place",
+      "observe",
+      "travel"
     ]
   },
   "books": {
@@ -972,6 +1186,34 @@
     "pd-sleepless": [
       "rest",
       "habit"
+    ],
+    "pb50-factory": [
+      "work-role",
+      "observe"
+    ],
+    "pb50-errors-new": [
+      "failure"
+    ],
+    "pb50-permanent-collection": [
+      "observe",
+      "creativity"
+    ],
+    "pb50-many-reading": [
+      "reading"
+    ],
+    "pb50-creative-reread": [
+      "reading"
+    ],
+    "pa-cold-night": [
+      "memory",
+      "family"
+    ],
+    "pa-fool-train": [
+      "travel"
+    ],
+    "pa-unbuyable": [
+      "food",
+      "memory"
     ]
   }
 }

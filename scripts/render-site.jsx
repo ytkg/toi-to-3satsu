@@ -71,6 +71,28 @@ function TagLinks({ list }) {
   </ul>;
 }
 
+function TagIndex({ mode }) {
+  const isBooks = mode === 'books';
+  const title = isBooks ? 'タグから本を探す' : 'タグから問いを探す';
+  const alternate = isBooks ? 'タグから問いを探す' : 'タグから本を探す';
+  const counts = new Map();
+  for (const keys of Object.values(tags[mode])) {
+    for (const key of keys) counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  const labels = Object.entries(tags.labels).filter(([id]) => counts.has(id))
+    .sort((a, b) => a[1].localeCompare(b[1], 'ja'));
+  return <Site root="../../" style="../../style.css" activeBooks={isBooks}
+    seo={{ path: `tags/${mode}/`, title, description: isBooks ? '選書帖の本を、内容に沿ったタグで探せます。' : '選書帖の問いを、カテゴリーを横断するタグで探せます。' }}>
+    <div className="hero"><p className="issue"><span>タグ一覧</span></p><h1>{title}</h1></div>
+    <nav className="tag-route" aria-label="タグの探し方"><a href={isBooks ? '../questions/' : '../books/'}>{alternate}</a></nav>
+    <ul className="tag-directory" role="list">
+      {labels.map(([id, label]) => <li key={id}>
+        <a href={`../${id}/#tag-${mode}`}><span>{label}</span><span>{counts.get(id)}{isBooks ? '冊' : '問'}</span></a>
+      </li>)}
+    </ul>
+  </Site>;
+}
+
 function TagPage({ id, questions, relatedBooks }) {
   const name = tags.labels[id], path = `tags/${id}/`;
   const lists = [
@@ -185,6 +207,7 @@ function Home() {
     <section className="blog-index" id="archive" aria-labelledby="archive-title">
       <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
       <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし" />
+      <p className="tag-route"><a href="tags/questions/">タグから問いを探す</a></p>
       <div className="q-archive">
         {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
           <summary>{g.title}<span>{g.live.length}件</span></summary>
@@ -212,6 +235,7 @@ function BookIndex() {
       <h1>本から問いを探す</h1>
     </div>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`} />
+    <p className="tag-route"><a href="../tags/books/">タグから本を探す</a></p>
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
       <a className="book-index-link" href={`./${key}/`}>
         <img className="book-index-cover" src={`../covers/thumbs/${thumb(key)}`} alt="" width="36" height="52" loading="lazy" decoding="async" />
@@ -348,6 +372,8 @@ for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
 }
 for (const id of [...rows.keys()].sort()) add(`books/${id}/`, <BookDetail id={id} />);
+add('tags/questions/', <TagIndex mode="questions" />);
+add('tags/books/', <TagIndex mode="books" />);
 for (const id of Object.keys(tags.labels)) {
   const questions = all.filter(q => tags.questions[q.id]?.includes(id));
   const relatedBooks = [...rows.keys()].filter(k => tags.books[k].includes(id));

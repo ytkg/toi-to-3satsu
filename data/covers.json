@@ -463,6 +463,22 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480837165/"
   },
+  "pa-cold-night": {
+    "credit": "江國香織『つめたいよるに』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101339139.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/133913/133913_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/133913/"
+  },
+  "pa-fool-train": {
+    "credit": "内田百閒『第一阿房列車』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101356334.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135633/135633_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/135633/"
+  },
   "pa-housework": {
     "credit": "伊藤まさこ『家事のニホヘト』（新潮社刊）",
     "evidence": "https://www.shinchosha.co.jp/help/ask.html",
@@ -494,6 +510,54 @@
     "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105839/105839_xl.jpg",
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/105839/"
+  },
+  "pa-unbuyable": {
+    "credit": "平松洋子『買えない味』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480427830.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427830.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480427830/"
+  },
+  "pb50-creative-reread": {
+    "credit": "永田希『再読だけが創造的な読書術である』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480816825.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480816825.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480816825/"
+  },
+  "pb50-errors-new": {
+    "credit": "松尾太加志『間違い学―「ゼロリスク」と「レジリエンス」―』（新潮新書刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784106110481.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/611048/611048_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/611048/"
+  },
+  "pb50-factory": {
+    "credit": "小山田浩子『工場』（新潮社刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784103336419.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/333641/333641_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/333641/"
+  },
+  "pb50-many-reading": {
+    "credit": "松岡正剛『多読術』（筑摩書房）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480688071.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480688071.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480688071/"
+  },
+  "pb50-permanent-collection": {
+    "credit": "原田マハ『常設展示室―Permanent Collection―』（新潮文庫刊）",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "file": "9784101259642.jpg",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125964/125964_xl.jpg",
+    "publisher": "新潮社",
+    "source": "https://www.shinchosha.co.jp/book/125964/"
   },
   "pc-comfortable-travel": {
     "credit": "松浦弥太郎『居ごこちのよい旅』（筑摩書房）",

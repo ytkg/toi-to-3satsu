@@ -62,6 +62,34 @@
       {
         "id": "emergency-ingredient",
         "text": "切らさないように買っておく食材を、最後に頼ったのはいつ？"
+      },
+      {
+        "id": "one-person-portion",
+        "text": "自分ひとりの分だけ作るとき、料理のどの手間なら惜しくない？"
+      },
+      {
+        "id": "repair-spot-light",
+        "text": "壊れていない道具を手入れするとき、何を頼りにそろそろだと気づく？"
+      },
+      {
+        "id": "old-label-in-drawer",
+        "text": "引き出しに名前をつけると片づけやすいのに、入れ場所に困る物が増えるのはなぜ？"
+      },
+      {
+        "id": "weekday-guest-cup",
+        "text": "来客用のカップで自分がコーヒーを飲むと、いつもの休憩は変わる？"
+      },
+      {
+        "id": "sleep-boundary-message",
+        "text": "眠る前の通知を切るとき、外しているのは音だけなのかな？"
+      },
+      {
+        "id": "rest-no-tally",
+        "text": "休んだ翌朝、「ちゃんと休めたか」を採点すると休みが仕事みたいにならない？"
+      },
+      {
+        "id": "energy-cancel-plan",
+        "text": "一度した約束を翌日には重く感じたとき、昨日の自分と今日の自分のどちらを信じる？"
       }
     ]
   },
@@ -116,6 +144,22 @@
       {
         "id": "measure-before-numbers",
         "text": "数字が出るまで時間のかかる仕事は、途中で何を見れば進んでいるとわかる？"
+      },
+      {
+        "id": "after-i-dont-know",
+        "text": "仕事で「わかりません」と言ったあと、何を付け足すと一緒に考え始められる？"
+      },
+      {
+        "id": "rules-from-my-last-job",
+        "text": "前の職場で褒められたやり方を、新しい職場でやめるのはなぜ難しい？"
+      },
+      {
+        "id": "practice-and-pressure",
+        "text": "練習ではできたのに、本番では手順が抜ける。足りないのは練習の回数だけ？"
+      },
+      {
+        "id": "notice-workflow",
+        "text": "毎日同じ仕事をしている人は、どんな小さな違いで「きょうはおかしい」と気づく？"
       }
     ]
   },
@@ -174,6 +218,42 @@
       {
         "id": "permission-to-keep-memento",
         "text": "もらった物を使わないまま持ち続けることも、相手に対する返事になる？"
+      },
+      {
+        "id": "family-unknown-chapter",
+        "text": "家族の昔話に、自分が知らない呼び名が出てきたら聞き返す？"
+      },
+      {
+        "id": "family-door-keys",
+        "text": "家の合鍵を預けるとき、「いつ来てもいい」まで伝えている？"
+      },
+      {
+        "id": "family-favorite-dish",
+        "text": "好きだったと家族が覚えている料理を、今は好きじゃないと言える？"
+      },
+      {
+        "id": "friendship-good-news-first",
+        "text": "「先にあなたに知らせたい」と思うのは、いつも同じ人？"
+      },
+      {
+        "id": "friendship-inherited-joke",
+        "text": "仲間内の冗談に新しく来た人が笑えないとき、誰が話を変える？"
+      },
+      {
+        "id": "care-receiving-choice",
+        "text": "手伝おうとして先にやってしまったとき、相手は何を選べなくなる？"
+      },
+      {
+        "id": "care-rotating-witness",
+        "text": "交代で世話をするとき、前の人の「今日はふつう」をどう引き継ぐ？"
+      },
+      {
+        "id": "care-money-envelope",
+        "text": "世話に来てくれた家族に交通費を渡すと、頼む側と頼まれる側の距離は変わる？"
+      },
+      {
+        "id": "shared-grief-anniversary",
+        "text": "同じ人を亡くしたのに、思い出す日が違うのはなぜ？"
       }
     ]
   },
@@ -236,6 +316,30 @@
       {
         "id": "city-between-shop-and-home",
         "text": "店先の椅子は、誰かから誘われなくても座っていい場所になれる？"
+      },
+      {
+        "id": "town-from-window",
+        "text": "電車の窓から見ただけの町を、「行ったことがある」と言える？"
+      },
+      {
+        "id": "shared-trip-different",
+        "text": "一緒に旅行したのに、帰ってから話したい場面が違うのはなぜ？"
+      },
+      {
+        "id": "whose-placename",
+        "text": "地元の人が使う呼び名と地図の地名が違うとき、どちらがその場所らしい？"
+      },
+      {
+        "id": "street-after-rain",
+        "text": "雨上がりの街では、ふだん見落とす何が目に入る？"
+      },
+      {
+        "id": "taste-name-journey",
+        "text": "旅先で名物を知らずに食べたときと、あとで由来を知って食べたときは、何が違う？"
+      },
+      {
+        "id": "public-vs-photo",
+        "text": "写真でよく見る広場に立つと、写真にはなかった何を最初に感じる？"
       }
     ]
   },
@@ -294,6 +398,22 @@
       {
         "id": "recipe-reader",
         "text": "同じレシピを読んだのに、作ってみるまで意味がわからなかった言葉はある？"
+      },
+      {
+        "id": "footnotes-that-open-a-door",
+        "text": "注釈を読んで話から離れたはずなのに、前より話に入り込めるのはなぜ？"
+      },
+      {
+        "id": "voice-on-the-page",
+        "text": "声で聞くとやわらかい言葉が、文字だけだと冷たく見えるのはどうして？"
+      },
+      {
+        "id": "outline-as-promise",
+        "text": "目次を見ただけで読みたくなる本は、何を約束している？"
+      },
+      {
+        "id": "same-book-other-storyteller",
+        "text": "あらすじを知っている本でも、語ってくれる人が違うと読みたくなるのはなぜ？"
       }
     ]
   },
@@ -356,6 +476,18 @@
       {
         "id": "gift-returned-tag",
         "text": "贈り物を交換していいと知っていたら、かえって何を選びたくなる？"
+      },
+      {
+        "id": "full-price-no-sale",
+        "text": "定価で買うと損した気がするとき、値下げを待つあいだにも何か払っている？"
+      },
+      {
+        "id": "rent-the-fix",
+        "text": "買うと自分で直せるのに、借りものなら壊れるまで待つのはなぜ？"
+      },
+      {
+        "id": "equal-split-after-order",
+        "text": "割り勘だと知っていたら頼まなかった料理の話は、いつなら切り出せる？"
       }
     ]
   },
@@ -410,6 +542,18 @@
       {
         "id": "night-shift-clock",
         "text": "みんなが寝ている時間に起きていると、同じ町なのに別の一日になるのはなぜ？"
+      },
+      {
+        "id": "hours-on-loan",
+        "text": "人に付き添った一日を、自分の時間が減っただけとは思わないのはどんなとき？"
+      },
+      {
+        "id": "minute-between-tasks",
+        "text": "終えた用事から次の用事までの数分を、予定として空けておくと何が変わる？"
+      },
+      {
+        "id": "date-on-backside",
+        "text": "昔の写真の裏に日付を書くと、思い出せることと忘れることは変わる？"
       }
     ]
   },
@@ -468,6 +612,22 @@
       {
         "id": "dark-sky-and-streetlights",
         "text": "街灯が消えると、私たちは何が見えなくなって、何が見えるようになる？"
+      },
+      {
+        "id": "walk-nature-slowness",
+        "text": "ゆっくり歩くと、生きものが増えたように感じるのはなぜ？"
+      },
+      {
+        "id": "balcony-weather",
+        "text": "同じベランダでも、鉢を少し移しただけで育ち方が変わるのはどうして？"
+      },
+      {
+        "id": "keeping-insect-distance",
+        "text": "虫に近づいてよく見たい気持ちと、そっとしておきたい気持ちは両立する？"
+      },
+      {
+        "id": "mountain-hut-limits",
+        "text": "山小屋では、便利さを少し手放すと何が見えてくる？"
       }
     ]
   },
@@ -526,6 +686,34 @@
       {
         "id": "camera-alone-or-with",
         "text": "写真を撮ると決めて出かける日と、たまたま撮れた日では、写るものはどう違う？"
+      },
+      {
+        "id": "collecting-without-a-project",
+        "text": "何を作るか決めていないのに、材料だけ集めたくなるのはなぜ？"
+      },
+      {
+        "id": "hidden-detail-that-matters",
+        "text": "ほめられたところより、誰にも気づかれなかったところを大事にしたいのはなぜ？"
+      },
+      {
+        "id": "what-failed-prototypes-record",
+        "text": "うまくできなかった試作品を並べたら、完成品からはわからない何が見える？"
+      },
+      {
+        "id": "share-a-solo-game",
+        "text": "一人で楽しんだ遊びを誰かに話したくなるとき、どの部分を渡したいと思っている？"
+      },
+      {
+        "id": "first-picture-in-the-museum",
+        "text": "初めて入る美術館で、最初の一枚に足を止めるのは何が決める？"
+      },
+      {
+        "id": "move-in-museum",
+        "text": "美術館で、作品から離れたり近づいたりすると何が変わる？"
+      },
+      {
+        "id": "picture-before-caption",
+        "text": "作品の説明を先に読むと、自分の目で見る楽しさは減る？"
       }
     ]
   },
@@ -580,6 +768,18 @@
       {
         "id": "beginner-at-something-else",
         "text": "得意なことをやってきた人ほど、別のことの初心者に戻るのが怖い？"
+      },
+      {
+        "id": "temporary-house-rule",
+        "text": "一週間だけのつもりで決めた家のルールを、いつ「うちのやり方」と認める？"
+      },
+      {
+        "id": "not-taking-side-yet",
+        "text": "賛成でも反対でもないまま話を聞くことは、決めるのを避けているだけ？"
+      },
+      {
+        "id": "sharing-choice-with-future",
+        "text": "一年後の自分に選び直す権利を残すなら、今日の決め方はどう変わる？"
       }
     ]
   }
