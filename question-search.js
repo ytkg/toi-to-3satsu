@@ -48,10 +48,13 @@ function restoreQuery() {
 document.querySelector('.q-archive').addEventListener('click', event => {
   if (event.target.closest('a')) rememberQuery(search.value);
 });
-document.querySelector('.examples')?.addEventListener('click', event => {
-  if (event.target.closest('.example-link')) rememberQuery('');
-});
 function showQuestion() {
+  const section = themes.find(({ theme }) => '#' + theme.id === location.hash)?.theme;
+  if (section) {
+    section.open = true;
+    requestAnimationFrame(() => section.scrollIntoView({ block: 'start' }));
+    return;
+  }
   if (!/^#q-[a-z0-9-]+$/.test(location.hash)) return;
   const row = document.getElementById(location.hash.slice(1));
   if (!row) return;
@@ -72,35 +75,3 @@ clear?.addEventListener('click', () => {
   search.dispatchEvent(new Event('input'));
   search.focus();
 });
-
-// Keep the static examples for visitors without JavaScript; shuffle on each visit.
-function shuffleExamples() {
-  const examples = [...document.querySelectorAll('.example-link')];
-  if (!examples.length) return;
-  const memoryKey = '3satsu:recent-examples';
-  const seen = new Set(examples.map(link => link.getAttribute('href')));
-  try {
-    const last = JSON.parse(sessionStorage.getItem(memoryKey) || '[]');
-    if (Array.isArray(last)) last.forEach(url => seen.add(url));
-  } catch { /* A fresh shuffle still works. */ }
-  const choose = items => items[Math.floor(Math.random() * items.length)];
-  const candidates = themes.map(({ theme, questions }) => ({
-    title: theme.querySelector('summary').firstChild.textContent,
-    links: questions.map(({ row }) => row.querySelector('a')).filter(link => !seen.has(link.getAttribute('href'))),
-  })).filter(group => group.links.length);
-  if (candidates.length < examples.length) return;
-  const chosen = examples.map(link => {
-    const group = choose(candidates);
-    candidates.splice(candidates.indexOf(group), 1);
-    const item = choose(group.links);
-    const href = item.getAttribute('href');
-    link.setAttribute('href', href);
-    link.querySelector('.example-cover').src = item.dataset.cover;
-    link.querySelector('.example-theme').textContent = group.title;
-    link.querySelector('.example-title').textContent = item.textContent;
-    return href;
-  });
-  try { sessionStorage.setItem(memoryKey, JSON.stringify(chosen)); } catch { /* Storage is optional. */ }
-}
-shuffleExamples();
-window.addEventListener('pageshow', event => { if (event.persisted) shuffleExamples(); });

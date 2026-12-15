@@ -165,6 +165,9 @@ function Seo({ path, title, description, retired = false }) {
 }
 
 function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
+  const active = activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
+    /^(?:questions|tags\/questions)\//.test(seo.path) || kind === "question-post" ? "questions" :
+    seo.path === "features/" ? "features" : "";
   return <html lang="ja">
     <head>
       <meta charSet="utf-8" />
@@ -177,19 +180,20 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
       <header className="mast"><div className="wrap mast-inner">
         <a className="brand" href={root}>その問いに、<span>3</span>冊。</a>
         <nav className="mast-nav" aria-label="サイト">
-          <a href={root + '#archive'}>問い一覧</a>
-          <a href={root + 'books/'} aria-current={activeBooks ? 'page' : undefined}>本から探す</a>
+          <a href={root + 'questions/'} aria-current={active === 'questions' ? 'page' : undefined}>問いを探す</a>
+          <a href={root + 'books/'} aria-current={active === 'books' ? 'page' : undefined}>本から探す</a>
+          <a href={root + 'features/'} aria-current={active === 'features' ? 'page' : undefined}>特集</a>
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
       <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}</footer>
-      {scripts?.map(src => <script key={src} src={versioned(src, (seo.path || "") + src)} defer />)}
+      {scripts?.map(src => <script key={src} src={versioned(src, join(seo.path || "", src))} defer />)}
     </body>
   </html>;
 }
 
 function Breadcrumbs({ name, path, book = false }) {
-  const entries = [[NAME, ''], ...(book ? [['本から探す', 'books/']] : []), [name, path]];
+  const entries = [[NAME, ''], ...(book ? [['本から探す', 'books/']] : [['問いを探す', 'questions/']]), [name, path]];
   const json = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -200,7 +204,7 @@ function Breadcrumbs({ name, path, book = false }) {
   return <>
     <nav className="crumbs" aria-label="パンくずリスト">
       <a href="../../">ホーム</a>
-      {book && <><span aria-hidden="true">›</span><a href="../">本から探す</a></>}
+      <span aria-hidden="true">›</span><a href="../">{book ? "本から探す" : "問いを探す"}</a>
       <span aria-hidden="true">›</span><span aria-current="page">{name}</span>
     </nav>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(json).replaceAll('<', '\\u003c') }} />
@@ -222,10 +226,44 @@ function Search({ kind, label, placeholder, status, tagHref, tagLabel }) {
   </div><noscript><p className="tag-route"><a href={tagHref}>{tagLabel}</a></p></noscript></>;
 }
 
+const featureSets = [
+  { id: 'city-water', title: '水のあとを歩く', text: '雨がやんだ道、地図から消えた川、橋の向こう。水そのものより、水が通ったあとの街を見に行く特集です。', ids: ['street-after-rain', 'buried-river', 'address-of-a-bridge'] },
+  { id: 'changing-eyes', title: '目のつけどころ', text: '美術館の説明を読む順番と、道ばたの虫の名前。ものは同じでも、何を知っているかで風景がどこまで変わるのか考えます。', ids: ['picture-before-caption', '076', 'wild-seed-in-pot'] },
+  { id: 'so-far-so-near', title: '遠くにある、近いもの', text: '車窓の町と、久しく会っていない友達。歩ける距離や会った回数だけでは測れない近さを、三つの問いから考えます。', ids: ['town-from-window', '023', 'river-without-bridge'] },
+];
+const questionById = new Map(archive.flatMap(group => group.live.map(q => [q.id, { ...q, theme: group.title }])));
+function editorialQuestion(id) {
+  const q = questionById.get(id);
+  if (!q) fail(`Editorial pick must be a published question: ${id}`);
+  return q;
+}
+
+const dailyLead = [
+  ['001', '一日を点数で測る代わりに、うまくいかなかったことや、妙に心に残ったことを思い出してみる。「ちゃんとする」の意味が少し変わる3冊です。'],
+  ['006', '早く済ませたぶん、手元に残るはずの時間。いつの間に何で埋まったのか、時計を見ないで考える3冊です。'],
+  ['023', '連絡の頻度と、会ったときに残っているものは別かもしれません。長く会っていない友達を思い浮かべて読む3冊です。'],
+  ['043', '同じ相手でも、名前の呼び方が一つ変わると距離が変わる。呼ぶ側と呼ばれる側、両方から見直します。'],
+  ['076', '見慣れた道の端に、知らなかった名前が一つ増える。足を止める場所まで少し変わる3冊です。'],
+  ['034', '通っていた人にとって、その店は買い物の場所だけだったのでしょうか。閉じた扉の向こうを考えます。'],
+  ['079', '何月かを見なくても、もうその季節だとわかるときがあります。自分が拾っている手がかりを探す3冊です。'],
+  ['041', '行ったことがない場所にも、もう自分なりの眺めがある。知らない土地にどうしてそんな風景を持てるのか考えます。'],
+  ['quiet-platform', '次の便を待っているだけなのに、乗るつもりのない列車に目が行く。目的地の手前にある旅を考える3冊です。'],
+  ['footprint-on-path', '姿は見えなくても、何かが通った跡は見つかる。見たことと、そこから想像したことを分けてみます。'],
+  ['river-without-bridge', '見える距離と、歩ける距離。川を挟んで、二つの近さを見比べる3冊です。'],
+  ['wild-seed-in-pot', '抜くつもりで近づいたら、思ったより見事な葉だった。予定しなかったものと暮らす話です。'],
+  ['picture-before-caption', '解説の言葉を一つ借りると、自分の目で見ていたものはどう変わるのか。作品と説明のあいだを歩きます。'],
+  ['date-on-backside', '日付を残すと、その前後まで思い出せることがあります。逆に、記録に収まらなかったものはどこに置けるでしょう。'],
+];
+const recentQuestionIds = read('data/recent-questions.json');
+if (!Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
+    new Set(recentQuestionIds).size !== recentQuestionIds.length) fail('Invalid recent question list');
+
 function SampleQuestions() {
-  const sampleIds = new Set(['006', '043', '076']);
-  const examples = archive.flatMap(group => group.live.filter(q => sampleIds.has(q.id)).map(q => ({ ...q, theme: group.title })));
-  return <section className="examples" aria-labelledby="examples-heading">
+  const examples = ['006', '043', '076'].map(editorialQuestion);
+  const sampleData = archive.filter(g => g.live.length).map(g => [
+    g.title, g.live.map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
+  ]);
+  return <section className="examples home-discover" aria-labelledby="examples-heading">
     <h2 id="examples-heading">たとえば、こんな問い</h2>
     <ul role="list">{examples.map(q => <li key={q.id}>
       <a className="example-link" href={`questions/${q.id}/`}>
@@ -233,33 +271,95 @@ function SampleQuestions() {
         <span><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></span>
       </a>
     </li>)}</ul>
+    <script type="application/json" id="home-samples" dangerouslySetInnerHTML={{__html: JSON.stringify({
+      samples: sampleData, categories: archive.map(g => g.id),
+      daily: dailyLead.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => thumb(book))]),
+    }).replaceAll('<', '\\u003c')}} />
   </section>;
 }
 
 function Home() {
-  return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} scripts={['question-search.js']}>
-    <section className="hero blog-hero" aria-labelledby="blog-title">
+  const [fallbackId, fallbackTeaser] = dailyLead[0];
+  const lead = editorialQuestion(fallbackId);
+  const routes = [
+    ['questions/', '問いから探す', '気になる言葉やカテゴリーから'],
+    ['books/', '本から探す', '書名や著者から'],
+    ['tags/questions/', 'タグから問いを探す', 'カテゴリーを横断する話題から'],
+    ['tags/books/', 'タグから本を探す', '本の内容に付いたタグから'],
+    ['features/', '特集を読む', '違うカテゴリーの問いをまとめて'],
+  ];
+  return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} kind="editor-home" scripts={['home.js']}>
+    <section className="editor-intro" aria-labelledby="blog-title">
       <p className="issue"><span>選書帖</span></p>
       <h1 id="blog-title">{NAME}</h1>
       <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
     </section>
-    <SampleQuestions />
-    <section className="blog-index" id="archive" aria-labelledby="archive-title">
-      <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
-      <Search kind="question" label="問いを探す" placeholder="例：時間、暮らし"
-        tagHref="tags/questions/" tagLabel="タグから問いを探す" />
-      <div className="q-archive">
-        {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
-          <summary>{g.title}<span>{g.live.length}件</span></summary>
-          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`questions/${q.id}/`} data-cover={`covers/thumbs/${thumb(selections[q.id][0].book)}`}>{q.text}</a></li>)}</ul>
-        </details>)}
+    <section className="editor-lead" aria-labelledby="editor-lead-title">
+      <div className="lead-art">
+        {selections[lead.id].map(({book}) => <img key={book} src={`covers/editorial/${thumb(book)}`} alt="" decoding="async" />)}
       </div>
+      <div className="lead-copy">
+        <p className="issue"><span>今日の問い</span></p>
+        <h2 id="editor-lead-title">{lead.text}</h2>
+        <p className="lead-teaser">{fallbackTeaser}</p>
+        <a className="lead-link" href={`questions/${lead.id}/`}>問いと3冊を読む <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section className="home-new" aria-labelledby="home-new-title">
+      <h2 id="home-new-title">新着の問い</h2>
+      <ul role="list">{recentQuestionIds.slice(0, 4).map(editorialQuestion).map(q => <li key={q.id}>
+        <a href={`questions/${q.id}/`}><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></a>
+      </li>)}</ul>
+    </section>
+    <SampleQuestions />
+    <section className="home-features" aria-labelledby="home-feature-title">
+      <h2 id="home-feature-title">特集</h2>
+      <ul className="feature-list" role="list">{featureSets.map(f => <li className="feature-entry" key={f.id}>
+        <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
+      </li>)}</ul>
+      <a className="feature-all" href="features/">特集をまとめて見る <span aria-hidden="true">→</span></a>
+    </section>
+    <section className="home-find" id="archive" aria-labelledby="find-title">
+      <h2 id="find-title">探す</h2>
+      <ul className="find-links" role="list">{routes.map(([href, label, hint]) => <li key={href}>
+        <a href={href}><strong>{label}</strong><span>{hint}</span></a>
+      </li>)}</ul>
     </section>
     <section id="about" className="about" aria-labelledby="about-heading">
       <h2 id="about-heading">この本棚について</h2>
-      <p>ひとつの問いに、答えはひとつじゃない。違う角度から考えられる3冊を選んだ、小さな本棚です。順位はつけません。気になったところからどうぞ。</p>
+      <p>ひとつの問いに、答えはひとつじゃない。違う角度から考えられる3冊を選んだ、小さな本棚です。順位はつけません。</p>
       <p className="editor-note">選書は出版社などの公開情報をもとにしており、読了レビューではありません。</p>
     </section>
+  </Site>;
+}
+
+function QuestionIndex() {
+  return <Site root="../" style="../style.css" kind="archive-page" scripts={['../question-search.js']}
+    seo={{ path: 'questions/', title: '問いを探す', description: '選書帖の問いを検索したり、暮らしや仕事などのカテゴリーから見つけたりできます。' }}>
+    <div className="hero"><p className="issue"><span>選書帖</span></p><h1>問いを探す</h1></div>
+    <section className="blog-index" id="archive" aria-labelledby="archive-title">
+      <div className="section-heading"><h2 id="archive-title">問い一覧</h2></div>
+      <Search kind="question" label="問いの言葉で検索" placeholder="例：時間、暮らし" status={`全${questionById.size}問`}
+        tagHref="../tags/questions/" tagLabel="タグから問いを探す" />
+      <div className="q-archive">
+        {archive.filter(g => g.live.length).map(g => <details className="archive-theme" id={g.id} key={g.id}>
+          <summary>{g.title}<span>{g.live.length}件</span></summary>
+          <ul role="list">{g.live.map(q => <li id={'q-' + q.id} key={q.id}><a href={`./${q.id}/`}>{q.text}</a></li>)}</ul>
+        </details>)}
+      </div>
+    </section>
+  </Site>;
+}
+
+function Features() {
+  return <Site root="../" style="../style.css" kind="feature-page" seo={{ path: 'features/', title: '特集', description: '街や自然、人との距離。選書帖の問いを、カテゴリーの枠を越えて読みつなぐ特集です。' }}>
+    <div className="hero feature-intro"><p className="issue"><span>選書帖</span></p>
+      <h1>特集</h1><p className="intro">少し離れた問いを並べると、別の景色が見えてきます。</p></div>
+    <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
+      <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
+      <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
+      <ul>{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+    </section>)}</div>
   </Site>;
 }
 
@@ -361,7 +461,7 @@ function Question({ q, group }) {
       </article>
       <MoreQuestions q={q} group={group} />
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
-    <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../../#q-${q.id}` : '../../#archive'}>問い一覧へ戻る</a></nav>
+    <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../#q-${q.id}` : '../'}>問い一覧へ戻る</a></nav>
   </Site>;
 }
 
@@ -384,16 +484,6 @@ function BookDetail({ id }) {
     </section>
     <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本の一覧へ戻る</a></nav>
   </Site>;
-}
-
-function Legacy() {
-  return <html lang="ja">
-    <head><meta charSet="utf-8" /><Seo title="問い一覧を移動しました" path="" retired />
-      <script src="legacy.js" defer />
-      <noscript><meta httpEquiv="refresh" content="0;url=../#archive" /></noscript>
-    </head>
-    <body><p><a href="../#archive">トップページの問い一覧へ</a></p></body>
-  </html>;
 }
 
 function add(path, element, indexable = true) {
@@ -425,7 +515,8 @@ for (const id of Object.keys(tags.labels)) {
   if (questions.length) add(`tags/questions/${id}/`, <TagPage id={id} mode="questions" questions={questions} relatedBooks={relatedBooks} />);
   if (relatedBooks.length) add(`tags/books/${id}/`, <TagPage id={id} mode="books" questions={questions} relatedBooks={relatedBooks} />);
 }
-add('questions/', <Legacy />, false);
+add('questions/', <QuestionIndex />);
+add('features/', <Features />);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');

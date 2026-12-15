@@ -2,15 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ytkg.github.io/toi-to-3satsu/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/books/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/001/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/002/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/003/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/004/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/005/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/006/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/007/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/008/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/009/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/010/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/011/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/first-recipe/</loc></url>
@@ -21,13 +17,33 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/repair-spot-light/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/old-label-in-drawer/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/weekday-guest-cup/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/sleep-boundary-message/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/rest-no-tally/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/energy-cancel-plan/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/save-the-clean-towel/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/wash-for-return/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/where-to-eat-alone/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/borrow-a-spoon/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/recipe-reader/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/used-owner-marks/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/renewed-use/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/temporary-house-rule/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/permission-to-keep-memento/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/052/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/053/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/054/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/055/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/056/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/057/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/058/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/060/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/061/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/first-earned-money/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/budget-kept-promise/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/gift-returned-tag/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/full-price-no-sale/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/rent-the-fix/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/equal-split-after-order/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/receipt-for-staples/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/spending-to-keep-place/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/leave-the-last-ten-yen/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/012/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/013/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/014/</loc></url>
@@ -46,42 +62,45 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/notice-workflow/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/finished-something-at-work/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/extra-pair-of-hands/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/customer-uses-it-differently/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/new-colleague-obvious-questions/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/022/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/023/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/024/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/025/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/026/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/027/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/028/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/029/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/030/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/031/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-is-not-a-debt/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/apology-before-explanation/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/permission-to-keep-memento/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-unknown-chapter/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-door-keys/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-favorite-dish/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-good-news-first/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-inherited-joke/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-receiving-choice/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-rotating-witness/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-money-envelope/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/shared-grief-anniversary/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-photo-absent/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-returned-room/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-every-year/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-unequal-address/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-old-referral/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-return-book/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-host-signup/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/043/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/059/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/100/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/not-taking-side-yet/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/walk-away-from-explanation/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/026/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-is-not-a-debt/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-unknown-chapter/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-door-keys/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-favorite-dish/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-receiving-choice/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-rotating-witness/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-money-envelope/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-photo-absent/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-returned-room/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-every-year/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-weekday-number/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-third-party-story/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-dropped-off-kit/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/family-ordinary-record/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/friendship-host-signup/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/care-quiet-sharing/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/hours-on-loan/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/032/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/033/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/034/</loc></url>
@@ -109,63 +128,6 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/changing-street-front/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/river-without-bridge/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/town-from-souvenir-counter/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/042/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/043/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/044/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/045/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/046/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/047/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/048/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/049/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/050/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/051/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/familiar-words/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/reading-final-scene-twice/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/recipe-reader/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/footnotes-that-open-a-door/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/voice-on-the-page/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/outline-as-promise/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/same-book-other-storyteller/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/quotation-in-someone-elses-mouth/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/title-that-does-not-explain/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/dictionary-entry-example/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/no-favorite-book/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/052/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/053/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/054/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/055/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/056/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/057/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/058/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/059/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/060/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/061/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/used-owner-marks/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/first-earned-money/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/budget-kept-promise/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/gift-returned-tag/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/full-price-no-sale/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/rent-the-fix/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/equal-split-after-order/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/receipt-for-staples/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/spending-to-keep-place/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/leave-the-last-ten-yen/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/062/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/063/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/064/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/065/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/066/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/067/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/069/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/070/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/071/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/remembered-by-someone-else/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/night-shift-clock/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/hours-on-loan/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/minute-between-tasks/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/date-on-backside/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/clock-cut-from-trip/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/about-last-time/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/what-fits-in-queue/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/072/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/073/</loc></url>
@@ -189,6 +151,25 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/cloud-next-town/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/tide-lookout/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/mountain-halfway-around/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/042/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/045/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/046/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/047/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/048/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/049/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/050/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/051/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/familiar-words/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/reading-final-scene-twice/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/footnotes-that-open-a-door/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/voice-on-the-page/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/outline-as-promise/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/same-book-other-storyteller/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/quotation-in-someone-elses-mouth/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/title-that-does-not-explain/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/dictionary-entry-example/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/no-favorite-book/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/customer-uses-it-differently/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/082/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/083/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/084/</loc></url>
@@ -214,6 +195,31 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/rule-you-choose-not-to-use/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/many-versions-of-one-character/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/games-without-a-scorekeeper/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/beginner-at-something-else/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/002/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/006/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/009/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/sleep-boundary-message/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/rest-no-tally/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/shared-grief-anniversary/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/044/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/062/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/063/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/065/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/066/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/067/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/071/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/remembered-by-someone-else/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/night-shift-clock/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/minute-between-tasks/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/date-on-backside/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/clock-cut-from-trip/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/about-last-time/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/001/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/energy-cancel-plan/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/064/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/069/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/070/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/092/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/093/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/094/</loc></url>
@@ -222,14 +228,8 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/097/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/098/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/099/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/100/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/101/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/renewed-use/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/beginner-at-something-else/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/temporary-house-rule/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/not-taking-side-yet/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/sharing-choice-with-future/</loc></url>
-  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/walk-away-from-explanation/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/nice-choice-twice/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/private-trial-first/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/books/a-chopsticks/</loc></url>
@@ -417,4 +417,6 @@
   <url><loc>https://ytkg.github.io/toi-to-3satsu/tags/books/play/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/tags/questions/rest/</loc></url>
   <url><loc>https://ytkg.github.io/toi-to-3satsu/tags/books/rest/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/questions/</loc></url>
+  <url><loc>https://ytkg.github.io/toi-to-3satsu/features/</loc></url>
 </urlset>
