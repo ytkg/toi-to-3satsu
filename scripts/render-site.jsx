@@ -478,8 +478,11 @@ function credit(key) {
 
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
-    <a className="book-link" href={book.amazon}>Amazonで見る{!detail && <span className="sr">：{book.title}</span>}</a>
-    <a className="book-link" href={book.url}>書誌・書影の出典{!detail && <span className="sr">：{book.title}</span>}</a>
+    {[[book.amazon, 'Amazonで見る'], [book.url, '書誌・書影の出典']].map(([href, label]) =>
+      <a key={href} className="book-link" href={href} target="_blank" rel="noopener">
+        {label}<span aria-hidden="true">↗</span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+      </a>
+    )}
   </div>;
 }
 
