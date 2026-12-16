@@ -294,7 +294,7 @@ function SampleQuestions() {
     </li>)}</ul>
     <script type="application/json" id="home-samples" dangerouslySetInnerHTML={{__html: JSON.stringify({
       samples: sampleData, categories: archive.map(g => g.id),
-      daily: dailyChoices.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => thumb(book))]),
+      daily: dailyChoices.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => [book, books[book].title, thumb(book)])]),
     }).replaceAll('<', '\\u003c')}} />
   </section>;
 }
@@ -314,14 +314,16 @@ function Home() {
       <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
     </div>
     <section className="editor-lead" aria-labelledby="editor-lead-title">
-      <div className="lead-art">
-        {selections[lead.id].map(({book}) => <img key={book} src={`covers/editorial/${thumb(book)}`} alt="" decoding="async" />)}
-      </div>
       <div className="lead-copy">
         <p className="issue"><span>今日の問い</span></p>
         <h1 id="editor-lead-title">{lead.text}</h1>
         <p className="lead-teaser">{fallbackTeaser}</p>
         <a className="lead-link" href={`questions/${lead.id}/`}>問いと3冊を読む <span aria-hidden="true">→</span></a>
+      </div>
+      <div className="lead-art">
+        {selections[lead.id].map(({book}) => <a key={book} href={`books/${book}/`}>
+          <img src={`covers/editorial/${thumb(book)}`} alt={books[book].title} decoding="async" />
+        </a>)}
       </div>
     </section>
     <section className="home-new" aria-labelledby="home-new-title">
@@ -474,12 +476,15 @@ function BookLinks({ book, detail = false }) {
 function BookCard({ entry }) {
   const key = entry.book, book = books[key];
   return <article id={'selection-' + key} className="book post-book">
-    <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
-    <div className="book-copy">
-      <h3><a href={`../../books/${key}/`}>{book.title}</a></h3>
-      <p className="byline">{credit(key)}</p>
-      <p className="blurb">{entry.reason}</p><BookLinks book={book} />
-    </div>
+    <a className="post-book-main" href={`../../books/${key}/`} aria-labelledby={'selection-title-' + key}>
+      <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
+      <div className="book-copy">
+        <h3 id={'selection-title-' + key}>{book.title}</h3>
+        <p className="byline">{credit(key)}</p>
+        <p className="blurb">{entry.reason}</p>
+      </div>
+    </a>
+    <BookLinks book={book} />
   </article>;
 }
 

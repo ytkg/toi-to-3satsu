@@ -11,14 +11,18 @@ function restoreArchiveLink() {
 
 function showDailyLead() {
   const jstDay = Math.floor((Date.now() + 9 * 60 * 60 * 1000) / 86400000);
-  const [id, question, teaser, coverFiles] = home.daily[jstDay % home.daily.length];
+  const [id, question, teaser, coverBooks] = home.daily[jstDay % home.daily.length];
   const leadLink = document.querySelector('.lead-link');
   const url = `questions/${id}/`;
   if (leadLink.getAttribute('href') === url) return;
   document.getElementById('editor-lead-title').textContent = question;
   document.querySelector('.lead-teaser').textContent = teaser;
-  document.querySelectorAll('.lead-art img').forEach((image, i) => {
-    image.src = `covers/editorial/${coverFiles[i]}`;
+  document.querySelectorAll('.lead-art a').forEach((link, i) => {
+    const [book, title, cover] = coverBooks[i];
+    link.href = `books/${book}/`;
+    const image = link.querySelector('img');
+    image.src = `covers/editorial/${cover}`;
+    image.alt = title;
   });
   leadLink.setAttribute('href', url);
 }
