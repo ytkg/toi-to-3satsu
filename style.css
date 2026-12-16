@@ -420,7 +420,7 @@ a:has(>.arrow-label){text-decoration:none}
 #reading-list-status{color:var(--muted);font-size:.87rem}
 .reading-page .book-index>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem .6rem;align-items:center}
 .reading-toast{margin:.45rem 0;color:var(--red);font-size:.8rem}
-.related-selections li>a{text-decoration:none;padding-block:.58rem}
+.related-questions.related-selections>li>a{text-decoration:none;padding-block:.58rem}
 .related-selection-title{text-decoration:underline;text-underline-offset:.22em;font-weight:650}
 .related-selection-reason{font-size:.87rem;color:var(--muted);line-height:1.55}
 .selection-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 .65rem}
