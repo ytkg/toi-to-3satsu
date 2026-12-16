@@ -518,11 +518,9 @@ function ReadingList() {
 
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
-    {[[book.amazon, 'Amazonで見る'], [book.url, '書誌・書影の出典']].map(([href, label]) =>
-      <a key={href} className="book-link" href={href} target="_blank" rel="noopener">
-        <ArrowLabel external>{label}</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
-      </a>
-    )}
+    <a className="book-link" href={book.amazon} target="_blank" rel="noopener">
+      <ArrowLabel external>Amazonで見る</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+    </a>
   </div>;
 }
 
