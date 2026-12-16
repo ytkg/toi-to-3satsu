@@ -168,6 +168,13 @@ function Seo({ path, title, description, retired = false }) {
       <meta property="og:description" content={description} />
       <meta property="og:url" content={BASE + path} />
       <meta property="og:type" content="website" />
+      <meta property="og:site_name" content={NAME} />
+      <meta property="og:image" content={BASE + 'assets/ogp.png'} />
+      <meta property="og:image:type" content="image/png" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content="その問いに、3冊。 ふと立ち止まった問いに、角度の違う本を3冊。" />
+      <meta name="twitter:card" content="summary_large_image" />
     </>}
   </>;
 }
@@ -629,10 +636,6 @@ function Question({ q, group }) {
         <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
-          <details className="selection-toc">
-            <summary>3冊の書名を見る</summary>
-            <ol>{selection.map(({book}) => <li key={book}><a href={`#selection-${book}`}>{books[book].title}</a></li>)}</ol>
-          </details>
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>

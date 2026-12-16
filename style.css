@@ -379,7 +379,6 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
  .spotted-hero>.editorial-spot{max-height:3.5rem}
 }
 
-.selection-toc{display:none}
 .feature-reading{margin:1.25rem 0;padding:.7rem .9rem;border-left:3px solid var(--green);background:var(--mint)}
 .feature-step + .feature-step{border-top:1px solid var(--line);margin-top:.45rem;padding-top:.45rem}
 .feature-step p{margin:0;font-size:.86rem}
@@ -387,12 +386,7 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .feature-position{margin-left:.52rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .feature-next{display:flex;align-items:center;min-height:44px;gap:.45em;overflow-wrap:anywhere}
 :is(.book-search,.question-search) input::placeholder{color:var(--muted);opacity:1}
-@media(max-width:49.99rem){
- .selection-toc{display:block;margin:0 0 .8rem;border-bottom:1px solid var(--line);font-size:.86rem}
- .selection-toc summary{min-height:44px;display:list-item;align-content:center;color:var(--green);cursor:pointer}
- .selection-toc ol{margin:0 0 .55rem;padding-inline-start:1.2rem}
- .selection-toc a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
-}
+
 .feature-entry .feature-print{margin-top:.55rem}
 @media(max-width:49.99rem){
  .feature-entry .feature-print.editorial-spot{width:min(100%,13rem);max-height:8rem;margin:.55rem auto 0;object-position:center}
