@@ -244,14 +244,16 @@ function Breadcrumbs({ name, path, book = false }) {
 function Search({ kind, label, placeholder, status, tagHref, tagLabel }) {
   const id = `${kind}-search`;
   return <><div className={id} hidden>
-    <label htmlFor={id}>{label}</label>
+    {kind === 'book' ? <div className="book-search-heading">
+      <label htmlFor={id}>{label}</label><a href={tagHref}>{tagLabel}</a>
+    </div> : <label htmlFor={id}>{label}</label>}
     <div className="search-row">
       <Input type="search" id={id} autoComplete="off" placeholder={placeholder} />
       <Button type="button" className="search-clear" id={id + '-clear'} hidden aria-label="検索をクリア">クリア</Button>
     </div>
     <div className="search-tools">
-      <p id={id + '-status'} role="status">{status}</p>
-      <a href={tagHref}>{tagLabel}</a>
+      <p id={id + '-status'} role="status" tabIndex={kind === 'book' ? -1 : undefined}>{status}</p>
+      {kind !== 'book' && <a href={tagHref}>{tagLabel}</a>}
     </div>
   </div><noscript><p className="tag-route"><a href={tagHref}>{tagLabel}</a></p></noscript></>;
 }
@@ -494,6 +496,11 @@ function BookIndex() {
         </div>
       </a>
     </li>)}</ul>
+    <nav className="pagination book-pagination" aria-label="本一覧のページ" hidden>
+      <button id="books-prev" type="button">前へ</button>
+      <span id="books-page"></span>
+      <button id="books-next" type="button">次へ</button>
+    </nav>
   </Site>;
 }
 
