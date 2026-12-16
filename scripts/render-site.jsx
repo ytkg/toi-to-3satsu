@@ -318,7 +318,6 @@ function Home() {
     ['books/', '本から探す', '書名や著者から'],
     ['tags/questions/', 'タグから問いを探す', 'カテゴリーを横断する話題から'],
     ['tags/books/', 'タグから本を探す', '本の内容に付いたタグから'],
-    ['features/', '特集を読む', '違うカテゴリーの問いをまとめて'],
   ];
   return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} kind="editor-home" scripts={['home.js']}>
     <div className="editor-intro">
@@ -357,22 +356,27 @@ function Home() {
       </li>)}</ul>
       <a className="feature-all" href="features/"><ArrowLabel>特集をまとめて見る</ArrowLabel></a>
     </section>
-    <section className="home-moods" aria-labelledby="home-moods-title">
-      <div className="spotted-heading"><h2 id="home-moods-title">気分から読む</h2><Spot art="tea-book" lazy /></div>
-      <ul role="list">{[
-        ['rest', '少し休みたい', '何もしない時間を考える'],
-        ['observe', '見慣れたものを眺め直したい', '街や身近な生きものに目を向ける'],
-        ['creativity', '何かを作りたくなった', '書くこと、描くこと、作ること'],
-        ['decision', 'うまく決められない', '迷っている時間も引き受ける'],
-      ].map(([tag, title, hint]) => <li key={tag}>
-        <a href={`tags/questions/${tag}/`}><strong>{title}</strong><span>{hint}</span></a>
-      </li>)}</ul>
-    </section>
-    <section className="home-find" id="archive" aria-labelledby="find-title">
+    <section className="home-browse" id="archive" aria-labelledby="find-title">
       <h2 id="find-title">探す</h2>
-      <ul className="find-links" role="list">{routes.map(([href, label, hint]) => <li key={href}>
-        <a href={href}><strong>{label}</strong><span>{hint}</span></a>
-      </li>)}</ul>
+      <div className="home-browse-columns">
+        <section className="home-find" aria-labelledby="find-index-title">
+          <h3 id="find-index-title">一覧から探す</h3>
+          <ul className="find-links" role="list">{routes.map(([href, label, hint]) => <li key={href}>
+            <a href={href}><strong>{label}</strong><span>{hint}</span></a>
+          </li>)}</ul>
+        </section>
+        <section className="home-moods" aria-labelledby="home-moods-title">
+          <h3 id="home-moods-title">気分から探す</h3>
+          <ul role="list">{[
+            ['rest', '少し休みたい', '何もしない時間を考える'],
+            ['observe', '見慣れたものを眺め直したい', '街や身近な生きものに目を向ける'],
+            ['creativity', '何かを作りたくなった', '書くこと、描くこと、作ること'],
+            ['decision', 'うまく決められない', '迷っている時間を考える'],
+          ].map(([tag, title, hint]) => <li key={tag}>
+            <a href={`tags/questions/${tag}/`}><strong>{title}</strong><span>{hint}</span></a>
+          </li>)}</ul>
+        </section>
+      </div>
     </section>
     <section id="about" className="about" aria-labelledby="about-heading">
       <h2 id="about-heading">この本棚について</h2>
@@ -494,9 +498,11 @@ function ReadingList() {
     seo={{ path: 'books/reading-list/', title: '読みたい本', retired: true }}>
     <div className="hero spotted-hero"><div><p className="issue"><span>自分の本棚</span></p><h1>読みたい本</h1>
       <p className="intro">保存した本はこのブラウザにだけ残ります。</p></div><Spot art="book-stack" root="../../" /></div>
-    <p id="reading-list-status" role="status">保存した本を表示するには JavaScript が必要です。</p>
+    <div className="reading-list-head">
+      <p id="reading-list-status" role="status">保存した本を表示するには JavaScript が必要です。</p>
+      <nav className="post-links" aria-label="本一覧へ戻る"><a href="../"><ArrowLabel>本を探す</ArrowLabel></a></nav>
+    </div>
     <ul id="reading-list" className="book-index" role="list"></ul>
-    <nav className="post-links" aria-label="本一覧へ戻る"><a href="../">本を探す</a></nav>
     <script type="application/json" id="reading-catalog" dangerouslySetInnerHTML={{__html: JSON.stringify(catalog).replaceAll('<', '\\u003c')}} />
   </Site>;
 }

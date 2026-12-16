@@ -27,7 +27,10 @@
     "gift": "贈る・受け取る",
     "tools": "道具と手入れ",
     "play": "遊び",
-    "rest": "休む"
+    "rest": "休む",
+    "photo-memory": "写真と記憶",
+    "map-landscape": "地図と地形",
+    "kitchen-improv": "台所の工夫"
   },
   "questions": {
     "001": [
@@ -72,7 +75,8 @@
     ],
     "first-recipe": [
       "food",
-      "habit"
+      "habit",
+      "kitchen-improv"
     ],
     "whose-housework-standard": [
       "home",
@@ -84,7 +88,8 @@
     ],
     "emergency-ingredient": [
       "food",
-      "habit"
+      "habit",
+      "kitchen-improv"
     ],
     "012": [
       "work-role",
@@ -227,7 +232,8 @@
     ],
     "buried-river": [
       "place",
-      "observe"
+      "observe",
+      "map-landscape"
     ],
     "shop-signs": [
       "place",
@@ -290,7 +296,8 @@
     ],
     "recipe-reader": [
       "food",
-      "language"
+      "language",
+      "kitchen-improv"
     ],
     "052": [
       "money",
@@ -353,7 +360,8 @@
       "memory"
     ],
     "063": [
-      "memory"
+      "memory",
+      "photo-memory"
     ],
     "064": [
       "time",
@@ -490,7 +498,8 @@
     ],
     "camera-alone-or-with": [
       "creativity",
-      "observe"
+      "observe",
+      "photo-memory"
     ],
     "092": [
       "decision",
@@ -538,7 +547,8 @@
     ],
     "one-person-portion": [
       "food",
-      "home"
+      "home",
+      "kitchen-improv"
     ],
     "repair-spot-light": [
       "tools",
@@ -574,7 +584,8 @@
     ],
     "date-on-backside": [
       "memory",
-      "time"
+      "time",
+      "photo-memory"
     ],
     "temporary-house-rule": [
       "decision",
@@ -703,7 +714,7 @@
     "whose-placename": [
       "place",
       "language",
-      "memory"
+      "map-landscape"
     ],
     "move-in-museum": [
       "observe",
@@ -748,7 +759,7 @@
     "public-vs-photo": [
       "place",
       "observe",
-      "travel"
+      "photo-memory"
     ],
     "save-the-clean-towel": [
       "home",
@@ -856,7 +867,8 @@
     ],
     "family-photo-absent": [
       "family",
-      "memory"
+      "memory",
+      "photo-memory"
     ],
     "family-returned-room": [
       "family",
@@ -892,7 +904,8 @@
     ],
     "family-ordinary-record": [
       "family",
-      "memory"
+      "memory",
+      "photo-memory"
     ],
     "friendship-host-signup": [
       "friendship",
@@ -934,7 +947,7 @@
     ],
     "flowers-in-map-work": [
       "nature",
-      "observe",
+      "map-landscape",
       "seasons"
     ],
     "cloud-next-town": [
@@ -950,7 +963,7 @@
     "tide-lookout": [
       "nature",
       "place",
-      "observe"
+      "map-landscape"
     ],
     "mountain-halfway-around": [
       "nature",
@@ -964,7 +977,8 @@
     ],
     "substitute-ingredient": [
       "food",
-      "creativity"
+      "creativity",
+      "kitchen-improv"
     ]
   },
   "books": {
@@ -981,7 +995,8 @@
     ],
     "a-soup-road": [
       "food",
-      "habit"
+      "habit",
+      "kitchen-improv"
     ],
     "abacus": [
       "work-role",
@@ -1069,7 +1084,7 @@
     "d-araki": [
       "place",
       "observe",
-      "travel"
+      "photo-memory"
     ],
     "d-espresso": [
       "food"
@@ -1113,7 +1128,8 @@
     ],
     "e-map": [
       "place",
-      "observe"
+      "observe",
+      "map-landscape"
     ],
     "e-mistakes": [
       "failure"
@@ -1271,11 +1287,13 @@
     ],
     "ua-mukoda-tokyo": [
       "place",
-      "memory"
+      "memory",
+      "photo-memory"
     ],
     "ua-rice": [
       "food",
-      "habit"
+      "habit",
+      "kitchen-improv"
     ],
     "uc-shops": [
       "place",
@@ -1286,7 +1304,7 @@
       "home"
     ],
     "uc-drains": [
-      "travel",
+      "map-landscape",
       "place",
       "observe"
     ],
@@ -1298,7 +1316,8 @@
     ],
     "ua-utensils": [
       "tools",
-      "food"
+      "food",
+      "kitchen-improv"
     ],
     "ua-wallet": [
       "money"
@@ -1351,7 +1370,8 @@
     ],
     "ud-letters-family": [
       "memory",
-      "family"
+      "family",
+      "photo-memory"
     ],
     "uc-mountainhut": [
       "nature",
@@ -1375,10 +1395,11 @@
       "place"
     ],
     "pa-jam": [
-      "food"
+      "food",
+      "kitchen-improv"
     ],
     "pc-strange-placenames": [
-      "travel",
+      "map-landscape",
       "place",
       "language"
     ],
@@ -1429,7 +1450,8 @@
     ],
     "pa-unbuyable": [
       "food",
-      "memory"
+      "memory",
+      "kitchen-improv"
     ],
     "pc-galaxytrain": [
       "travel",
