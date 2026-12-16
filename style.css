@@ -390,3 +390,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
  .selection-toc a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 }
 .feature-entry .feature-print{margin-top:.55rem}
+@media(max-width:49.99rem){
+ .feature-entry .feature-print.editorial-spot{width:min(100%,13rem);max-height:8rem;margin:.55rem auto 0;object-position:center}
+}
