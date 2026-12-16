@@ -314,10 +314,10 @@ function Home() {
   const [fallbackId, fallbackTeaser] = dailyChoices[0];
   const lead = editorialQuestion(fallbackId);
   const routes = [
-    ['questions/', '問いを探す', '気になる言葉やカテゴリーから'],
+    ['questions/', '問いを探す', '言葉・カテゴリー'],
     ['books/', '本から探す', '書名や著者から'],
-    ['tags/questions/', 'タグから問いを探す', 'カテゴリーを横断する話題から'],
-    ['tags/books/', 'タグから本を探す', '本の内容に付いたタグから'],
+    ['tags/questions/', 'タグから問いを探す', 'テーマ別の問い'],
+    ['tags/books/', 'タグから本を探す', 'テーマ別の本'],
   ];
   return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} kind="editor-home" scripts={['home.js']}>
     <div className="editor-intro">
@@ -360,18 +360,18 @@ function Home() {
       <h2 id="find-title">探す</h2>
       <div className="home-browse-columns">
         <section className="home-find" aria-labelledby="find-index-title">
-          <h3 id="find-index-title">一覧から探す</h3>
+          <h3 id="find-index-title">一覧</h3>
           <ul className="find-links" role="list">{routes.map(([href, label, hint]) => <li key={href}>
             <a href={href}><strong>{label}</strong><span>{hint}</span></a>
           </li>)}</ul>
         </section>
         <section className="home-moods" aria-labelledby="home-moods-title">
-          <h3 id="home-moods-title">気分から探す</h3>
+          <h3 id="home-moods-title">今の気分</h3>
           <ul role="list">{[
             ['rest', '少し休みたい', '何もしない時間を考える'],
-            ['observe', '見慣れたものを眺め直したい', '街や身近な生きものに目を向ける'],
-            ['creativity', '何かを作りたくなった', '書くこと、描くこと、作ること'],
-            ['decision', 'うまく決められない', '迷っている時間を考える'],
+            ['observe', 'いつもの景色を見直す', '街や身近な生きもの'],
+            ['creativity', '何か作りたい', '書くこと、描くこと、作ること'],
+            ['decision', 'うまく決められない', '迷う時間を考える'],
           ].map(([tag, title, hint]) => <li key={tag}>
             <a href={`tags/questions/${tag}/`}><strong>{title}</strong><span>{hint}</span></a>
           </li>)}</ul>
