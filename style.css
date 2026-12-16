@@ -214,8 +214,8 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 :root{--paper:#fffaf0;--ink:#28251f;--muted:#595349;--line:#d9d0c0;--red:#923c33;--green:#2c4b42;--parchment:#f3e4bf;--mint:#e0ebe0;--lilac:#eee3ec;--control-fill:#fffdf7;--control-edge:#8b8173;--control-selected:#f2e3c5}
 .mast{background:var(--paper);border-bottom:1px solid var(--line)}
 html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
-.mast-scroll .mast{position:sticky;top:0;z-index:1;transition:transform .15s ease}
-.mast-scroll .mast.is-tucked:not(:focus-within){transform:translateY(-100%);pointer-events:none}
+.mast-scroll .mast{position:sticky;top:0;z-index:1;transform:translate3d(0,0,0);transition:transform .18s ease-out}
+.mast-scroll .mast.is-tucked:not(:focus-within){transform:translate3d(0,-100%,0);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.mast-scroll .mast{transition:none}}
 .mast-inner{border:0;min-height:3.55rem}
 .mast-nav{gap:.1rem .55rem}

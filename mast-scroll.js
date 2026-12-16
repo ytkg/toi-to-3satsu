@@ -3,27 +3,46 @@
   if (!mast) return;
   const root = document.documentElement;
   const position = () => Math.max(0, Math.min(window.scrollY, root.scrollHeight - window.innerHeight));
-  let height = mast.offsetHeight;
-  let last = position();
-  const reset = () => {
-    height = mast.offsetHeight;
+  let height;
+  let edge;
+  let tucked;
+  let pending = false;
+  const setTucked = next => {
+    if (next === tucked) return;
+    tucked = next;
+    mast.classList.toggle('is-tucked', next);
+  };
+  const measure = () => {
+    const next = mast.offsetHeight;
+    if (next === height) return;
+    height = next;
     root.style.setProperty('--mast-height', `${height}px`);
-    last = position();
-    mast.classList.toggle('is-tucked', last > height);
+  };
+  const reset = () => {
+    measure();
+    edge = position();
+    setTucked(edge > height);
   };
   reset();
   root.classList.add('mast-scroll');
   window.addEventListener('scroll', () => {
-    const y = position();
-    if (y <= height) {
-      mast.classList.remove('is-tucked');
-    } else {
-      // Let a few pixels of touch motion settle before reversing the header.
-      if (Math.abs(y - last) < 10) return;
-      mast.classList.toggle('is-tucked', y > last);
-    }
-    last = y;
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      pending = false;
+      const y = position();
+      if (y <= height) {
+        setTucked(false);
+        edge = y;
+      } else if (tucked ? edge - y >= 14 : y - edge >= 14) {
+        setTucked(!tucked);
+        edge = y;
+      } else {
+        edge = tucked ? Math.max(edge, y) : Math.min(edge, y);
+      }
+    });
   }, { passive: true });
-  window.addEventListener('resize', reset);
+  // The mobile browser toolbar resizes the viewport during a swipe, not the mast.
+  new ResizeObserver(measure).observe(mast);
   window.addEventListener('pageshow', event => { if (event.persisted) reset(); });
 })();
