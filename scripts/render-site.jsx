@@ -127,7 +127,7 @@ function TagPage({ id, mode, questions, relatedBooks }) {
     seo={{ path, title: `${name}の${label}`, description: `選書帖のタグ「${name}」にまつわる${label} ${links.length}件。` }}>
     <div className="hero spotted-hero"><div><p className="issue"><span>{label}のタグ</span></p><h1>{name}</h1></div><Spot art="paper-tags" root="../../../" /></div>
     <nav className="tag-jumps" aria-label="タグの探し方">
-      <a href="../">タグ一覧へ</a>
+      <a href="../">タグ一覧へ戻る</a>
       {alternateCount > 0 && <a href={`../../${alternate}/${id}/`}>
         同じタグの{isBooks ? '問い' : '本'}を見る
       </a>}
@@ -262,14 +262,20 @@ const dailyLead = [
   ['picture-before-caption', '解説の言葉を一つ借りると、自分の目で見ていたものはどう変わるのか。作品と説明のあいだを歩きます。'],
   ['063', 'カメラを向けなかった日のことは、どこから思い出せるのでしょう。写っていないものを手がかりに、記憶をたどる3冊です。'],
 ];
-const {updated: recentDate, ids: recentQuestionIds} = read('data/recent-questions.json');
+const {updated: recentDate, ids: recentQuestionIds, dates: recentDates} = read('data/recent-questions.json');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(recentDate) || !Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
     new Set(recentQuestionIds).size !== recentQuestionIds.length) fail('Invalid recent question list');
-recentQuestionIds.forEach(editorialQuestion);
+recentQuestionIds.forEach((id, index) => {
+  editorialQuestion(id);
+  const date = recentDates?.[id];
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || (index === 0 ? date !== recentDate : date > recentDates[recentQuestionIds[index - 1]])) {
+    fail(`Invalid publication date for recent question: ${id}`);
+  }
+});
 const newQuestionIds = new Set(recentQuestionIds);
 const dailyChoices = dailyLead.filter(([id]) => !newQuestionIds.has(id));
 if (dailyChoices.length < 2) fail('Not enough previous questions for daily picks');
-const dateLabel = recentDate.split('-').slice(1).map(Number).join('/');
+const dateLabel = date => date.split('-').slice(1).map(Number).join('/');
 
 function evenlySpaced(items, limit) {
   if (items.length <= limit) return items;
@@ -303,7 +309,7 @@ function Home() {
   const [fallbackId, fallbackTeaser] = dailyChoices[0];
   const lead = editorialQuestion(fallbackId);
   const routes = [
-    ['questions/', '問いから探す', '気になる言葉やカテゴリーから'],
+    ['questions/', '問いを探す', '気になる言葉やカテゴリーから'],
     ['books/', '本から探す', '書名や著者から'],
     ['tags/questions/', 'タグから問いを探す', 'カテゴリーを横断する話題から'],
     ['tags/books/', 'タグから本を探す', '本の内容に付いたタグから'],
@@ -327,9 +333,13 @@ function Home() {
       </div>
     </section>
     <section className="home-new" aria-labelledby="home-new-title">
-      <div className="fresh-heading"><h2 id="home-new-title">新着の問い</h2><time dateTime={recentDate}>{dateLabel} 更新</time></div>
+      <h2 id="home-new-title">新着の問い</h2>
       <ul role="list">{recentQuestionIds.slice(0, 4).map(editorialQuestion).map(q => <li key={q.id}>
-        <a href={`questions/${q.id}/`}><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></a>
+        <a href={`questions/${q.id}/`}>
+          <span className="fresh-meta"><span className="example-theme">{q.theme}</span>
+            <time dateTime={recentDates[q.id]}>{dateLabel(recentDates[q.id])} 追加</time></span>
+          <span className="example-title">{q.text}</span>
+        </a>
       </li>)}</ul>
     </section>
     <SampleQuestions />
@@ -425,12 +435,12 @@ function QuestionCategory({ group, page }) {
 function Features() {
   return <Site root="../" style="../style.css" kind="feature-page" seo={{ path: 'features/', title: '特集', description: '街や自然、人との距離。選書帖の問いを、カテゴリーの枠を越えて読みつなぐ特集です。' }}>
     <div className="hero feature-intro"><p className="issue"><span>選書帖</span></p>
-      <h1>特集</h1><p className="intro">問いを三つずつ、ひとつの読み順に。散歩の途中で寄り道するように読めます。</p></div>
+      <h1>特集</h1><p className="intro">テーマごとに問いを3つ。番号順に読むと、視点の違いを楽しめます。</p></div>
     <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
       <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
       <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
       <Spot art={printByFeature[f.id]} root="../" className="feature-print" />
-      <ul>{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+      <ol className="feature-order">{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ol>
     </section>)}</div>
   </Site>;
 }
@@ -611,7 +621,7 @@ function BookDetail({ id }) {
       <div className="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
       <ul className="related-questions">{related.map(q => <li key={q.id}><a href={`../../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
     </section>
-    <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本の一覧へ戻る</a></nav>
+    <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本一覧へ戻る</a></nav>
   </Site>;
 }
 

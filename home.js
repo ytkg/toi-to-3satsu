@@ -10,7 +10,8 @@ function restoreArchiveLink() {
 }
 
 function showDailyLead() {
-  const jstDay = Math.floor((Date.now() + 9 * 60 * 60 * 1000) / 86400000);
+  // Midnight UTC is 09:00 in Japan, when the new question is published.
+  const jstDay = Math.floor(Date.now() / 86400000);
   const [id, question, teaser, coverBooks] = home.daily[jstDay % home.daily.length];
   const leadLink = document.querySelector('.lead-link');
   const url = `questions/${id}/`;
