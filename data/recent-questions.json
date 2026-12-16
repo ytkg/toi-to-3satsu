@@ -1,16 +1,18 @@
 {
   "updated": "2026-12-16",
   "ids": [
+    "university-map",
+    "name-of-legend",
     "substitute-ingredient",
-    "quiet-platform",
-    "date-on-backside",
-    "mountain-halfway-around"
+    "quiet-platform"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
     "quiet-platform": "2026-12-15",
     "date-on-backside": "2026-12-15",
     "mountain-halfway-around": "2026-12-15",
-    "games-without-a-scorekeeper": "2026-12-15"
+    "games-without-a-scorekeeper": "2026-12-15",
+    "university-map": "2026-12-16",
+    "name-of-legend": "2026-12-16"
   }
 }

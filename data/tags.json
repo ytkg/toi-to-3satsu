@@ -979,6 +979,15 @@
       "food",
       "creativity",
       "kitchen-improv"
+    ],
+    "university-map": [
+      "decision",
+      "learning"
+    ],
+    "name-of-legend": [
+      "place",
+      "reading",
+      "language"
     ]
   },
   "books": {
@@ -1460,6 +1469,406 @@
     "pd-notice": [
       "observe",
       "learning"
+    ],
+    "isbn-9784480440891": [
+      "reading",
+      "letting-go"
+    ],
+    "isbn-9784480513595": [
+      "reading",
+      "language"
+    ],
+    "isbn-9784480684677": [
+      "language",
+      "learning"
+    ],
+    "isbn-9784480685261": [
+      "dialogue",
+      "language"
+    ],
+    "isbn-9784480512635": [
+      "dialogue",
+      "language"
+    ],
+    "isbn-9784480684943": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480684196": [
+      "map-landscape",
+      "place"
+    ],
+    "isbn-9784480440990": [
+      "place",
+      "memory"
+    ],
+    "isbn-9784480684974": [
+      "observe",
+      "map-landscape"
+    ],
+    "isbn-9784480440488": [
+      "friendship",
+      "home"
+    ],
+    "isbn-9784480684981": [
+      "home",
+      "work-role"
+    ],
+    "isbn-9784480684660": [
+      "play",
+      "learning"
+    ],
+    "isbn-9784480684950": [
+      "learning",
+      "observe"
+    ],
+    "isbn-9784480684417": [
+      "learning",
+      "food"
+    ],
+    "isbn-9784480684318": [
+      "learning",
+      "failure"
+    ],
+    "isbn-9784103354116": [
+      "tools",
+      "craft"
+    ],
+    "isbn-9784480512529": [
+      "craft",
+      "learning"
+    ],
+    "isbn-9784480513397": [
+      "tools",
+      "observe"
+    ],
+    "isbn-9784480441089": [
+      "travel",
+      "place"
+    ],
+    "isbn-9784480077363": [
+      "care",
+      "time"
+    ],
+    "isbn-9784480077394": [
+      "home",
+      "care"
+    ],
+    "isbn-9784480077301": [
+      "memory",
+      "reading"
+    ],
+    "isbn-9784480077271": [
+      "language",
+      "learning"
+    ],
+    "isbn-9784480441126": [
+      "family",
+      "dialogue"
+    ],
+    "isbn-9784480441065": [
+      "work-role",
+      "failure"
+    ],
+    "isbn-9784480440778": [
+      "dialogue",
+      "work-role"
+    ],
+    "isbn-9784480440730": [
+      "dialogue",
+      "friendship"
+    ],
+    "isbn-9784480440587": [
+      "reading",
+      "memory"
+    ],
+    "isbn-9784480440327": [
+      "care",
+      "friendship"
+    ],
+    "isbn-9784480440419": [
+      "craft",
+      "work-role"
+    ],
+    "isbn-9784480440204": [
+      "decision",
+      "creativity"
+    ],
+    "isbn-9784480440174": [
+      "observe",
+      "memory"
+    ],
+    "isbn-9784480439949": [
+      "dialogue",
+      "work-role"
+    ],
+    "isbn-9784480440051": [
+      "place",
+      "memory"
+    ],
+    "isbn-9784480685643": [
+      "play",
+      "learning"
+    ],
+    "isbn-9784480685582": [
+      "language",
+      "home"
+    ],
+    "isbn-9784480685599": [
+      "decision",
+      "work-role"
+    ],
+    "isbn-9784480685070": [
+      "money",
+      "care"
+    ],
+    "isbn-9784480685001": [
+      "language",
+      "friendship"
+    ],
+    "isbn-9784480684912": [
+      "learning",
+      "work-role"
+    ],
+    "isbn-9784480684615": [
+      "play",
+      "learning"
+    ],
+    "isbn-9784480684448": [
+      "place",
+      "reading"
+    ],
+    "isbn-9784480684400": [
+      "decision",
+      "rest"
+    ],
+    "isbn-9784480441058": [
+      "place",
+      "observe"
+    ],
+    "isbn-9784480440815": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480440679": [
+      "reading",
+      "observe"
+    ],
+    "isbn-9784480439291": [
+      "reading",
+      "decision"
+    ],
+    "isbn-9784480684288": [
+      "learning",
+      "work-role"
+    ],
+    "isbn-9784480684271": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480684226": [
+      "nature",
+      "observe"
+    ],
+    "isbn-9784480684141": [
+      "learning",
+      "language"
+    ],
+    "isbn-9784480684127": [
+      "work-role",
+      "observe"
+    ],
+    "isbn-9784480513571": [
+      "observe",
+      "learning"
+    ],
+    "isbn-9784480513458": [
+      "language",
+      "memory"
+    ],
+    "isbn-9784480513311": [
+      "language",
+      "learning"
+    ],
+    "isbn-9784480512543": [
+      "food",
+      "kitchen-improv"
+    ],
+    "isbn-9784101267715": [
+      "family",
+      "care"
+    ],
+    "isbn-9784101058375": [
+      "friendship",
+      "food"
+    ],
+    "isbn-9784480441140": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480441003": [
+      "travel",
+      "creativity"
+    ],
+    "isbn-9784480440853": [
+      "home",
+      "food"
+    ],
+    "isbn-9784480440754": [
+      "seasons",
+      "observe"
+    ],
+    "isbn-9784480440389": [
+      "care",
+      "nature"
+    ],
+    "isbn-9784480440303": [
+      "family",
+      "memory"
+    ],
+    "isbn-9784480440136": [
+      "craft",
+      "creativity"
+    ],
+    "isbn-9784480439659": [
+      "dialogue",
+      "rest"
+    ],
+    "isbn-9784480440099": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480684561": [
+      "learning",
+      "decision"
+    ],
+    "isbn-9784480684493": [
+      "learning",
+      "decision"
+    ],
+    "isbn-9784480513465": [
+      "learning",
+      "decision"
+    ],
+    "isbn-9784480684554": [
+      "care",
+      "observe"
+    ],
+    "isbn-9784480684479": [
+      "reading",
+      "language"
+    ],
+    "isbn-9784480684431": [
+      "care",
+      "friendship"
+    ],
+    "isbn-9784480684387": [
+      "decision",
+      "learning"
+    ],
+    "isbn-9784480684370": [
+      "map-landscape",
+      "observe"
+    ],
+    "isbn-9784480684189": [
+      "nature",
+      "seasons"
+    ],
+    "isbn-9784480684158": [
+      "reading",
+      "place"
+    ],
+    "isbn-9784480513557": [
+      "reading",
+      "place"
+    ],
+    "isbn-9784480511942": [
+      "reading",
+      "place"
+    ],
+    "isbn-9784480513779": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480513496": [
+      "language",
+      "decision"
+    ],
+    "isbn-9784480513328": [
+      "reading",
+      "memory"
+    ],
+    "isbn-9784480512680": [
+      "language",
+      "reading"
+    ],
+    "isbn-9784480076243": [
+      "travel",
+      "place"
+    ],
+    "isbn-9784480076182": [
+      "money",
+      "friendship"
+    ],
+    "isbn-9784480076090": [
+      "dialogue",
+      "decision"
+    ],
+    "isbn-9784480076069": [
+      "money",
+      "work-role"
+    ],
+    "isbn-9784480076083": [
+      "place",
+      "work-role"
+    ],
+    "isbn-9784480075970": [
+      "work-role",
+      "memory"
+    ],
+    "isbn-9784480075895": [
+      "place",
+      "photo-memory"
+    ],
+    "isbn-9784480075642": [
+      "place",
+      "travel"
+    ],
+    "isbn-9784480075734": [
+      "dialogue",
+      "learning"
+    ],
+    "isbn-9784480075758": [
+      "creativity",
+      "craft"
+    ],
+    "isbn-9784480075666": [
+      "work-role",
+      "language"
+    ],
+    "isbn-9784480075628": [
+      "food",
+      "travel"
+    ],
+    "isbn-9784480075598": [
+      "play",
+      "observe"
+    ],
+    "isbn-9784480075543": [
+      "food",
+      "seasons"
+    ],
+    "isbn-9784480075529": [
+      "place",
+      "memory"
+    ],
+    "isbn-9784480075475": [
+      "play",
+      "creativity"
+    ],
+    "isbn-9784480075420": [
+      "work-role",
+      "care"
     ]
   }
 }
