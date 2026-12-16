@@ -94,6 +94,10 @@
       {
         "id": "temporary-house-rule",
         "text": "一週間だけのつもりで決めた家のルールを、いつ「うちのやり方」と認める？"
+      },
+      {
+        "id": "substitute-ingredient",
+        "text": "足りない材料を代えたとき、どこから別の料理になる？"
       }
     ]
   },

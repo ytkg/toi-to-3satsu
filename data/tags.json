@@ -961,6 +961,10 @@
       "travel",
       "place",
       "food"
+    ],
+    "substitute-ingredient": [
+      "food",
+      "creativity"
     ]
   },
   "books": {
