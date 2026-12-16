@@ -19,7 +19,7 @@ function paint() {
     const has = saved.has(button.dataset.saveBook);
     button.hidden = false;
     button.setAttribute('aria-pressed', String(has));
-    button.textContent = has ? '✓ 保存済み' : '読みたい本に追加';
+    button.title = has ? '読みたい本から外す' : '読みたい本に追加';
   });
   if (!list) return;
   list.replaceChildren();

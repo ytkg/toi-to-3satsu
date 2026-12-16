@@ -176,8 +176,15 @@ function ArrowLabel({ children, external = false }) {
   return <span className="arrow-label">{children}<span aria-hidden="true">{external ? '\u00a0↗' : '\u00a0→'}</span></span>;
 }
 
+function HeartIcon() {
+  return <svg className="heart-icon" aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24">
+    <path d="M12 20.2S3 15 3 8.9a4.55 4.55 0 0 1 9-1 4.55 4.55 0 0 1 9 1c0 6.1-9 11.3-9 11.3Z" />
+  </svg>;
+}
+
 function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
-  const active = activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
+  const active = seo.path === "books/reading-list/" ? "reading-list" :
+    activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
     /^(?:questions|tags\/questions)\//.test(seo.path) || kind === "question-post" ? "questions" :
     seo.path === "features/" ? "features" : "";
   return <html lang="ja">
@@ -196,6 +203,8 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
           <a href={root + 'questions/'} aria-current={active === 'questions' ? 'page' : undefined}>問いを探す</a>
           <a href={root + 'books/'} aria-current={active === 'books' ? 'page' : undefined}>本から探す</a>
           <a href={root + 'features/'} aria-current={active === 'features' ? 'page' : undefined}>特集</a>
+          <a className="mast-reading" href={root + 'books/reading-list/'} aria-label="読みたい本"
+            title="読みたい本" aria-current={active === 'reading-list' ? 'page' : undefined}><HeartIcon /></a>
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
@@ -467,7 +476,6 @@ function BookIndex() {
       <div><p className="issue"><span>選書帖</span></p><h1>本から探す</h1><p className="intro">本を選ぶと、その本を取り上げた問いが読めます。</p></div>
       <Spot art="book-stack" root="../" />
     </div>
-    <nav className="reading-jump" aria-label="自分の本棚"><a href="reading-list/"><ArrowLabel>読みたい本</ArrowLabel></a></nav>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
@@ -490,7 +498,7 @@ function credit(key) {
 
 function SaveBook({ id }) {
   return <button type="button" className="save-book" data-save-book={id} hidden
-    aria-label={`読みたい本：${books[id].title}`} aria-pressed="false">読みたい本に追加</button>;
+    aria-label={`読みたい本：${books[id].title}`} aria-pressed="false" title="読みたい本に追加"><HeartIcon /></button>;
 }
 
 function ReadingList() {
@@ -529,7 +537,7 @@ function BookCard({ entry }) {
         <p className="blurb">{entry.reason}</p>
       </div>
     </a>
-    <div className="post-book-actions"><SaveBook id={key} /><BookLinks book={book} /></div>
+    <div className="book-actions post-book-actions"><SaveBook id={key} /><BookLinks book={book} /></div>
   </article>;
 }
 
@@ -622,7 +630,7 @@ function Question({ q, group }) {
       <article aria-labelledby="question">
         <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
-          <div className="section-heading selection-heading"><h2 id="shelf-heading">選んだ3冊</h2><a href="../../books/reading-list/"><ArrowLabel>読みたい本を見る</ArrowLabel></a></div>
+          <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
           <details className="selection-toc">
             <summary>3冊の書名を見る</summary>
             <ol>{selection.map(({book}) => <li key={book}><a href={`#selection-${book}`}>{books[book].title}</a></li>)}</ol>
@@ -649,8 +657,7 @@ function BookDetail({ id }) {
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p>
-        <div className="reading-actions"><SaveBook id={id} /><a href="../reading-list/"><ArrowLabel>読みたい本を見る</ArrowLabel></a></div>
-        <BookLinks book={book} detail />
+        <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>
         <TagLinks list={tags.books[id]} mode="books" />
       </div>
     </div>
