@@ -200,6 +200,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
       </div></header>
       <main className="wrap" id="main">{children}</main>
       <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}</footer>
+      <script src={versioned(root + 'mast-scroll.js', 'mast-scroll.js')} defer />
       {scripts?.map(src => <script key={src} src={versioned(src, join(seo.path || "", src))} defer />)}
     </body>
   </html>;
