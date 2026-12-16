@@ -172,6 +172,10 @@ function Seo({ path, title, description, retired = false }) {
   </>;
 }
 
+function ArrowLabel({ children, external = false }) {
+  return <span className="arrow-label">{children}<span aria-hidden="true">{external ? '\u00a0↗' : '\u00a0→'}</span></span>;
+}
+
 function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
   const active = activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
     /^(?:questions|tags\/questions)\//.test(seo.path) || kind === "question-post" ? "questions" :
@@ -182,6 +186,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <Seo {...seo} />
       <link rel="stylesheet" href={versioned(style, "style.css")} />
+      <link rel="icon" type="image/png" sizes="64x64" href={versioned(root + 'assets/favicon.png', 'assets/favicon.png')} />
     </head>
     <body className={kind}>
       <a className="skip" href="#main">本文へ</a>
@@ -324,12 +329,13 @@ function Home() {
         <p className="issue"><span>今日の問い</span></p>
         <h1 id="editor-lead-title">{lead.text}</h1>
         <p className="lead-teaser">{fallbackTeaser}</p>
-        <a className="lead-link" href={`questions/${lead.id}/`}>問いと3冊を読む <span aria-hidden="true">→</span></a>
+        <a className="lead-link" href={`questions/${lead.id}/`}><ArrowLabel>問いと3冊を読む</ArrowLabel></a>
       </div>
       <div className="lead-art">
         {selections[lead.id].map(({book}) => <a key={book} href={`books/${book}/`}>
           <img src={`covers/editorial/${thumb(book)}`} alt={books[book].title} decoding="async" />
         </a>)}
+        <p className="lead-art-caption">書影を押すと本の詳細へ</p>
       </div>
     </section>
     <section className="home-new" aria-labelledby="home-new-title">
@@ -349,7 +355,7 @@ function Home() {
         <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
         <Spot art={printByFeature[f.id]} className="feature-print" lazy />
       </li>)}</ul>
-      <a className="feature-all" href="features/">特集をまとめて見る <span aria-hidden="true">→</span></a>
+      <a className="feature-all" href="features/"><ArrowLabel>特集をまとめて見る</ArrowLabel></a>
     </section>
     <section className="home-moods" aria-labelledby="home-moods-title">
       <div className="spotted-heading"><h2 id="home-moods-title">気分から読む</h2><Spot art="tea-book" lazy /></div>
@@ -456,6 +462,7 @@ function BookIndex() {
       <div><p className="issue"><span>選書帖</span></p><h1>本から探す</h1><p className="intro">本を選ぶと、その本を取り上げた問いが読めます。</p></div>
       <Spot art="book-stack" root="../" />
     </div>
+    <nav className="reading-jump" aria-label="自分の本棚"><a href="reading-list/"><ArrowLabel>読みたい本</ArrowLabel></a></nav>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
@@ -476,11 +483,29 @@ function credit(key) {
   return name.includes(publisher) || name.endsWith('新潮文庫刊）') ? name : name + ' ／ ' + publisher;
 }
 
+function SaveBook({ id }) {
+  return <button type="button" className="save-book" data-save-book={id} hidden
+    aria-label={`読みたい本：${books[id].title}`} aria-pressed="false">読みたい本に追加</button>;
+}
+
+function ReadingList() {
+  const catalog = [...rows.keys()].map(id => [id, books[id].title, books[id].author, thumb(id)]);
+  return <Site root="../../" style="../../style.css" kind="reading-page" activeBooks scripts={['../../reading-list.js']}
+    seo={{ path: 'books/reading-list/', title: '読みたい本', retired: true }}>
+    <div className="hero spotted-hero"><div><p className="issue"><span>自分の本棚</span></p><h1>読みたい本</h1>
+      <p className="intro">保存した本はこのブラウザにだけ残ります。</p></div><Spot art="book-stack" root="../../" /></div>
+    <p id="reading-list-status" role="status">保存した本を表示するには JavaScript が必要です。</p>
+    <ul id="reading-list" className="book-index" role="list"></ul>
+    <nav className="post-links" aria-label="本一覧へ戻る"><a href="../">本を探す</a></nav>
+    <script type="application/json" id="reading-catalog" dangerouslySetInnerHTML={{__html: JSON.stringify(catalog).replaceAll('<', '\\u003c')}} />
+  </Site>;
+}
+
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
     {[[book.amazon, 'Amazonで見る'], [book.url, '書誌・書影の出典']].map(([href, label]) =>
       <a key={href} className="book-link" href={href} target="_blank" rel="noopener">
-        {label}<span aria-hidden="true">↗</span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+        <ArrowLabel external>{label}</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
       </a>
     )}
   </div>;
@@ -497,7 +522,7 @@ function BookCard({ entry }) {
         <p className="blurb">{entry.reason}</p>
       </div>
     </a>
-    <BookLinks book={book} />
+    <div className="post-book-actions"><SaveBook id={key} /><BookLinks book={book} /></div>
   </article>;
 }
 
@@ -572,7 +597,7 @@ function FeatureReadingOrder({ id }) {
     return <div className="feature-step" key={feature.id}>
       <p><span>特集</span> <a href={`../../features/#${feature.id}`}>{feature.title}</a>
         <span className="feature-position">{step + 1} / {feature.ids.length}</span></p>
-      {next && <a className="feature-next" href={`../${next.id}/`}>次の問い：{next.text} <span aria-hidden="true">→</span></a>}
+      {next && <a className="feature-next" href={`../${next.id}/`}><ArrowLabel>次の問い：{next.text}</ArrowLabel></a>}
     </div>;
   })}</nav>;
 }
@@ -584,13 +609,13 @@ function Question({ q, group }) {
     path, title: q.text,
     description: `「${q.text}」を違う角度から考える選書。　` + selection.map(e => `『${books[e.book].title}』`).join('、'),
   } : { title: '選書を見直し中', retired: true };
-  return <Site root="../../" style="../../style.css" seo={seo} kind="question-post">
+  return <Site root="../../" style="../../style.css" seo={seo} kind="question-post" scripts={selection ? ['../../reading-list.js'] : []}>
     {selection ? <>
       <Breadcrumbs name={q.text} path={path} />
       <article aria-labelledby="question">
         <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
-          <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
+          <div className="section-heading selection-heading"><h2 id="shelf-heading">選んだ3冊</h2><a href="../../books/reading-list/"><ArrowLabel>読みたい本を見る</ArrowLabel></a></div>
           <details className="selection-toc">
             <summary>3冊の書名を見る</summary>
             <ol>{selection.map(({book}) => <li key={book}><a href={`#selection-${book}`}>{books[book].title}</a></li>)}</ol>
@@ -610,19 +635,30 @@ function Question({ q, group }) {
 function BookDetail({ id }) {
   const book = books[id], related = rows.get(id), path = `books/${id}/`;
   const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
-  return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail">
+  return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
     <Breadcrumbs name={book.title} path={path} book />
     <div className="hero book-detail-hero">
       <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
-        <p className="byline">{credit(id)}</p><BookLinks book={book} detail />
+        <p className="byline">{credit(id)}</p>
+        <div className="reading-actions"><SaveBook id={id} /><a href="../reading-list/"><ArrowLabel>読みたい本を見る</ArrowLabel></a></div>
+        <BookLinks book={book} detail />
         <TagLinks list={tags.books[id]} mode="books" />
       </div>
     </div>
     <section aria-labelledby="related-questions">
       <div className="section-heading"><h2 id="related-questions">この本を選んだ問い</h2></div>
-      <ul className="related-questions">{related.map(q => <li key={q.id}><a href={`../../questions/${q.id}/`}>{q.text}</a></li>)}</ul>
+      <ul className="related-questions related-selections" role="list">{related.map(q => {
+        const reason = selections[q.id].find(entry => entry.book === id).reason;
+        const lead = [...reason].slice(0, 100).join('');
+        const sentenceEnd = lead.lastIndexOf('。') + 1;
+        const excerpt = lead.length < reason.length && sentenceEnd >= 36 ? lead.slice(0, sentenceEnd) : lead;
+        return <li key={q.id}><a href={`../../questions/${q.id}/#selection-${id}`}>
+          <span className="related-selection-title">{q.text}</span>
+          <span className="related-selection-reason">{excerpt}{excerpt.length < reason.length ? '…' : ''}</span>
+        </a></li>;
+      })}</ul>
     </section>
     <nav className="post-links" aria-label="一覧へ戻る"><a href={`../#book-${id}`}>本一覧へ戻る</a></nav>
   </Site>;
@@ -643,6 +679,7 @@ function add(path, element, indexable = true) {
 
 add('', <Home />);
 add('books/', <BookIndex />);
+add('books/reading-list/', <ReadingList />, false);
 for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
 }
