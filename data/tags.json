@@ -36,7 +36,26 @@
     "repair-and-reuse": "直して長く使う",
     "food-memories": "食べものの記憶",
     "neighborhood-shops": "小さな店と商店街",
-    "writing-prose": "文章を書く"
+    "writing-prose": "文章を書く",
+    "borrow-and-return": "借りる・返す",
+    "housework-rhythm": "家事の段取り",
+    "prices-and-value": "値段と価値",
+    "listening": "人の話を聞く",
+    "teaching-and-handover": "教える・引き継ぐ",
+    "family-stories": "家族の話を残す",
+    "growing-plants": "植物を育てる",
+    "mountain-walking": "山を歩く",
+    "rain-and-sky": "雨と空",
+    "museum-looking": "美術館で見る",
+    "rules-and-games": "遊びのルール",
+    "work-in-progress": "つくりかけと試作",
+    "reading-again": "読み返す",
+    "daily-records": "日々を書き残す",
+    "after-dark": "夜の時間",
+    "names-and-naming": "名前と呼び方",
+    "career-choices": "進路と仕事選び",
+    "myths-and-legends": "神話と昔話",
+    "language-study": "外国語を学ぶ"
   },
   "questions": {
     "001": [
@@ -86,7 +105,8 @@
     ],
     "whose-housework-standard": [
       "home",
-      "care"
+      "care",
+      "housework-rhythm"
     ],
     "taste-we-stop": [
       "food",
@@ -95,12 +115,13 @@
     ],
     "emergency-ingredient": [
       "food",
-      "habit",
-      "kitchen-improv"
+      "kitchen-improv",
+      "housework-rhythm"
     ],
     "012": [
       "work-role",
-      "decision"
+      "decision",
+      "career-choices"
     ],
     "013": [
       "work-role",
@@ -108,7 +129,8 @@
     ],
     "014": [
       "dialogue",
-      "work-role"
+      "work-role",
+      "listening"
     ],
     "015": [
       "work-role",
@@ -120,7 +142,8 @@
     ],
     "017": [
       "learning",
-      "work-role"
+      "work-role",
+      "teaching-and-handover"
     ],
     "018": [
       "work-role",
@@ -141,7 +164,8 @@
     ],
     "inherited-checklist": [
       "learning",
-      "work-role"
+      "work-role",
+      "teaching-and-handover"
     ],
     "measure-before-numbers": [
       "work-role",
@@ -156,7 +180,8 @@
     ],
     "024": [
       "dialogue",
-      "care"
+      "care",
+      "listening"
     ],
     "025": [
       "dialogue",
@@ -265,16 +290,18 @@
     ],
     "043": [
       "language",
-      "friendship"
+      "friendship",
+      "names-and-naming"
     ],
     "044": [
       "memory",
       "habit",
-      "writing-prose"
+      "daily-records"
     ],
     "045": [
       "reading",
-      "memory"
+      "memory",
+      "reading-again"
     ],
     "046": [
       "reading",
@@ -302,11 +329,13 @@
     ],
     "familiar-words": [
       "family",
-      "language"
+      "language",
+      "names-and-naming"
     ],
     "reading-final-scene-twice": [
       "reading",
-      "observe"
+      "observe",
+      "reading-again"
     ],
     "recipe-reader": [
       "food",
@@ -315,11 +344,13 @@
     ],
     "052": [
       "money",
-      "decision"
+      "decision",
+      "prices-and-value"
     ],
     "053": [
       "gift",
-      "money"
+      "money",
+      "prices-and-value"
     ],
     "054": [
       "money",
@@ -331,7 +362,8 @@
     ],
     "056": [
       "money",
-      "place"
+      "place",
+      "prices-and-value"
     ],
     "057": [
       "money",
@@ -414,35 +446,43 @@
     ],
     "night-shift-clock": [
       "time",
-      "place"
+      "place",
+      "after-dark"
     ],
     "072": [
       "nature",
-      "observe"
+      "observe",
+      "growing-plants"
     ],
     "073": [
       "nature",
-      "letting-go"
+      "letting-go",
+      "growing-plants"
     ],
     "074": [
       "nature",
-      "language"
+      "language",
+      "names-and-naming"
     ],
     "075": [
       "nature",
-      "travel"
+      "travel",
+      "mountain-walking"
     ],
     "076": [
       "nature",
-      "observe"
+      "observe",
+      "names-and-naming"
     ],
     "077": [
       "seasons",
-      "observe"
+      "observe",
+      "rain-and-sky"
     ],
     "078": [
       "nature",
-      "care"
+      "care",
+      "growing-plants"
     ],
     "079": [
       "seasons",
@@ -458,7 +498,8 @@
     ],
     "wild-seed-in-pot": [
       "nature",
-      "decision"
+      "decision",
+      "growing-plants"
     ],
     "fish-counter-season": [
       "food",
@@ -466,7 +507,8 @@
     ],
     "dark-sky-and-streetlights": [
       "nature",
-      "observe"
+      "observe",
+      "rain-and-sky"
     ],
     "082": [
       "play"
@@ -476,11 +518,13 @@
       "learning"
     ],
     "084": [
-      "creativity"
+      "creativity",
+      "work-in-progress"
     ],
     "085": [
       "play",
-      "travel"
+      "travel",
+      "rules-and-games"
     ],
     "086": [
       "play",
@@ -492,11 +536,13 @@
     ],
     "088": [
       "creativity",
-      "dialogue"
+      "dialogue",
+      "work-in-progress"
     ],
     "089": [
       "creativity",
-      "learning"
+      "learning",
+      "teaching-and-handover"
     ],
     "090": [
       "creativity",
@@ -504,11 +550,13 @@
     ],
     "091": [
       "craft",
-      "learning"
+      "learning",
+      "work-in-progress"
     ],
     "rules-explain-once": [
-      "play",
-      "learning"
+      "learning",
+      "teaching-and-handover",
+      "rules-and-games"
     ],
     "why-keep-flaw": [
       "craft",
@@ -562,7 +610,8 @@
     ],
     "beginner-at-something-else": [
       "learning",
-      "failure"
+      "failure",
+      "career-choices"
     ],
     "one-person-portion": [
       "food",
@@ -576,7 +625,8 @@
     ],
     "old-label-in-drawer": [
       "home",
-      "tools"
+      "tools",
+      "housework-rhythm"
     ],
     "weekday-guest-cup": [
       "home",
@@ -584,12 +634,13 @@
     ],
     "full-price-no-sale": [
       "money",
-      "time"
+      "time",
+      "prices-and-value"
     ],
     "rent-the-fix": [
       "money",
-      "tools",
-      "repair-and-reuse"
+      "repair-and-reuse",
+      "borrow-and-return"
     ],
     "equal-split-after-order": [
       "money",
@@ -604,9 +655,9 @@
       "rest"
     ],
     "date-on-backside": [
-      "memory",
       "time",
-      "photo-memory"
+      "photo-memory",
+      "daily-records"
     ],
     "temporary-house-rule": [
       "decision",
@@ -614,7 +665,8 @@
     ],
     "not-taking-side-yet": [
       "decision",
-      "dialogue"
+      "dialogue",
+      "listening"
     ],
     "sharing-choice-with-future": [
       "decision",
@@ -622,7 +674,8 @@
     ],
     "after-i-dont-know": [
       "work-role",
-      "dialogue"
+      "dialogue",
+      "listening"
     ],
     "rules-from-my-last-job": [
       "work-role",
@@ -651,11 +704,13 @@
     ],
     "same-book-other-storyteller": [
       "reading",
-      "dialogue"
+      "dialogue",
+      "reading-again"
     ],
     "collecting-without-a-project": [
       "creativity",
-      "craft"
+      "craft",
+      "work-in-progress"
     ],
     "hidden-detail-that-matters": [
       "creativity",
@@ -663,7 +718,8 @@
     ],
     "what-failed-prototypes-record": [
       "craft",
-      "failure"
+      "failure",
+      "work-in-progress"
     ],
     "share-a-solo-game": [
       "play",
@@ -672,11 +728,13 @@
     ],
     "first-picture-in-the-museum": [
       "observe",
-      "creativity"
+      "creativity",
+      "museum-looking"
     ],
     "family-unknown-chapter": [
       "family",
-      "memory"
+      "memory",
+      "family-stories"
     ],
     "family-door-keys": [
       "family",
@@ -701,7 +759,8 @@
     ],
     "care-rotating-witness": [
       "care",
-      "observe"
+      "observe",
+      "teaching-and-handover"
     ],
     "care-money-envelope": [
       "care",
@@ -715,7 +774,8 @@
     ],
     "sleep-boundary-message": [
       "rest",
-      "habit"
+      "habit",
+      "after-dark"
     ],
     "rest-no-tally": [
       "rest",
@@ -737,23 +797,23 @@
     ],
     "whose-placename": [
       "place",
-      "language",
-      "map-landscape"
+      "map-landscape",
+      "names-and-naming"
     ],
     "move-in-museum": [
-      "observe",
       "play",
-      "learning"
+      "learning",
+      "museum-looking"
     ],
     "picture-before-caption": [
-      "observe",
       "reading",
-      "learning"
+      "learning",
+      "museum-looking"
     ],
     "street-after-rain": [
       "place",
-      "observe",
-      "seasons"
+      "seasons",
+      "rain-and-sky"
     ],
     "walk-nature-slowness": [
       "nature",
@@ -763,7 +823,7 @@
     "balcony-weather": [
       "nature",
       "home",
-      "observe"
+      "growing-plants"
     ],
     "keeping-insect-distance": [
       "nature",
@@ -772,8 +832,8 @@
     ],
     "mountain-hut-limits": [
       "nature",
-      "travel",
-      "tools"
+      "tools",
+      "mountain-walking"
     ],
     "taste-name-journey": [
       "travel",
@@ -787,11 +847,13 @@
     ],
     "save-the-clean-towel": [
       "home",
-      "habit"
+      "habit",
+      "housework-rhythm"
     ],
     "wash-for-return": [
       "home",
-      "care"
+      "care",
+      "housework-rhythm"
     ],
     "where-to-eat-alone": [
       "food",
@@ -799,11 +861,13 @@
     ],
     "borrow-a-spoon": [
       "home",
-      "tools"
+      "tools",
+      "borrow-and-return"
     ],
     "receipt-for-staples": [
       "money",
-      "food"
+      "food",
+      "prices-and-value"
     ],
     "spending-to-keep-place": [
       "money",
@@ -885,20 +949,23 @@
     ],
     "rule-you-choose-not-to-use": [
       "play",
-      "decision"
+      "decision",
+      "rules-and-games"
     ],
     "many-versions-of-one-character": [
       "creativity",
-      "play"
+      "play",
+      "work-in-progress"
     ],
     "games-without-a-scorekeeper": [
       "play",
-      "observe"
+      "observe",
+      "rules-and-games"
     ],
     "family-photo-absent": [
       "family",
-      "memory",
-      "photo-memory"
+      "photo-memory",
+      "family-stories"
     ],
     "family-returned-room": [
       "family",
@@ -918,7 +985,8 @@
     ],
     "friendship-return-book": [
       "friendship",
-      "gift"
+      "gift",
+      "borrow-and-return"
     ],
     "care-weekday-number": [
       "care",
@@ -926,16 +994,18 @@
     ],
     "care-third-party-story": [
       "care",
-      "dialogue"
+      "dialogue",
+      "listening"
     ],
     "care-dropped-off-kit": [
       "care",
-      "food"
+      "food",
+      "borrow-and-return"
     ],
     "family-ordinary-record": [
-      "family",
-      "memory",
-      "photo-memory"
+      "photo-memory",
+      "family-stories",
+      "daily-records"
     ],
     "friendship-host-signup": [
       "friendship",
@@ -958,7 +1028,7 @@
     "travel-late-arrival": [
       "travel",
       "place",
-      "observe"
+      "after-dark"
     ],
     "quiet-platform": [
       "travel",
@@ -978,12 +1048,12 @@
     "flowers-in-map-work": [
       "nature",
       "map-landscape",
-      "seasons"
+      "daily-records"
     ],
     "cloud-next-town": [
       "nature",
-      "observe",
-      "memory"
+      "memory",
+      "rain-and-sky"
     ],
     "river-without-bridge": [
       "place",
@@ -997,8 +1067,8 @@
     ],
     "mountain-halfway-around": [
       "nature",
-      "travel",
-      "decision"
+      "decision",
+      "mountain-walking"
     ],
     "town-from-souvenir-counter": [
       "travel",
@@ -1012,12 +1082,13 @@
     ],
     "university-map": [
       "decision",
-      "learning"
+      "learning",
+      "career-choices"
     ],
     "name-of-legend": [
       "place",
       "reading",
-      "language"
+      "names-and-naming"
     ],
     "directions-different-route": [
       "map-landscape",
@@ -1035,7 +1106,8 @@
     ],
     "a-mukoda-home": [
       "home",
-      "food"
+      "food",
+      "family-stories"
     ],
     "a-soup-road": [
       "food",
@@ -1092,29 +1164,35 @@
       "family"
     ],
     "c-dialogue": [
-      "dialogue"
+      "dialogue",
+      "listening"
     ],
     "c-friendship": [
       "friendship"
     ],
     "c-listen": [
       "dialogue",
-      "care"
+      "care",
+      "listening"
     ],
     "c-own-work": [
-      "work-role"
+      "work-role",
+      "career-choices"
     ],
     "c-relating": [
       "dialogue",
-      "learning"
+      "learning",
+      "teaching-and-handover"
     ],
     "c-teach": [
       "learning",
-      "work-role"
+      "work-role",
+      "teaching-and-handover"
     ],
     "c-unplanned": [
       "work-role",
-      "decision"
+      "decision",
+      "career-choices"
     ],
     "c-witch": [
       "family",
@@ -1122,10 +1200,12 @@
     ],
     "chat": [
       "dialogue",
-      "care"
+      "care",
+      "listening"
     ],
     "consumption": [
-      "money"
+      "money",
+      "prices-and-value"
     ],
     "d-araki": [
       "place",
@@ -1150,7 +1230,8 @@
     ],
     "d-mountains": [
       "travel",
-      "nature"
+      "nature",
+      "mountain-walking"
     ],
     "d-salmon": [
       "nature",
@@ -1207,7 +1288,8 @@
     ],
     "excursion": [
       "travel",
-      "observe"
+      "observe",
+      "daily-records"
     ],
     "f-cat-lily": [
       "family",
@@ -1219,7 +1301,8 @@
     ],
     "forest-notes": [
       "nature",
-      "observe"
+      "observe",
+      "daily-records"
     ],
     "friend": [
       "friendship",
@@ -1244,7 +1327,8 @@
       "home"
     ],
     "museum": [
-      "observe"
+      "observe",
+      "museum-looking"
     ],
     "never": [
       "reading"
@@ -1265,7 +1349,8 @@
       "time"
     ],
     "today": [
-      "observe"
+      "observe",
+      "daily-records"
     ],
     "train": [
       "place",
@@ -1289,7 +1374,8 @@
     ],
     "ue-loss": [
       "decision",
-      "money"
+      "money",
+      "prices-and-value"
     ],
     "ue-reward": [
       "habit"
@@ -1363,7 +1449,8 @@
       "observe"
     ],
     "ua-happy-price": [
-      "money"
+      "money",
+      "prices-and-value"
     ],
     "ua-do-not-pay": [
       "money"
@@ -1414,7 +1501,8 @@
     ],
     "uc-mountain-pocket": [
       "nature",
-      "observe"
+      "observe",
+      "mountain-walking"
     ],
     "ub-classic-puzzles": [
       "play"
@@ -1424,18 +1512,19 @@
       "reading"
     ],
     "ud-letters-family": [
-      "memory",
       "family",
-      "photo-memory"
+      "photo-memory",
+      "family-stories"
     ],
     "uc-mountainhut": [
-      "nature",
       "home",
-      "seasons"
+      "seasons",
+      "mountain-walking"
     ],
     "ub-unusual-paintings": [
       "observe",
-      "creativity"
+      "creativity",
+      "museum-looking"
     ],
     "pa-table-night": [
       "food",
@@ -1453,7 +1542,8 @@
     ],
     "pa-jam": [
       "food",
-      "kitchen-improv"
+      "kitchen-improv",
+      "after-dark"
     ],
     "pc-strange-placenames": [
       "map-landscape",
@@ -1476,11 +1566,13 @@
       "failure"
     ],
     "pd-bright-night": [
-      "friendship"
+      "friendship",
+      "after-dark"
     ],
     "pd-sleepless": [
       "rest",
-      "habit"
+      "habit",
+      "after-dark"
     ],
     "pb50-factory": [
       "work-role",
@@ -1491,7 +1583,8 @@
     ],
     "pb50-permanent-collection": [
       "observe",
-      "creativity"
+      "creativity",
+      "museum-looking"
     ],
     "pb50-many-reading": [
       "reading"
@@ -1592,7 +1685,8 @@
     ],
     "isbn-9784480512529": [
       "craft",
-      "learning"
+      "learning",
+      "teaching-and-handover"
     ],
     "isbn-9784480513397": [
       "tools",
@@ -1616,7 +1710,8 @@
     ],
     "isbn-9784480077271": [
       "language",
-      "learning"
+      "learning",
+      "language-study"
     ],
     "isbn-9784480441126": [
       "family",
@@ -1628,7 +1723,8 @@
     ],
     "isbn-9784480440778": [
       "dialogue",
-      "work-role"
+      "work-role",
+      "listening"
     ],
     "isbn-9784480440730": [
       "dialogue",
@@ -1673,7 +1769,8 @@
     ],
     "isbn-9784480685599": [
       "decision",
-      "work-role"
+      "work-role",
+      "career-choices"
     ],
     "isbn-9784480685070": [
       "money",
@@ -1729,7 +1826,8 @@
     ],
     "isbn-9784480684141": [
       "learning",
-      "language"
+      "language",
+      "language-study"
     ],
     "isbn-9784480684127": [
       "work-role",
@@ -1745,7 +1843,8 @@
     ],
     "isbn-9784480513311": [
       "language",
-      "learning"
+      "learning",
+      "language-study"
     ],
     "isbn-9784480512543": [
       "food",
@@ -1781,7 +1880,8 @@
     ],
     "isbn-9784480440303": [
       "family",
-      "memory"
+      "memory",
+      "family-stories"
     ],
     "isbn-9784480440136": [
       "craft",
@@ -1797,11 +1897,13 @@
     ],
     "isbn-9784480684561": [
       "learning",
-      "decision"
+      "decision",
+      "career-choices"
     ],
     "isbn-9784480684493": [
       "learning",
-      "decision"
+      "decision",
+      "career-choices"
     ],
     "isbn-9784480513465": [
       "learning",
@@ -1813,7 +1915,8 @@
     ],
     "isbn-9784480684479": [
       "reading",
-      "language"
+      "language",
+      "myths-and-legends"
     ],
     "isbn-9784480684431": [
       "care",
@@ -1833,15 +1936,18 @@
     ],
     "isbn-9784480684158": [
       "reading",
-      "place"
+      "place",
+      "myths-and-legends"
     ],
     "isbn-9784480513557": [
       "reading",
-      "place"
+      "place",
+      "myths-and-legends"
     ],
     "isbn-9784480511942": [
       "reading",
-      "place"
+      "place",
+      "myths-and-legends"
     ],
     "isbn-9784480513779": [
       "reading",
@@ -1902,7 +2008,8 @@
     ],
     "isbn-9784480075666": [
       "work-role",
-      "language"
+      "language",
+      "language-study"
     ],
     "isbn-9784480075628": [
       "food",
