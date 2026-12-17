@@ -20,7 +20,23 @@ const groups = read('data/questions.json');
 const { books, questions: selections } = read('data/selections.json');
 const covers = read('data/covers.json');
 const tags = read('data/tags.json');
-const thumb = key => covers[key].file.replace(/\.[^.]+$/, '.jpg');
+const thumb = key => covers[key].file?.replace(/\.[^.]+$/, '.jpg') ?? null;
+const sampleCover = id => selections[id].map(({ book }) => thumb(book)).find(Boolean);
+const validGoogleCover = ({ image, url }) =>
+  /^https:\/\/books\.google\.com\/books\/content\?id=[\w-]+&printsec=frontcover&img=1&zoom=5$/.test(image) &&
+  /^https:\/\/books\.google\.com\/books\?id=[\w-]+&source=gbs_ViewAPI$/.test(url);
+function GoogleCover({ id, className }) {
+  const { image, url } = covers[id].googleBooks;
+  return <a className={className + ' google-cover'} href={url} target="_blank" rel="noopener">
+    <img src={image} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+    <span>Google Books<span className="sr">で『{books[id].title}』を見る（別タブで開く）</span></span>
+  </a>;
+}
+function IndexCover({ cover, root }) {
+  return cover ? <img className="book-index-cover" src={root + 'covers/thumbs/' + cover}
+    alt="" width="36" height="52" loading="lazy" decoding="async" />
+    : <span className="book-index-cover" aria-hidden="true" />;
+}
 const archive = groups.map(group => ({ ...group, live: group.questions.filter(q => Object.hasOwn(selections, q.id)) }));
 const all = groups.flatMap(group => group.questions);
 const rows = new Map();
@@ -48,9 +64,10 @@ for (const question of all) {
     const book = books[key], cover = covers[key];
     if (!slug.test(key) || !book?.title?.trim() || !book.author?.trim() ||
         !safeAmazon.test(book.amazon) || new URL(book.url).protocol !== 'https:' ||
-        !cover?.publisher || !/^\d{13}\.(jpg|png|webp)$/.test(cover.file) ||
-        !existsSync(join(ROOT, 'covers', cover.file)) ||
-        !existsSync(join(ROOT, 'covers', 'thumbs', thumb(key))) || reason?.length < 65 || !reason?.trim()) {
+        !cover?.publisher || (cover.googleBooks ? !validGoogleCover(cover.googleBooks) || Boolean(cover.file)
+          : !/^\d{13}\.(jpg|png|webp)$/.test(cover.file) ||
+            !existsSync(join(ROOT, 'covers', cover.file)) ||
+            !existsSync(join(ROOT, 'covers', 'thumbs', thumb(key)))) || reason?.length < 65 || !reason?.trim()) {
       fail(`Incomplete selection or invalid book data: ${question.id} / ${key}`);
     }
     if (!rows.has(key)) rows.set(key, []);
@@ -136,8 +153,7 @@ function TagPage({ id, mode, questions, relatedBooks }) {
       <div className="section-heading"><h2 id="tag-results">{label} {links.length}{isBooks ? '冊' : '問'}</h2></div>
       <ul className={isBooks ? "book-index" : "tag-results"} role="list">{links.map(item => <li key={item.key}>
         {isBooks ? <a className="book-index-link" href={`../../../${item.path}`}>
-          <img className="book-index-cover" src={`../../../covers/thumbs/${item.cover}`}
-            alt="" width="36" height="52" loading="lazy" decoding="async" />
+          <IndexCover cover={item.cover} root="../../../" />
           <div><h3>{item.title}</h3><p className="byline">{item.author}</p></div>
         </a> : <a href={`../../../${item.path}`}>{item.title}</a>}
       </li>)}</ul>
@@ -297,7 +313,7 @@ recentQuestionIds.forEach((id, index) => {
   }
 });
 const newQuestionIds = new Set(recentQuestionIds);
-const dailyChoices = dailyLead.filter(([id]) => !newQuestionIds.has(id));
+const dailyChoices = dailyLead.filter(([id]) => !newQuestionIds.has(id) && selections[id].every(({ book }) => thumb(book)));
 if (dailyChoices.length < 2) fail('Not enough previous questions for daily picks');
 const dateLabel = date => date.split('-').slice(1).map(Number).join('/');
 
@@ -307,18 +323,18 @@ function evenlySpaced(items, limit) {
 }
 
 function SampleQuestions() {
-  const sampleGroups = archive.map(g => [g, g.live.filter(q => !newQuestionIds.has(q.id))])
+  const sampleGroups = archive.map(g => [g, g.live.filter(q => !newQuestionIds.has(q.id) && sampleCover(q.id))])
     .filter(([, questions]) => questions.length);
   const examples = sampleGroups.map(([, questions]) => questions.find(q => q.id !== dailyChoices[0][0]))
     .filter(Boolean).slice(0, 3).map(q => editorialQuestion(q.id));
   const sampleData = sampleGroups.map(([g, questions]) => [
-    g.title, evenlySpaced(questions, 10).map(q => [q.id, q.text, thumb(selections[q.id][0].book)]),
+    g.title, evenlySpaced(questions, 10).map(q => [q.id, q.text, sampleCover(q.id)]),
   ]);
   return <section className="examples home-discover" aria-labelledby="examples-heading">
     <h2 id="examples-heading">たとえば、こんな問い</h2>
     <ul role="list">{examples.map(q => <li key={q.id}>
       <a className="example-link" href={`questions/${q.id}/`}>
-        <img className="example-cover" src={`covers/thumbs/${thumb(selections[q.id][0].book)}`} width="38" height="54" alt="" decoding="async" />
+        <img className="example-cover" src={`covers/thumbs/${sampleCover(q.id)}`} width="38" height="54" alt="" decoding="async" />
         <span><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></span>
       </a>
     </li>)}</ul>
@@ -489,7 +505,7 @@ function BookIndex() {
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
     <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
       <a className="book-index-link" href={`./${key}/`}>
-        <img className="book-index-cover" src={`../covers/thumbs/${thumb(key)}`} alt="" width="36" height="52" loading="lazy" decoding="async" />
+        <IndexCover cover={thumb(key)} root="../" />
         <div>
           <h2>{books[key].title}</h2>
           <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
@@ -540,15 +556,19 @@ function BookLinks({ book, detail = false }) {
 
 function BookCard({ entry }) {
   const key = entry.book, book = books[key];
+  const href = `../../books/${key}/`;
+  const titleId = 'selection-title-' + key;
+  const google = Boolean(covers[key].googleBooks);
+  const copy = <div className="book-copy">
+    <h3 id={titleId}>{google ? <a href={href}>{book.title}</a> : book.title}</h3>
+    <p className="byline">{credit(key)}</p>
+    <p className="blurb">{entry.reason}</p>
+  </div>;
   return <article id={'selection-' + key} className="book post-book">
-    <a className="post-book-main" href={`../../books/${key}/`} aria-labelledby={'selection-title-' + key}>
-      <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />
-      <div className="book-copy">
-        <h3 id={'selection-title-' + key}>{book.title}</h3>
-        <p className="byline">{credit(key)}</p>
-        <p className="blurb">{entry.reason}</p>
-      </div>
-    </a>
+    {google ? <div className="post-book-main"><GoogleCover id={key} className="cover" />{copy}</div>
+      : <a className="post-book-main" href={href} aria-labelledby={titleId}>
+        <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />{copy}
+      </a>}
     <div className="book-actions post-book-actions"><SaveBook id={key} /><BookLinks book={book} /></div>
   </article>;
 }
@@ -661,7 +681,8 @@ function BookDetail({ id }) {
   return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
     <Breadcrumbs name={book.title} path={path} book />
     <div className="hero book-detail-hero">
-      <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />
+      {covers[id].googleBooks ? <GoogleCover id={id} className="book-detail-cover" />
+        : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p>

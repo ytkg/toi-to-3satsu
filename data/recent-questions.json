@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-17",
   "ids": [
+    "friend-as-emergency-contact",
     "directions-different-route",
     "university-map",
     "name-of-legend",
@@ -15,6 +16,7 @@
     "games-without-a-scorekeeper": "2026-12-15",
     "university-map": "2026-12-16",
     "name-of-legend": "2026-12-16",
-    "directions-different-route": "2026-12-17"
+    "directions-different-route": "2026-12-17",
+    "friend-as-emergency-contact": "2026-12-17"
   }
 }

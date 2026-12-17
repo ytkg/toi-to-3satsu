@@ -452,3 +452,7 @@ a:has(>.arrow-label){text-decoration:none}
 .book-search-heading a{display:inline-flex;align-items:center;min-height:36px;font-size:.81rem}
 .book-pagination[hidden]{display:none}
 .book-pagination button:disabled{opacity:.5;cursor:default;text-decoration:none}
+
+.google-cover{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.16rem;font-size:.62rem;line-height:1.25}
+.google-cover img{display:block;max-width:100%;min-height:0;object-fit:contain}
+.book-detail-cover.google-cover img{width:100%;height:auto}

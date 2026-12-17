@@ -1093,6 +1093,11 @@
     "directions-different-route": [
       "map-landscape",
       "dialogue"
+    ],
+    "friend-as-emergency-contact": [
+      "care",
+      "friendship",
+      "solo-time"
     ]
   },
   "books": {
@@ -2034,6 +2039,11 @@
     "isbn-9784480075420": [
       "work-role",
       "care"
+    ],
+    "isbn-9784022950208": [
+      "family",
+      "decision",
+      "solo-time"
     ]
   }
 }

@@ -29,12 +29,14 @@ function paint() {
     const li = el('li');
     const link = el('a', 'book-index-link');
     link.href = `../${id}/`;
-    const image = el('img', 'book-index-cover');
-    image.src = `../../covers/thumbs/${cover}`;
-    image.alt = '';
-    image.width = 36;
-    image.height = 52;
-    image.loading = 'lazy';
+    const image = el(cover ? 'img' : 'span', 'book-index-cover');
+    if (cover) {
+      image.src = `../../covers/thumbs/${cover}`;
+      image.alt = '';
+      image.width = 36;
+      image.height = 52;
+      image.loading = 'lazy';
+    } else image.setAttribute('aria-hidden', 'true');
     const copy = el('div');
     copy.append(el('h2', '', title), el('p', 'byline', author));
     link.append(image, copy);

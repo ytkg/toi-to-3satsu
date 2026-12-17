@@ -1811,5 +1811,14 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480075420.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480075420/"
+  },
+  "isbn-9784022950208": {
+    "credit": "山田昌弘『結婚不要社会』（朝日新聞出版刊）",
+    "publisher": "朝日新聞出版",
+    "googleBooks": {
+      "image": "https://books.google.com/books/content?id=PjHZxQEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "url": "https://books.google.com/books?id=PjHZxQEACAAJ&source=gbs_ViewAPI"
+    },
+    "evidence": "https://developers.google.com/books/docs/dynamic-links"
   }
 }
