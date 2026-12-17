@@ -122,7 +122,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .examples li .example-link{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;gap:.65rem;min-height:72px;height:100%;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.3rem;font-size:.92rem;line-height:1.5;overflow-wrap:anywhere;text-decoration:none}
 .example-cover{display:block;width:38px;height:54px;object-fit:contain}
 .example-theme{display:block;margin-bottom:.13rem;font-size:.72rem;color:var(--muted)}
-.example-title{text-decoration:underline;text-underline-offset:.18em}
 .example-link:hover .example-title{color:var(--red)}
 .examples+.blog-index{margin-top:1rem}
 .post-book{scroll-margin-top:1rem}
@@ -205,7 +204,6 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 .more-context{margin:.1rem 0 0;color:var(--muted);font-size:.8rem}
 .book-detail-meta .tag-links{margin:.28rem 0 0}
 .tag-directory a{text-decoration:none}
-.tag-directory a span:first-child{text-decoration:underline;text-underline-offset:.2em}
 @media(min-width:50rem){.search-tools a{min-height:36px}}
 .tag-page .book-index>li:first-child{border-top:0}
 @media(min-width:50rem){.tag-page .book-index>li:nth-child(2){border-top:0}}
@@ -268,7 +266,6 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .archive-page .archive-theme summary{min-height:48px}
 .archive-page .archive-theme li+li{border-top:1px solid #cbd7cc}
 .archive-page .archive-theme li a{padding:.35rem .2rem}
-.question-post .more-questions a span{text-decoration:underline;text-underline-offset:.2em}
 .post-book-main{display:block;text-decoration:none}
 .post-book-main h3{text-decoration:underline;overflow-wrap:anywhere}
 .post-book-main:is(:hover,:focus-visible) h3{color:var(--red)}
@@ -292,7 +289,6 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 }
 @media(max-width:24rem){.mast-inner{flex-wrap:wrap;gap:0;padding:.45rem 0 .1rem}.mast-nav{flex-basis:100%;justify-content:flex-start}}
 .find-links a{display:grid;align-content:center;gap:.02rem;min-height:64px;text-decoration:none}
-.find-links a strong{text-decoration:underline;text-underline-offset:.18em}
 .find-links a span{font-size:.76rem;font-weight:400;line-height:1.5;color:#405a50}
 .find-links a:hover{background:#d5e4d5}
 .question-post .hero{margin:.6rem 0 1.1rem;padding:clamp(1rem,2.5vw,1.65rem);background:#f8edce;border-radius:.35rem}
@@ -320,7 +316,7 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .category-list ul,.category-results,.search-results,.home-moods ul{list-style:none;margin:0;padding:0}
 .category-list ul,.home-moods ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
 .category-list .category-link{min-height:53px;display:flex;align-items:center;justify-content:space-between;gap:.55rem;padding:.5rem .75rem;border:1px solid var(--line);background:#fffdf6;border-radius:.3rem;text-decoration:none}
-.category-link span:first-child{font-weight:650;text-decoration:underline;text-underline-offset:.15em}
+.category-link span:first-child{font-weight:650}
 .category-link span:last-child{white-space:nowrap;font-size:.78rem;color:var(--muted)}
 .category-list .category-link:hover{background:var(--mint)}
 .category-page .hero{padding-bottom:.9rem}
@@ -328,18 +324,18 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .category-results li,.search-results li{border-bottom:1px solid var(--line);scroll-margin-top:1rem}
 .category-results a,.search-results a{display:grid;gap:.05rem;align-content:center;min-height:46px;padding:.48rem .18rem;overflow-wrap:anywhere}
 .search-results a{text-decoration:none}
-.search-results a span{text-decoration:underline}
 .search-results a small{color:var(--muted);font-size:.76rem}
 :is(.category-results,.search-results) li:target{border-left:2px solid var(--red);background:#f8edce;padding-left:.5rem}
 #question-results{margin:.35rem 0 1.3rem;outline-offset:.25rem;scroll-margin-top:1rem}
 .pagination{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .85rem;margin:1.15rem 0 1.55rem;font-size:.88rem}
 .pagination :is(a,button){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .6rem;background:var(--control-fill);color:var(--ink);border:1px solid var(--control-edge);border-radius:.25rem}
-.pagination button{font:inherit;text-decoration:underline;cursor:pointer}
+.pagination a{text-decoration:none}
+.pagination button{font:inherit;cursor:pointer}
 .pagination [aria-current=page]{font-weight:700;background:var(--control-selected);border-color:var(--red);color:var(--red)}
 .pagination button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .home-moods a{height:100%;min-height:73px;display:grid;align-content:center;gap:.08rem;padding:.55rem .7rem;background:var(--lilac);border-radius:.3rem;text-decoration:none;line-height:1.46}
 .home-moods li:nth-child(2n) a{background:var(--mint)}
-.home-moods a strong{text-decoration:underline;text-underline-offset:.17em;font-size:.91rem}
+.home-moods a strong{font-size:.91rem}
 .home-moods a span{font-size:.76rem;color:var(--muted)}
 .same-category-link{color:var(--red);text-underline-offset:.18em}
 @media(max-width:32rem){.category-list ul{grid-template-columns:1fr}}
@@ -398,9 +394,7 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 
 /* Question rows share the same rhythm; only editorial reading order is numbered. */
 :is(.category-results,.search-results,.tag-results,.related-questions,.feature-order)>li{border-bottom:1px solid var(--line);padding:0}
-:is(.category-results,.search-results,.tag-results,.related-questions,.more-questions ul,.feature-order)>li>a{display:grid;align-content:center;min-height:44px;gap:.1rem;padding:.45rem .15rem;overflow-wrap:anywhere;text-decoration:underline}
-:is(.search-results,.more-questions ul)>li>a{text-decoration:none}
-:is(.search-results,.more-questions ul)>li>a>span,.home-new .example-title{text-decoration:underline;text-underline-offset:.22em}
+:is(.category-results,.search-results,.tag-results,.related-questions,.more-questions ul,.feature-order)>li>a{display:grid;align-content:center;min-height:44px;gap:.1rem;padding:.45rem .15rem;overflow-wrap:anywhere}
 .more-questions ul{gap:0 1.2rem}
 .more-questions .section-heading{border-bottom:0;margin-bottom:.3rem}
 @media(width < 50rem){.more-questions li+li{border-top:1px solid var(--line)}}
@@ -417,7 +411,7 @@ a:has(>.arrow-label){text-decoration:none}
 .reading-page .book-index>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem .6rem;align-items:center}
 .reading-toast{margin:.45rem 0;color:var(--red);font-size:.8rem}
 .related-questions.related-selections>li>a{text-decoration:none;padding-block:.58rem}
-.related-selection-title{text-decoration:underline;text-underline-offset:.22em;font-weight:650}
+.related-selection-title{font-weight:650}
 .related-selection-reason{font-size:.87rem;color:var(--muted);line-height:1.55}
 .lead-art-caption{grid-column:1/-1;margin:0;text-align:center;font-size:.73rem;color:var(--muted);line-height:1.4}
 
@@ -457,3 +451,12 @@ a:has(>.arrow-label){text-decoration:none}
 .google-cover{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.16rem;font-size:.62rem;line-height:1.25}
 .google-cover img{display:block;max-width:100%;min-height:0;object-fit:contain}
 .book-detail-cover.google-cover img{width:100%;height:auto}
+
+/* A whole clickable row uses a chevron; ordinary text links keep their underlines. */
+.wrap :is(.category-list,.category-results,.search-results,.tag-results,.related-questions,.more-questions,.feature-order,.tag-directory,.home-new,.home-discover,.home-browse,.book-index) li>a:any-link{
+  position:relative;padding-inline-end:1.4rem;text-decoration:none
+}
+.wrap :is(.category-list,.category-results,.search-results,.tag-results,.related-questions,.more-questions,.feature-order,.tag-directory,.home-new,.home-discover,.home-browse,.book-index) li>a:any-link::after{
+  content:"";position:absolute;inset-inline-end:.3rem;top:50%;width:.35rem;height:.35rem;
+  border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:translateY(-50%) rotate(45deg)
+}
