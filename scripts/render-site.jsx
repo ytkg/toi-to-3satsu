@@ -12,7 +12,7 @@ function versioned(src, file) {
   if (!revisions.has(file)) revisions.set(file, createHash('sha256').update(readFileSync(join(ROOT, file))).digest('hex').slice(0, 12));
   return `${src}?v=${revisions.get(file)}`;
 }
-const BASE = 'https://ytkg.github.io/toi-to-3satsu/';
+const BASE = 'https://3satsu.com/';
 const NAME = 'その問いに、3冊。';
 const HOME = 'ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。';
 const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
