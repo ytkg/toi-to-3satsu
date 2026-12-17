@@ -232,7 +232,7 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .lead-art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;align-content:center;gap:clamp(.55rem,1.4vw,1rem);min-width:0;padding:clamp(.85rem,3.3vw,2.3rem);background:#ead6a5}
 @media(min-width:50rem){.lead-art{grid-column:1;grid-row:1}}
 .lead-art a{display:block;border-radius:.15rem}
-.lead-art a:is(:hover,:focus-visible){outline:2px solid var(--green);outline-offset:4px}
+.lead-art a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
 .lead-art img{display:block;width:100%;max-height:clamp(6rem,17vw,12rem);aspect-ratio:4/5;object-fit:contain;object-position:center bottom;filter:drop-shadow(1px 3px 2px #3c25192b)}
 .editor-home :is(.home-discover,.home-new,.home-features){margin-top:clamp(1.45rem,4vw,3rem)}
 .editor-home :is(.home-discover,.home-new,.home-features)>h2,.feature-page .feature-intro h1{font-size:clamp(1.32rem,1.9vw,1.72rem);margin:.28rem 0 .65rem}

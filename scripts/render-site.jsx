@@ -629,7 +629,7 @@ function MoreQuestions({ q, group }) {
     const sharedTags = currentTags.filter(tag => tags.questions[id].includes(tag));
     const sharedBook = selections[id].find(e => ownBooks.has(e.book));
     const sameTheme = section.id === group.id;
-    return {other, sharedTags, sharedBook, sameTheme, theme: section.title, order,
+    return {other, sharedTags, sharedBook, sameTheme, order,
       score: sharedTags.length * 4 + Number(Boolean(sharedBook)) * 2 + Number(sameTheme)};
   }).sort((a, b) => b.score - a.score || a.order - b.order);
   const links = matches.slice(0, 3);
@@ -638,20 +638,10 @@ function MoreQuestions({ q, group }) {
     if (bridge) links[2] = bridge;
   }
   if (!links.length) return null;
-  const common = links[0].sharedTags.find(tag => links.every(link => link.sharedTags.includes(tag)));
   return <section className="more-questions" aria-labelledby="more-questions">
-    <div className="section-heading spotted-heading"><Spot art="tea-book" root="../../" className="small-spot" lazy /><h2 id="more-questions">次に読む問い</h2>
-      {common && <p className="more-context">共通タグ：{tags.labels[common]}</p>}
-    </div>
-    <ul role="list">{links.map(({ other, sharedTags, sharedBook, sameTheme, theme }) => <li key={other.id}>
-      <a href={`../${other.id}/`}>
-        {(!common || !sameTheme) && <small>{[
-          !sameTheme ? `カテゴリー：${theme}` : '',
-          !common && (sharedTags.length ? `タグ：${tags.labels[sharedTags[0]]}` :
-            sharedBook ? `共通の本：${books[sharedBook.book].title}` : theme),
-        ].filter(Boolean).join(' ／ ')}</small>}
-        <span>{other.text}</span>
-      </a>
+    <div className="section-heading spotted-heading"><Spot art="tea-book" root="../../" className="small-spot" lazy /><h2 id="more-questions">次に読む問い</h2></div>
+    <ul role="list">{links.map(({ other }) => <li key={other.id}>
+      <a href={`../${other.id}/`}>{other.text}</a>
     </li>)}</ul>
   </section>;
 }
