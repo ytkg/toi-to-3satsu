@@ -988,6 +988,10 @@
       "place",
       "reading",
       "language"
+    ],
+    "directions-different-route": [
+      "map-landscape",
+      "dialogue"
     ]
   },
   "books": {

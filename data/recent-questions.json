@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "ids": [
+    "directions-different-route",
     "university-map",
     "name-of-legend",
     "substitute-ingredient",
@@ -13,6 +14,7 @@
     "mountain-halfway-around": "2026-12-15",
     "games-without-a-scorekeeper": "2026-12-15",
     "university-map": "2026-12-16",
-    "name-of-legend": "2026-12-16"
+    "name-of-legend": "2026-12-16",
+    "directions-different-route": "2026-12-17"
   }
 }
