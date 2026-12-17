@@ -30,7 +30,13 @@
     "rest": "休む",
     "photo-memory": "写真と記憶",
     "map-landscape": "地図と地形",
-    "kitchen-improv": "台所の工夫"
+    "kitchen-improv": "台所の工夫",
+    "solo-time": "ひとりの時間",
+    "transit-wait": "移動と待ち時間",
+    "repair-and-reuse": "直して長く使う",
+    "food-memories": "食べものの記憶",
+    "neighborhood-shops": "小さな店と商店街",
+    "writing-prose": "文章を書く"
   },
   "questions": {
     "001": [
@@ -75,8 +81,8 @@
     ],
     "first-recipe": [
       "food",
-      "habit",
-      "kitchen-improv"
+      "kitchen-improv",
+      "food-memories"
     ],
     "whose-housework-standard": [
       "home",
@@ -84,7 +90,8 @@
     ],
     "taste-we-stop": [
       "food",
-      "memory"
+      "memory",
+      "food-memories"
     ],
     "emergency-ingredient": [
       "food",
@@ -125,7 +132,8 @@
     ],
     "020": [
       "work-role",
-      "home"
+      "home",
+      "solo-time"
     ],
     "021": [
       "work-role",
@@ -164,7 +172,8 @@
     ],
     "028": [
       "friendship",
-      "rest"
+      "rest",
+      "solo-time"
     ],
     "029": [
       "dialogue",
@@ -200,7 +209,8 @@
     ],
     "034": [
       "place",
-      "memory"
+      "memory",
+      "neighborhood-shops"
     ],
     "035": [
       "home",
@@ -237,7 +247,8 @@
     ],
     "shop-signs": [
       "place",
-      "memory"
+      "memory",
+      "neighborhood-shops"
     ],
     "first-hour-of-travel": [
       "travel",
@@ -245,7 +256,8 @@
     ],
     "city-between-shop-and-home": [
       "home",
-      "place"
+      "place",
+      "neighborhood-shops"
     ],
     "042": [
       "dialogue",
@@ -257,7 +269,8 @@
     ],
     "044": [
       "memory",
-      "habit"
+      "habit",
+      "writing-prose"
     ],
     "045": [
       "reading",
@@ -276,7 +289,8 @@
     ],
     "049": [
       "language",
-      "creativity"
+      "creativity",
+      "writing-prose"
     ],
     "050": [
       "reading",
@@ -296,8 +310,8 @@
     ],
     "recipe-reader": [
       "food",
-      "language",
-      "kitchen-improv"
+      "kitchen-improv",
+      "writing-prose"
     ],
     "052": [
       "money",
@@ -325,7 +339,8 @@
     ],
     "058": [
       "tools",
-      "money"
+      "money",
+      "repair-and-reuse"
     ],
     "059": [
       "money",
@@ -341,7 +356,8 @@
     ],
     "used-owner-marks": [
       "tools",
-      "memory"
+      "memory",
+      "repair-and-reuse"
     ],
     "first-earned-money": [
       "money",
@@ -376,7 +392,8 @@
     ],
     "067": [
       "time",
-      "rest"
+      "rest",
+      "solo-time"
     ],
     "069": [
       "failure",
@@ -388,7 +405,8 @@
     ],
     "071": [
       "time",
-      "rest"
+      "rest",
+      "transit-wait"
     ],
     "remembered-by-someone-else": [
       "memory",
@@ -539,7 +557,8 @@
     ],
     "renewed-use": [
       "tools",
-      "habit"
+      "habit",
+      "repair-and-reuse"
     ],
     "beginner-at-something-else": [
       "learning",
@@ -547,12 +566,13 @@
     ],
     "one-person-portion": [
       "food",
-      "home",
-      "kitchen-improv"
+      "kitchen-improv",
+      "solo-time"
     ],
     "repair-spot-light": [
       "tools",
-      "observe"
+      "observe",
+      "repair-and-reuse"
     ],
     "old-label-in-drawer": [
       "home",
@@ -568,7 +588,8 @@
     ],
     "rent-the-fix": [
       "money",
-      "tools"
+      "tools",
+      "repair-and-reuse"
     ],
     "equal-split-after-order": [
       "money",
@@ -621,7 +642,8 @@
     ],
     "voice-on-the-page": [
       "language",
-      "dialogue"
+      "dialogue",
+      "writing-prose"
     ],
     "outline-as-promise": [
       "reading",
@@ -645,7 +667,8 @@
     ],
     "share-a-solo-game": [
       "play",
-      "dialogue"
+      "dialogue",
+      "solo-time"
     ],
     "first-picture-in-the-museum": [
       "observe",
@@ -661,7 +684,8 @@
     ],
     "family-favorite-dish": [
       "family",
-      "food"
+      "food",
+      "food-memories"
     ],
     "friendship-good-news-first": [
       "friendship",
@@ -704,7 +728,7 @@
     "town-from-window": [
       "travel",
       "place",
-      "observe"
+      "transit-wait"
     ],
     "shared-trip-different": [
       "travel",
@@ -754,7 +778,7 @@
     "taste-name-journey": [
       "travel",
       "food",
-      "memory"
+      "food-memories"
     ],
     "public-vs-photo": [
       "place",
@@ -783,7 +807,8 @@
     ],
     "spending-to-keep-place": [
       "money",
-      "place"
+      "place",
+      "neighborhood-shops"
     ],
     "leave-the-last-ten-yen": [
       "money",
@@ -791,7 +816,8 @@
     ],
     "clock-cut-from-trip": [
       "time",
-      "travel"
+      "travel",
+      "transit-wait"
     ],
     "about-last-time": [
       "memory",
@@ -811,7 +837,8 @@
     ],
     "private-trial-first": [
       "decision",
-      "learning"
+      "learning",
+      "solo-time"
     ],
     "finished-something-at-work": [
       "work-role",
@@ -835,7 +862,8 @@
     ],
     "title-that-does-not-explain": [
       "language",
-      "creativity"
+      "creativity",
+      "writing-prose"
     ],
     "dictionary-entry-example": [
       "language",
@@ -847,11 +875,13 @@
     ],
     "deliberately-leave-a-trace": [
       "craft",
-      "memory"
+      "memory",
+      "repair-and-reuse"
     ],
     "lose-the-tool-learn-the-motion": [
       "tools",
-      "learning"
+      "learning",
+      "repair-and-reuse"
     ],
     "rule-you-choose-not-to-use": [
       "play",
@@ -918,7 +948,7 @@
     "last-bus-view": [
       "travel",
       "time",
-      "place"
+      "transit-wait"
     ],
     "address-of-a-bridge": [
       "place",
@@ -933,12 +963,12 @@
     "quiet-platform": [
       "travel",
       "time",
-      "observe"
+      "transit-wait"
     ],
     "changing-street-front": [
       "place",
       "observe",
-      "travel"
+      "neighborhood-shops"
     ],
     "footprint-on-path": [
       "nature",
@@ -1000,7 +1030,8 @@
     ],
     "a-eat-together": [
       "food",
-      "memory"
+      "memory",
+      "food-memories"
     ],
     "a-mukoda-home": [
       "home",
@@ -1037,7 +1068,8 @@
     ],
     "b-novelist": [
       "creativity",
-      "work-role"
+      "work-role",
+      "writing-prose"
     ],
     "b-old-new-work": [
       "craft",
@@ -1048,7 +1080,8 @@
     ],
     "being-read": [
       "reading",
-      "creativity"
+      "creativity",
+      "writing-prose"
     ],
     "body": [
       "friendship",
@@ -1124,7 +1157,8 @@
       "observe"
     ],
     "d-swallow": [
-      "travel"
+      "travel",
+      "transit-wait"
     ],
     "d-travelpower": [
       "travel"
@@ -1148,7 +1182,8 @@
       "failure"
     ],
     "e-own-time": [
-      "time"
+      "time",
+      "solo-time"
     ],
     "e-poplar": [
       "memory",
@@ -1156,7 +1191,8 @@
     ],
     "e-proust": [
       "memory",
-      "time"
+      "time",
+      "food-memories"
     ],
     "e-watermelon": [
       "seasons",
@@ -1186,7 +1222,8 @@
       "observe"
     ],
     "friend": [
-      "friendship"
+      "friendship",
+      "solo-time"
     ],
     "give": [
       "gift"
@@ -1235,14 +1272,16 @@
       "memory"
     ],
     "travel": [
-      "travel"
+      "travel",
+      "transit-wait"
     ],
     "under": [
       "care"
     ],
     "writing-reader": [
       "reading",
-      "language"
+      "language",
+      "writing-prose"
     ],
     "ue-liquid": [
       "money",
@@ -1265,7 +1304,8 @@
     ],
     "ua-craft-object": [
       "craft",
-      "tools"
+      "tools",
+      "repair-and-reuse"
     ],
     "ud-decidable": [
       "decision"
@@ -1310,7 +1350,8 @@
     ],
     "uc-shops": [
       "place",
-      "work-role"
+      "work-role",
+      "neighborhood-shops"
     ],
     "uc-far-town": [
       "place",
@@ -1330,7 +1371,7 @@
     "ua-utensils": [
       "tools",
       "food",
-      "kitchen-improv"
+      "repair-and-reuse"
     ],
     "ua-wallet": [
       "money"
@@ -1368,7 +1409,8 @@
     ],
     "ub-how-i-write": [
       "creativity",
-      "language"
+      "language",
+      "writing-prose"
     ],
     "uc-mountain-pocket": [
       "nature",
@@ -1397,7 +1439,8 @@
     ],
     "pa-table-night": [
       "food",
-      "family"
+      "family",
+      "food-memories"
     ],
     "pa-housework": [
       "home",
@@ -1405,7 +1448,8 @@
     ],
     "pa-localtaste": [
       "food",
-      "place"
+      "place",
+      "food-memories"
     ],
     "pa-jam": [
       "food",
@@ -1418,7 +1462,8 @@
     ],
     "pc-nameless-sign": [
       "observe",
-      "place"
+      "place",
+      "neighborhood-shops"
     ],
     "pc-comfortable-travel": [
       "travel"
@@ -1459,16 +1504,18 @@
       "family"
     ],
     "pa-fool-train": [
-      "travel"
+      "travel",
+      "transit-wait"
     ],
     "pa-unbuyable": [
       "food",
-      "memory",
-      "kitchen-improv"
+      "kitchen-improv",
+      "food-memories"
     ],
     "pc-galaxytrain": [
       "travel",
-      "creativity"
+      "creativity",
+      "transit-wait"
     ],
     "pd-notice": [
       "observe",
@@ -1488,11 +1535,13 @@
     ],
     "isbn-9784480685261": [
       "dialogue",
-      "language"
+      "language",
+      "writing-prose"
     ],
     "isbn-9784480512635": [
       "dialogue",
-      "language"
+      "language",
+      "writing-prose"
     ],
     "isbn-9784480684943": [
       "reading",
@@ -1504,7 +1553,8 @@
     ],
     "isbn-9784480440990": [
       "place",
-      "memory"
+      "memory",
+      "neighborhood-shops"
     ],
     "isbn-9784480684974": [
       "observe",
@@ -1516,7 +1566,8 @@
     ],
     "isbn-9784480684981": [
       "home",
-      "work-role"
+      "work-role",
+      "solo-time"
     ],
     "isbn-9784480684660": [
       "play",
@@ -1536,7 +1587,8 @@
     ],
     "isbn-9784103354116": [
       "tools",
-      "craft"
+      "craft",
+      "repair-and-reuse"
     ],
     "isbn-9784480512529": [
       "craft",
@@ -1608,7 +1660,8 @@
     ],
     "isbn-9784480440051": [
       "place",
-      "memory"
+      "memory",
+      "neighborhood-shops"
     ],
     "isbn-9784480685643": [
       "play",
@@ -1824,7 +1877,8 @@
     ],
     "isbn-9784480076083": [
       "place",
-      "work-role"
+      "work-role",
+      "neighborhood-shops"
     ],
     "isbn-9784480075970": [
       "work-role",
