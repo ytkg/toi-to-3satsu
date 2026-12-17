@@ -34,7 +34,7 @@
       if (y <= height) {
         setTucked(false);
         edge = y;
-      } else if (tucked ? edge - y >= 14 : y - edge >= 14) {
+      } else if (tucked ? edge - y >= 14 : y - Math.max(edge, height) >= 32) {
         setTucked(!tucked);
         edge = y;
       } else {

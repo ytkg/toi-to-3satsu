@@ -282,7 +282,7 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
  .mast .brand{font-size:clamp(1.06rem,4.2vw,1.28rem)}
  .mast-inner{gap:.4rem}
  .mast-nav{gap:0}
- .mast-nav a{font-size:.73rem;padding-inline:.13rem}
+ .mast-nav a{font-size:.73rem;padding-inline:.3rem}
  .editor-lead{grid-template-columns:1fr}
  .lead-copy{grid-row:1}
  .lead-art{grid-row:2;justify-content:center;grid-template-columns:repeat(3,minmax(0,5.15rem));padding:.92rem 1rem;gap:.9rem}
@@ -438,6 +438,7 @@ a:has(>.arrow-label){text-decoration:none}
 
 .heart-icon{display:block;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
 .mast-nav .mast-reading{width:44px;flex:none;padding-inline:0}
+@media(max-width:49.99rem){.mast-nav .mast-reading{width:32px}}
 :is(.mast-reading[aria-current=page],.save-book[aria-pressed=true]) .heart-icon{fill:currentColor}
 .book-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:.4rem;min-width:0}
 .book-actions .book-links{grid-row:1;grid-column:1;margin:0}
