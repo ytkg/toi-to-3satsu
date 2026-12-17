@@ -98,6 +98,22 @@
       {
         "id": "substitute-ingredient",
         "text": "足りない材料を代えたとき、どこから別の料理になる？"
+      },
+      {
+        "id": "taste-left-in-pan",
+        "text": "鍋の底に少しだけ残ったものを、わざわざ食べるのはなぜ？"
+      },
+      {
+        "id": "recipe-leaves-out",
+        "text": "昔の料理の本に「適量」とだけあったら、何を頼りに作る？"
+      },
+      {
+        "id": "keep-broken-kitchen-tool",
+        "text": "同じ道具を買い直せるのに、直して使いたいのはどんなとき？"
+      },
+      {
+        "id": "old-meal-for-guests",
+        "text": "昔ならごちそうだった料理を、今の客に出すなら何を添える？"
       }
     ]
   },
@@ -180,6 +196,22 @@
       {
         "id": "leave-the-last-ten-yen",
         "text": "少額すぎて回収しなかった立て替えを、あとから気にするのはなぜ？"
+      },
+      {
+        "id": "goods-not-stocked",
+        "text": "売り切れが減るなら、少し高くなるのは仕方ない？"
+      },
+      {
+        "id": "why-pay-for-free-place",
+        "text": "自分は使わない図書館にも、お金を出していいと思うのはいつ？"
+      },
+      {
+        "id": "delivery-once-a-week",
+        "text": "配達が週に一度になったら、まず何を買い置きする？"
+      },
+      {
+        "id": "mutual-aid-with-small-fee",
+        "text": "共同の活動に少しだけ会費を払うと、何が変わる？"
       }
     ]
   },
@@ -262,6 +294,46 @@
       {
         "id": "new-colleague-obvious-questions",
         "text": "入ったばかりの人にしか聞けない質問を、職場はどうすれば聞き逃さずに済む？"
+      },
+      {
+        "id": "when-standard-work-stops",
+        "text": "作業手順は変わっていないのに、仕事が前よりしんどいのはなぜ？"
+      },
+      {
+        "id": "feedback-right-away",
+        "text": "失敗した直後に言ってほしいことと、次の日に聞きたいことは違う？"
+      },
+      {
+        "id": "who-notices-the-unseen",
+        "text": "職場の小さな困りごとを、最初に仕事として数えるのは誰？"
+      },
+      {
+        "id": "first-job-introduction",
+        "text": "名刺に書いていない自分の仕事を、新しく来た人にどう伝える？"
+      },
+      {
+        "id": "unlearn-old-success",
+        "text": "新人のころうまくいったやり方を、いつ手放せばいい？"
+      },
+      {
+        "id": "practice-not-more-time",
+        "text": "練習の時間を増やせないなら、先に何を減らす？"
+      },
+      {
+        "id": "real-work-over-small-help",
+        "text": "「気が利くね」と言われ続ける作業は、いつ分担したほうがいい？"
+      },
+      {
+        "id": "saying-cannot-in-meeting",
+        "text": "会議で「それはできません」と言ったあと、何を伝えると話が進む？"
+      },
+      {
+        "id": "asking-better-question-at-site",
+        "text": "現場に初めて行った人が聞くなら、どんな「なぜ」が役に立つ？"
+      },
+      {
+        "id": "quiet-person-knows-work",
+        "text": "やり方を教わるとき、いちばんうまい人より説明が下手な人に聞く意味はある？"
       }
     ]
   },
@@ -352,6 +424,34 @@
       {
         "id": "walk-away-from-explanation",
         "text": "説明すれば理解してもらえそうでも、あえて自分の選択を説明しないことはある？"
+      },
+      {
+        "id": "accept-or-leave-invitation",
+        "text": "誘いを断る理由を言わなくてもいい関係って、どうやってできる？"
+      },
+      {
+        "id": "bad-day-words",
+        "text": "「大丈夫？」に「大丈夫」と返したあとでも、話を聞いてもらえる？"
+      },
+      {
+        "id": "friendship-by-quietness",
+        "text": "黙っていても気まずくない相手には、どこまで気を遣っている？"
+      },
+      {
+        "id": "feel-small-in-group",
+        "text": "好きな集まりなのに、毎回帰ると少し疲れるのはなぜ？"
+      },
+      {
+        "id": "words-after-hurt",
+        "text": "謝られたあとも、傷ついたことを話したいのはわがまま？"
+      },
+      {
+        "id": "make-space-before-answer",
+        "text": "相手の話をわかった気にならないために、聞き返せる一言は何？"
+      },
+      {
+        "id": "who-gets-to-name-household",
+        "text": "家族じゃない人と一緒に暮らすとき、最初に決めておくことは何？"
       }
     ]
   },
@@ -430,6 +530,18 @@
       {
         "id": "friend-as-emergency-contact",
         "text": "一人暮らしの緊急連絡先に友だちの名前を書くとしたら、何をお願いすることになる？"
+      },
+      {
+        "id": "chores-after-moving-in",
+        "text": "一緒に住み始めて初めて「これも家事だったのか」と気づくのは何？"
+      },
+      {
+        "id": "how-to-help-across-days",
+        "text": "付き添いが終わった翌日に、何を一人でやらなくていいようにしたい？"
+      },
+      {
+        "id": "visiting-parents-for-no-reason",
+        "text": "用事がないのに実家に帰る日を、自分で決めていいと思えるのはいつ？"
       }
     ]
   },
@@ -556,6 +668,42 @@
       {
         "id": "directions-different-route",
         "text": "駅から家までの道を人に教えるとき、なぜ自分が歩く道を選ばないことがある？"
+      },
+      {
+        "id": "wait-and-see-travel",
+        "text": "乗り継ぎの時間が長い駅で、どんなとき改札の外に出る？"
+      },
+      {
+        "id": "shop-vacant-floor",
+        "text": "店が閉まっても、元の店の名前で待ち合わせをするのはなぜ？"
+      },
+      {
+        "id": "heard-of-haunted-place",
+        "text": "怖い話を聞いた場所を昼に歩くと、どこから景色が変わる？"
+      },
+      {
+        "id": "town-story-kept-and-told",
+        "text": "町の由来を案内板の一枚に書くなら、どの話を残す？"
+      },
+      {
+        "id": "city-through-product",
+        "text": "その街のことを、観光名所ではなく一つの商品から知るなら？"
+      },
+      {
+        "id": "listening-to-a-place",
+        "text": "知らない街に着いたら、何の音から「ここに来た」と感じる？"
+      },
+      {
+        "id": "one-store-same-seat",
+        "text": "通い慣れた店でいつもの席に座れないと、何を失った気がする？"
+      },
+      {
+        "id": "walk-disputed-tour-map",
+        "text": "観光案内のおすすめルートを、住んでいる人はどう直す？"
+      },
+      {
+        "id": "what-old-boundary-stays",
+        "text": "地図から境目が消えても、どんなことで「向こう側」だとわかる？"
       }
     ]
   },
@@ -650,6 +798,34 @@
       {
         "id": "mountain-halfway-around",
         "text": "頂上まで行かずに折り返した山でも、次に来たくなるのはなぜ？"
+      },
+      {
+        "id": "noting-one-sign-of-season",
+        "text": "毎年同じものを観察して、変わってきたと判断するには何年分いる？"
+      },
+      {
+        "id": "when-pet-chooses-room",
+        "text": "動物のために居場所を整えたのに、別の場所を選ばれたらどうする？"
+      },
+      {
+        "id": "field-notes-with-nothing",
+        "text": "見たかった生きものがいなかった日は、観察ノートに何を書く？"
+      },
+      {
+        "id": "season-without-produce",
+        "text": "季節のものを食べているつもりで、どこまで暦を買っている？"
+      },
+      {
+        "id": "care-wild-being-or-back-off",
+        "text": "動物の様子を何もせず見ているだけでも、世話をしていると言える？"
+      },
+      {
+        "id": "notice-nonhuman-scale",
+        "text": "同じ道を人ではない生きものの速さで見たら、どこが遠い？"
+      },
+      {
+        "id": "noticing-heat-later",
+        "text": "暑くなったと実感するのは、温度計を見たときより前？"
       }
     ]
   },
@@ -728,6 +904,78 @@
       {
         "id": "no-favorite-book",
         "text": "好きな本を一冊だけ聞かれると、実際に好きな本より説明しやすい本を選んでしまう？"
+      },
+      {
+        "id": "when-questions-not-answers",
+        "text": "答えは知っているのに、もう一度聞きたくなる質問はある？"
+      },
+      {
+        "id": "ask-in-another-language",
+        "text": "外国語で助けを求めるとき、正しい文より先に覚えたいのは何？"
+      },
+      {
+        "id": "version-of-a-story",
+        "text": "同じ昔話を語る土地が二つあるなら、どちらが本物？"
+      },
+      {
+        "id": "tell-someone-why-book",
+        "text": "本をすすめるとき、自分の話をどこまでしていい？"
+      },
+      {
+        "id": "books-that-travel-homes",
+        "text": "引っ越しの箱に入れたままの本を、また次の家に持っていくのはなぜ？"
+      },
+      {
+        "id": "notes-from-next-reader",
+        "text": "前の持ち主の書き込みは、読む邪魔になる？ それとも案内になる？"
+      },
+      {
+        "id": "name-what-you-like",
+        "text": "「好きだけどうまく言えない」を、誰かに伝えるなら何を見せる？"
+      },
+      {
+        "id": "diary-start-small",
+        "text": "日記の一行目は、起きたことと、いちばん気になったことのどっちから書く？"
+      },
+      {
+        "id": "new-voice-on-reread",
+        "text": "何度も読んだ話で、前は気にしなかった脇役を急に好きになるのはなぜ？"
+      },
+      {
+        "id": "sounds-before-meanings",
+        "text": "知らない言葉の詩を、意味がわかる前から好きになれる？"
+      },
+      {
+        "id": "strange-beings-whose-story",
+        "text": "怪物の側から語り直したとき、元の話でいちばん怖かったのは誰になる？"
+      },
+      {
+        "id": "when-translation-added-footnote",
+        "text": "訳文を読んでいて、注釈よりも原文を見たくなるのはどんなとき？"
+      },
+      {
+        "id": "borrowed-expression-in-texts",
+        "text": "誰かの口癖をメッセージに書くと、知らない相手にも通じる？"
+      },
+      {
+        "id": "return-reading-a-sentence",
+        "text": "同じ一文を何度も読むのは、まだ意味がわからないときだけ？"
+      },
+      {
+        "id": "honest-words-without-story",
+        "text": "話を面白くするために足した一言は、どこから作り話になる？"
+      },
+      {
+        "id": "keep-book-after-reading",
+        "text": "読み終えた本を人に渡すとき、どんな本だけは手元に残す？"
+      },
+      {
+        "id": "describe-clothes-without-style",
+        "text": "「その服、似合ってる」以外で、本当に見えたことを一つ伝えるなら？"
+      },
+      {
+        "id": "stories-kids-dont-remember",
+        "text": "子どものころ好きだった話は、筋を忘れたらもう自分の一部じゃない？"
       }
     ]
   },
@@ -842,6 +1090,38 @@
       {
         "id": "beginner-at-something-else",
         "text": "得意なことをやってきた人ほど、別のことの初心者に戻るのが怖い？"
+      },
+      {
+        "id": "first-look-without-caption",
+        "text": "隣に並ぶ二つの作品は、離して見ると違って見える？"
+      },
+      {
+        "id": "change-rule-after-game",
+        "text": "負けた人が次も遊べるようにルールを変えるのは、ずるい？"
+      },
+      {
+        "id": "learn-with-wrong-tool",
+        "text": "道具が足りないとき、代わりのものを使って初めて覚えられることはある？"
+      },
+      {
+        "id": "teach-after-teacher",
+        "text": "教わったやり方を人に教えるとき、どこを変えてもかまわない？"
+      },
+      {
+        "id": "why-call-it-practice",
+        "text": "趣味を「練習」と呼び始めると、遊ぶ日はどこへ行く？"
+      },
+      {
+        "id": "why-same-painting-again",
+        "text": "美術館で前にも見た絵に会いに行くのは、何を確かめたいから？"
+      },
+      {
+        "id": "beginners-playing-where",
+        "text": "初心者が一人で混ざっても楽しい遊び場には、どんな決まりがある？"
+      },
+      {
+        "id": "choose-first-audience",
+        "text": "作りかけのものを初めて見せる相手は、詳しい人と親しい人のどっちがいい？"
       }
     ]
   },
@@ -928,6 +1208,10 @@
       {
         "id": "about-last-time",
         "text": "毎年やっていたことの最後の年を、そのときにはなぜ覚えておけない？"
+      },
+      {
+        "id": "save-unsent-message",
+        "text": "送らなかったメッセージを、あとで自分のために読み返すことはある？"
       }
     ]
   },
@@ -1006,6 +1290,30 @@
       {
         "id": "university-map",
         "text": "大学を偏差値ではなく、やりたいことで地図にすると、どこが近くなる？"
+      },
+      {
+        "id": "small-test-big-choice",
+        "text": "進路を決める前に、一週間だけ試せるなら何を試したい？"
+      },
+      {
+        "id": "whose-ambition",
+        "text": "「自分で決めた」と思っていた進路に、誰の言葉が残っている？"
+      },
+      {
+        "id": "try-hobby-after-work",
+        "text": "好きなことを仕事にできるとして、先に「仕事にしない日」を残す？"
+      },
+      {
+        "id": "wrong-turn-with-company",
+        "text": "道を間違えたとき、一緒にいる人にいつ打ち明ける？"
+      },
+      {
+        "id": "choose-school-on-normal-day",
+        "text": "学校見学で、特別な説明会より普通の一日を見たいのはなぜ？"
+      },
+      {
+        "id": "research-stop-when-not-sure",
+        "text": "調べものを終えていいのは、疑問がなくなったとき？"
       }
     ]
   }

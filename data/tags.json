@@ -1098,6 +1098,315 @@
       "care",
       "friendship",
       "solo-time"
+    ],
+    "taste-left-in-pan": [
+      "food",
+      "kitchen-improv"
+    ],
+    "recipe-leaves-out": [
+      "kitchen-improv",
+      "learning"
+    ],
+    "goods-not-stocked": [
+      "prices-and-value",
+      "money"
+    ],
+    "why-pay-for-free-place": [
+      "money",
+      "borrow-and-return"
+    ],
+    "when-standard-work-stops": [
+      "work-role",
+      "rest"
+    ],
+    "feedback-right-away": [
+      "failure",
+      "teaching-and-handover"
+    ],
+    "who-notices-the-unseen": [
+      "work-role",
+      "care"
+    ],
+    "first-job-introduction": [
+      "work-role",
+      "dialogue"
+    ],
+    "unlearn-old-success": [
+      "work-role",
+      "learning"
+    ],
+    "when-questions-not-answers": [
+      "language",
+      "listening"
+    ],
+    "ask-in-another-language": [
+      "language-study",
+      "dialogue"
+    ],
+    "accept-or-leave-invitation": [
+      "friendship",
+      "dialogue"
+    ],
+    "bad-day-words": [
+      "listening",
+      "care"
+    ],
+    "friendship-by-quietness": [
+      "friendship",
+      "solo-time"
+    ],
+    "chores-after-moving-in": [
+      "family",
+      "housework-rhythm"
+    ],
+    "how-to-help-across-days": [
+      "care",
+      "family"
+    ],
+    "wait-and-see-travel": [
+      "travel",
+      "transit-wait"
+    ],
+    "shop-vacant-floor": [
+      "place",
+      "neighborhood-shops"
+    ],
+    "heard-of-haunted-place": [
+      "myths-and-legends",
+      "travel"
+    ],
+    "town-story-kept-and-told": [
+      "place",
+      "myths-and-legends"
+    ],
+    "version-of-a-story": [
+      "myths-and-legends",
+      "language"
+    ],
+    "city-through-product": [
+      "place",
+      "travel"
+    ],
+    "noting-one-sign-of-season": [
+      "nature",
+      "seasons"
+    ],
+    "when-pet-chooses-room": [
+      "nature",
+      "home"
+    ],
+    "field-notes-with-nothing": [
+      "nature",
+      "observe"
+    ],
+    "season-without-produce": [
+      "food",
+      "seasons"
+    ],
+    "tell-someone-why-book": [
+      "reading",
+      "dialogue"
+    ],
+    "books-that-travel-homes": [
+      "reading",
+      "home"
+    ],
+    "notes-from-next-reader": [
+      "reading",
+      "reading-again"
+    ],
+    "name-what-you-like": [
+      "dialogue",
+      "language"
+    ],
+    "diary-start-small": [
+      "writing-prose",
+      "daily-records"
+    ],
+    "new-voice-on-reread": [
+      "reading-again",
+      "reading"
+    ],
+    "sounds-before-meanings": [
+      "language",
+      "reading"
+    ],
+    "first-look-without-caption": [
+      "museum-looking",
+      "observe"
+    ],
+    "change-rule-after-game": [
+      "play",
+      "rules-and-games"
+    ],
+    "learn-with-wrong-tool": [
+      "tools",
+      "learning"
+    ],
+    "teach-after-teacher": [
+      "teaching-and-handover",
+      "craft"
+    ],
+    "why-call-it-practice": [
+      "play",
+      "habit"
+    ],
+    "save-unsent-message": [
+      "daily-records",
+      "memory"
+    ],
+    "small-test-big-choice": [
+      "career-choices",
+      "decision"
+    ],
+    "whose-ambition": [
+      "career-choices",
+      "decision"
+    ],
+    "keep-broken-kitchen-tool": [
+      "repair-and-reuse",
+      "tools"
+    ],
+    "old-meal-for-guests": [
+      "food-memories",
+      "food"
+    ],
+    "delivery-once-a-week": [
+      "housework-rhythm",
+      "prices-and-value"
+    ],
+    "mutual-aid-with-small-fee": [
+      "money",
+      "care"
+    ],
+    "practice-not-more-time": [
+      "learning",
+      "habit"
+    ],
+    "real-work-over-small-help": [
+      "work-role",
+      "housework-rhythm"
+    ],
+    "saying-cannot-in-meeting": [
+      "work-role",
+      "dialogue"
+    ],
+    "asking-better-question-at-site": [
+      "listening",
+      "observe"
+    ],
+    "quiet-person-knows-work": [
+      "teaching-and-handover",
+      "learning"
+    ],
+    "feel-small-in-group": [
+      "friendship",
+      "rest"
+    ],
+    "words-after-hurt": [
+      "dialogue",
+      "listening"
+    ],
+    "visiting-parents-for-no-reason": [
+      "family",
+      "home"
+    ],
+    "make-space-before-answer": [
+      "listening",
+      "dialogue"
+    ],
+    "listening-to-a-place": [
+      "travel",
+      "place"
+    ],
+    "one-store-same-seat": [
+      "neighborhood-shops",
+      "home"
+    ],
+    "walk-disputed-tour-map": [
+      "travel",
+      "map-landscape"
+    ],
+    "what-old-boundary-stays": [
+      "place",
+      "map-landscape",
+      "myths-and-legends"
+    ],
+    "strange-beings-whose-story": [
+      "myths-and-legends",
+      "reading"
+    ],
+    "care-wild-being-or-back-off": [
+      "nature",
+      "care"
+    ],
+    "notice-nonhuman-scale": [
+      "nature",
+      "observe"
+    ],
+    "noticing-heat-later": [
+      "seasons",
+      "observe"
+    ],
+    "who-gets-to-name-household": [
+      "home",
+      "housework-rhythm"
+    ],
+    "when-translation-added-footnote": [
+      "reading",
+      "language-study"
+    ],
+    "borrowed-expression-in-texts": [
+      "language",
+      "dialogue"
+    ],
+    "return-reading-a-sentence": [
+      "reading-again",
+      "reading"
+    ],
+    "honest-words-without-story": [
+      "writing-prose",
+      "language"
+    ],
+    "keep-book-after-reading": [
+      "reading",
+      "letting-go"
+    ],
+    "describe-clothes-without-style": [
+      "language",
+      "dialogue"
+    ],
+    "stories-kids-dont-remember": [
+      "reading-again",
+      "memory"
+    ],
+    "why-same-painting-again": [
+      "museum-looking",
+      "reading-again"
+    ],
+    "beginners-playing-where": [
+      "rules-and-games",
+      "learning"
+    ],
+    "choose-first-audience": [
+      "work-in-progress",
+      "creativity"
+    ],
+    "try-hobby-after-work": [
+      "work-role",
+      "career-choices"
+    ],
+    "wrong-turn-with-company": [
+      "travel",
+      "failure"
+    ],
+    "choose-school-on-normal-day": [
+      "career-choices",
+      "learning"
+    ],
+    "research-stop-when-not-sure": [
+      "decision",
+      "learning"
     ]
   },
   "books": {

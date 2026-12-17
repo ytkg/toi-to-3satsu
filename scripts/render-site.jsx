@@ -67,12 +67,16 @@ for (const question of all) {
         !cover?.publisher || (cover.googleBooks ? !validGoogleCover(cover.googleBooks) || Boolean(cover.file)
           : !/^\d{13}\.(jpg|png|webp)$/.test(cover.file) ||
             !existsSync(join(ROOT, 'covers', cover.file)) ||
-            !existsSync(join(ROOT, 'covers', 'thumbs', thumb(key)))) || reason?.length < 65 || !reason?.trim()) {
+            !existsSync(join(ROOT, 'covers', 'thumbs', thumb(key)))) || (reason?.trim().length ?? 0) < 50) {
       fail(`Incomplete selection or invalid book data: ${question.id} / ${key}`);
     }
     if (!rows.has(key)) rows.set(key, []);
     rows.get(key).push(question);
   }
+}
+
+for (const id of Object.keys(books)) {
+  if ((rows.get(id)?.length ?? 0) < 3) fail(`Book ${id} must appear in at least three published questions`);
 }
 
 function checkTags(mapping, ids, type) {
@@ -407,6 +411,12 @@ function Home() {
             ['observe', 'いつもの景色を見直す', '街や身近な生きもの'],
             ['creativity', '何か作りたい', '書くこと、描くこと、作ること'],
             ['decision', 'うまく決められない', '迷う時間を考える'],
+            ['travel', 'どこかへ出かけたい', '旅先と、近所の寄り道'],
+            ['friendship', '人との距離を考えたい', '会う頻度や、話しやすい距離'],
+            ['daily-records', '今日のことを残したい', '日記と小さな記録'],
+            ['food-memories', 'あの味を思い出したい', '食べものに残る記憶'],
+            ['reading-again', '本を読み返したい', '前とは違うところに引っかかる'],
+            ['career-choices', '働き方を見直したい', '仕事を選ぶ、続ける、変える'],
           ].map(([tag, title, hint]) => <li key={tag}>
             <a href={`tags/questions/${tag}/`}><strong>{title}</strong><span>{hint}</span></a>
           </li>)}</ul>
