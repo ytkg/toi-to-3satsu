@@ -189,7 +189,7 @@ function Seo({ path, title, description, retired = false }) {
       <meta property="og:url" content={BASE + path} />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content={NAME} />
-      <meta property="og:image" content={BASE + 'assets/ogp.png'} />
+      <meta property="og:image" content={versioned(BASE + 'assets/ogp.png', 'assets/ogp.png')} />
       <meta property="og:image:type" content="image/png" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />

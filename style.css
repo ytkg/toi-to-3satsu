@@ -184,7 +184,7 @@ h1{font-size:clamp(1.75rem,3.75vw,2.8rem);margin:0;font-weight:700;letter-spacin
 
 .more-questions{margin:1.35rem 0 0}
 .more-questions ul{display:grid;gap:.35rem 1.2rem;list-style:none;margin:0;padding:0}
-.more-questions a{display:grid;min-height:44px;gap:.12rem;padding:.45rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;text-decoration:none}
+.more-questions a{display:grid;min-height:44px;gap:.12rem;padding:.45rem 0;overflow-wrap:anywhere;text-decoration:none}
 .more-questions small{color:var(--muted);font-size:.76rem}
 .tag-jumps{display:flex;flex-wrap:wrap;gap:0 1rem;margin:0 0 .65rem}
 .tag-jumps a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
@@ -397,12 +397,13 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 }
 
 /* Question rows share the same rhythm; only editorial reading order is numbered. */
-:is(.category-results,.search-results,.tag-results,.related-questions,.more-questions ul,.feature-order)>li{border-bottom:1px solid var(--line);padding:0}
+:is(.category-results,.search-results,.tag-results,.related-questions,.feature-order)>li{border-bottom:1px solid var(--line);padding:0}
 :is(.category-results,.search-results,.tag-results,.related-questions,.more-questions ul,.feature-order)>li>a{display:grid;align-content:center;min-height:44px;gap:.1rem;padding:.45rem .15rem;overflow-wrap:anywhere;text-decoration:underline}
 :is(.search-results,.more-questions ul)>li>a{text-decoration:none}
 :is(.search-results,.more-questions ul)>li>a>span,.home-new .example-title{text-decoration:underline;text-underline-offset:.22em}
 .more-questions ul{gap:0 1.2rem}
-.more-questions li>a{border-bottom:0}
+.more-questions .section-heading{border-bottom:0;margin-bottom:.3rem}
+@media(width < 50rem){.more-questions li+li{border-top:1px solid var(--line)}}
 
 /* Keep an arrow in the same underlined text run as its label. */
 a:has(>.arrow-label){text-decoration:none}
