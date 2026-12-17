@@ -513,15 +513,26 @@ function BookIndex() {
     </div>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
-    <ul className="book-index" role="list">{keys.map(key => <li id={'book-' + key} key={key}>
-      <a className="book-index-link" href={`./${key}/`}>
-        <IndexCover cover={thumb(key)} root="../" />
-        <div>
-          <h2>{books[key].title}</h2>
-          <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
-        </div>
-      </a>
-    </li>)}</ul>
+    <ul className="book-index" role="list">{keys.map(key => {
+      const google = covers[key].googleBooks;
+      return <li id={'book-' + key} key={key}>
+        <a className="book-index-link" href={`./${key}/`}>
+          {google
+            ? <img className="book-index-cover" src={google.image} alt="" width="36" height="52"
+                loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+            : <IndexCover cover={thumb(key)} root="../" />}
+          <div>
+            <h2>{books[key].title}</h2>
+            <p className="byline"><span className="book-author">{books[key].author}</span> <span aria-hidden="true">／</span> {rows.get(key).length}の問い</p>
+          </div>
+        </a>
+        {google && <p className="byline" style={{marginInlineStart: 'calc(36px + .7rem)'}}>
+          <a href={google.url} target="_blank" rel="noopener">
+            Google Books<span className="sr">で『{books[key].title}』を見る（別タブで開く）</span>
+          </a>
+        </p>}
+      </li>;
+    })}</ul>
     <nav className="pagination book-pagination" aria-label="本一覧のページ" hidden>
       <button id="books-prev" type="button">前へ</button>
       <span id="books-page"></span>
@@ -630,12 +641,12 @@ function MoreQuestions({ q, group }) {
   const common = links[0].sharedTags.find(tag => links.every(link => link.sharedTags.includes(tag)));
   return <section className="more-questions" aria-labelledby="more-questions">
     <div className="section-heading spotted-heading"><Spot art="tea-book" root="../../" className="small-spot" lazy /><h2 id="more-questions">次に読む問い</h2>
-      {common && <p className="more-context">タグ「{tags.labels[common]}」から</p>}
+      {common && <p className="more-context">共通タグ：{tags.labels[common]}</p>}
     </div>
     <ul role="list">{links.map(({ other, sharedTags, sharedBook, sameTheme, theme }) => <li key={other.id}>
       <a href={`../${other.id}/`}>
         {(!common || !sameTheme) && <small>{[
-          !sameTheme ? theme : '',
+          !sameTheme ? `カテゴリー：${theme}` : '',
           !common && (sharedTags.length ? `タグ：${tags.labels[sharedTags[0]]}` :
             sharedBook ? `共通の本：${books[sharedBook.book].title}` : theme),
         ].filter(Boolean).join(' ／ ')}</small>}
