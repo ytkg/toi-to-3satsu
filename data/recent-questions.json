@@ -97,5 +97,10 @@
     "choose-school-on-normal-day": "2026-12-17",
     "research-stop-when-not-sure": "2026-12-17",
     "seeds-try-again": "2026-12-18"
+  },
+  "featured": {
+    "forQuestion": "seeds-try-again",
+    "id": "006",
+    "teaser": "早く済ませたぶん、手元に残るはずの時間。いつの間に何で埋まったのか、時計を見ないで考える3冊です。"
   }
 }

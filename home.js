@@ -9,24 +9,6 @@ function restoreArchiveLink() {
   return false;
 }
 
-function showDailyLead() {
-  // Midnight UTC is 09:00 in Japan, when the new question is published.
-  const jstDay = Math.floor(Date.now() / 86400000);
-  const [id, question, teaser, coverBooks] = home.daily[jstDay % home.daily.length];
-  const leadLink = document.querySelector('.lead-link');
-  const url = `questions/${id}/`;
-  if (leadLink.getAttribute('href') === url) return;
-  document.getElementById('editor-lead-title').textContent = question;
-  document.querySelector('.lead-teaser').textContent = teaser;
-  document.querySelectorAll('.lead-art a').forEach((link, i) => {
-    const [book, title, cover] = coverBooks[i];
-    link.href = `books/${book}/`;
-    const image = link.querySelector('img');
-    image.src = `covers/editorial/${cover}`;
-    image.alt = title;
-  });
-  leadLink.setAttribute('href', url);
-}
 function shuffleExamples() {
   const examples = [...document.querySelectorAll('.example-link')];
   const memoryKey = '3satsu:recent-examples';
@@ -56,16 +38,10 @@ function shuffleExamples() {
   });
   try { sessionStorage.setItem(memoryKey, JSON.stringify(chosen)); } catch { /* Storage is optional. */ }
 }
-if (!restoreArchiveLink()) {
-  showDailyLead();
-  shuffleExamples();
-}
+if (!restoreArchiveLink()) shuffleExamples();
 window.addEventListener('hashchange', restoreArchiveLink);
 window.addEventListener('pageshow', event => {
-  if (event.persisted) {
-    showDailyLead();
-    shuffleExamples();
-  }
+  if (event.persisted) shuffleExamples();
 });
 document.querySelector('main').addEventListener('click', event => {
   if (!event.target.closest('.example-link, .lead-link, .home-new a')) return;

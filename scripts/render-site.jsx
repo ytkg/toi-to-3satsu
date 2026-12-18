@@ -290,23 +290,7 @@ function editorialQuestion(id) {
   return q;
 }
 
-const dailyLead = [
-  ['001', '一日を点数で測る代わりに、うまくいかなかったことや、妙に心に残ったことを思い出してみる。「ちゃんとする」の意味が少し変わる3冊です。'],
-  ['006', '早く済ませたぶん、手元に残るはずの時間。いつの間に何で埋まったのか、時計を見ないで考える3冊です。'],
-  ['023', '連絡の頻度と、会ったときに残っているものは別かもしれません。長く会っていない友達を思い浮かべて読む3冊です。'],
-  ['043', '同じ相手でも、名前の呼び方が一つ変わると距離が変わる。呼ぶ側と呼ばれる側、両方から見直します。'],
-  ['076', '見慣れた道の端に、知らなかった名前が一つ増える。足を止める場所まで少し変わる3冊です。'],
-  ['034', '通っていた人にとって、その店は買い物の場所だけだったのでしょうか。閉じた扉の向こうを考えます。'],
-  ['079', '何月かを見なくても、もうその季節だとわかるときがあります。自分が拾っている手がかりを探す3冊です。'],
-  ['041', '行ったことがない場所にも、もう自分なりの眺めがある。知らない土地にどうしてそんな風景を持てるのか考えます。'],
-  ['036', '予定どおりに歩いた道より、曲がり損ねて入った道のほうが妙に残る。覚えているのは景色か、見つけたときの驚きか。'],
-  ['footprint-on-path', '姿は見えなくても、何かが通った跡は見つかる。見たことと、そこから想像したことを分けてみます。'],
-  ['river-without-bridge', '見える距離と、歩ける距離。川を挟んで、二つの近さを見比べる3冊です。'],
-  ['wild-seed-in-pot', '抜くつもりで近づいたら、思ったより見事な葉だった。予定しなかったものと暮らす話です。'],
-  ['picture-before-caption', '解説の言葉を一つ借りると、自分の目で見ていたものはどう変わるのか。作品と説明のあいだを歩きます。'],
-  ['063', 'カメラを向けなかった日のことは、どこから思い出せるのでしょう。写っていないものを手がかりに、記憶をたどる3冊です。'],
-];
-const {updated: recentDate, ids: recentQuestionIds, dates: recentDates} = read('data/recent-questions.json');
+const {updated: recentDate, ids: recentQuestionIds, dates: recentDates, featured} = read('data/recent-questions.json');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(recentDate) || !Array.isArray(recentQuestionIds) || !recentQuestionIds.length ||
     new Set(recentQuestionIds).size !== recentQuestionIds.length) fail('Invalid recent question list');
 recentQuestionIds.forEach((id, index) => {
@@ -317,8 +301,11 @@ recentQuestionIds.forEach((id, index) => {
   }
 });
 const newQuestionIds = new Set(recentQuestionIds);
-const dailyChoices = dailyLead.filter(([id]) => !newQuestionIds.has(id) && selections[id].every(({ book }) => thumb(book)));
-if (dailyChoices.length < 2) fail('Not enough previous questions for daily picks');
+if (featured?.forQuestion !== recentQuestionIds[0] || !questionById.has(featured?.id) ||
+    recentQuestionIds.slice(0, 4).includes(featured.id) || typeof featured.teaser !== 'string' || !featured.teaser.trim() ||
+    selections[featured.id].some(({ book }) => !thumb(book) || !existsSync(join(ROOT, 'covers', 'editorial', thumb(book))))) {
+  fail('Set a featured, fully illustrated previous question separately from the new questions on the home page');
+}
 const dateLabel = date => date.split('-').slice(1).map(Number).join('/');
 
 function evenlySpaced(items, limit) {
@@ -327,10 +314,9 @@ function evenlySpaced(items, limit) {
 }
 
 function SampleQuestions() {
-  const sampleGroups = archive.map(g => [g, g.live.filter(q => !newQuestionIds.has(q.id) && sampleCover(q.id))])
+  const sampleGroups = archive.map(g => [g, g.live.filter(q => q.id !== featured.id && !newQuestionIds.has(q.id) && sampleCover(q.id))])
     .filter(([, questions]) => questions.length);
-  const examples = sampleGroups.map(([, questions]) => questions.find(q => q.id !== dailyChoices[0][0]))
-    .filter(Boolean).slice(0, 3).map(q => editorialQuestion(q.id));
+  const examples = sampleGroups.slice(0, 3).map(([, [q]]) => q).map(q => editorialQuestion(q.id));
   const sampleData = sampleGroups.map(([g, questions]) => [
     g.title, evenlySpaced(questions, 10).map(q => [q.id, q.text, sampleCover(q.id)]),
   ]);
@@ -344,14 +330,12 @@ function SampleQuestions() {
     </li>)}</ul>
     <script type="application/json" id="home-samples" dangerouslySetInnerHTML={{__html: JSON.stringify({
       samples: sampleData, categories: archive.map(g => g.id),
-      daily: dailyChoices.map(([id, teaser]) => [id, editorialQuestion(id).text, teaser, selections[id].map(({book}) => [book, books[book].title, thumb(book)])]),
     }).replaceAll('<', '\\u003c')}} />
   </section>;
 }
 
 function Home() {
-  const [fallbackId, fallbackTeaser] = dailyChoices[0];
-  const lead = editorialQuestion(fallbackId);
+  const lead = editorialQuestion(featured.id);
   const routes = [
     ['questions/', '問いを探す', '言葉・カテゴリー'],
     ['books/', '本から探す', '書名や著者から'],
@@ -366,7 +350,7 @@ function Home() {
       <div className="lead-copy">
         <p className="issue"><span>今日の問い</span></p>
         <h1 id="editor-lead-title">{lead.text}</h1>
-        <p className="lead-teaser">{fallbackTeaser}</p>
+        <p className="lead-teaser">{featured.teaser}</p>
         <a className="lead-link" href={`questions/${lead.id}/`}><ArrowLabel>問いと3冊を読む</ArrowLabel></a>
       </div>
       <div className="lead-art">
