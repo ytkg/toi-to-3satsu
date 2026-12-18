@@ -19,6 +19,7 @@ const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const groups = read('data/questions.json');
 const { books, questions: selections } = read('data/selections.json');
 const covers = read('data/covers.json');
+const bibliography = read('data/book-metadata.json');
 const tags = read('data/tags.json');
 const thumb = key => covers[key].file?.replace(/\.[^.]+$/, '.jpg') ?? null;
 const sampleCover = id => selections[id].map(({ book }) => thumb(book))
@@ -78,6 +79,21 @@ for (const question of all) {
 
 for (const id of Object.keys(books)) {
   if ((rows.get(id)?.length ?? 0) < 3) fail(`Book ${id} must appear in at least three published questions`);
+}
+
+for (const [id, meta] of Object.entries(bibliography)) {
+  const isbn = meta.isbn?.replaceAll('-', '');
+  const body = '978' + books[id]?.amazon.split('/').at(-1).slice(0, 9);
+  const digit = (10 - [...body].reduce((sum, n, i) => sum + Number(n) * (i % 2 ? 3 : 1), 0) % 10) % 10;
+  if (!books[id] || !/^978[0-9-]+$/.test(meta.isbn) || isbn !== body + digit ||
+      (covers[id].file && covers[id].file.split('.')[0] !== isbn) ||
+      (meta.format !== undefined && (typeof meta.format !== 'string' || !meta.format.trim())) ||
+      (meta.published !== undefined && (!/^\d{4}-\d{2}-\d{2}$/.test(meta.published) ||
+        !Number.isFinite(Date.parse(meta.published)) ||
+        new Date(meta.published).toISOString().slice(0, 10) !== meta.published)) ||
+      (meta.pages !== undefined && (!Number.isInteger(meta.pages) || meta.pages < 1))) {
+    fail(`Invalid edition metadata: ${id}`);
+  }
 }
 
 function checkTags(mapping, ids, type) {
@@ -671,6 +687,25 @@ function Question({ q, group }) {
   </Site>;
 }
 
+const publicationDate = new Intl.DateTimeFormat('ja-JP', {
+  year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+});
+
+function BookMetadata({ id }) {
+  const meta = bibliography[id];
+  if (!meta) return null;
+  const facts = [
+    meta.format,
+    meta.published && <time dateTime={meta.published}>{publicationDate.format(new Date(meta.published))}</time>,
+    meta.pages && `${meta.pages}ページ`,
+  ].filter(Boolean);
+  return <p className="byline book-bibliography">
+    {facts.length > 0 && <>{facts.map((fact, i) =>
+      <React.Fragment key={i}>{i > 0 && ' · '}{fact}</React.Fragment>)}<br /></>}
+    ISBN {meta.isbn}
+  </p>;
+}
+
 function BookDetail({ id }) {
   const book = books[id], related = rows.get(id), path = `books/${id}/`;
   const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
@@ -682,6 +717,7 @@ function BookDetail({ id }) {
       <div className="book-detail-meta">
         <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p>
+        <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>
         <TagLinks list={tags.books[id]} mode="books" />
       </div>
