@@ -696,8 +696,8 @@ function BookMetadata({ id }) {
   if (!meta) return null;
   const facts = [
     meta.format,
-    meta.published && <time dateTime={meta.published}>{publicationDate.format(new Date(meta.published))}</time>,
-    meta.pages && `${meta.pages}ページ`,
+    meta.published && <time dateTime={meta.published} style={{ whiteSpace: 'nowrap' }}>{publicationDate.format(new Date(meta.published))}</time>,
+    meta.pages && <span style={{ whiteSpace: 'nowrap', padding: 0 }}>{meta.pages}ページ</span>,
   ].filter(Boolean);
   return <p className="byline book-bibliography">
     {facts.length > 0 && <>{facts.map((fact, i) =>
