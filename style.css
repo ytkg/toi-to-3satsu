@@ -122,8 +122,8 @@ h1{font-size:var(--type-page);margin:0;letter-spacing:.01em;overflow-wrap:anywhe
 .examples h2{font-size:var(--type-section);margin:.35rem 0 .6rem}
 .examples ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0;gap:.65rem}
 .examples li{min-width:0}
-.examples li .example-link{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;gap:.65rem;min-height:72px;height:100%;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.3rem;font-size:var(--type-reading);line-height:1.5;overflow-wrap:anywhere;text-decoration:none}
-.example-cover{display:block;width:38px;height:54px;object-fit:contain}
+.examples li .example-link{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:.65rem;min-height:72px;height:100%;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.3rem;font-size:var(--type-reading);line-height:1.5;overflow-wrap:anywhere;text-decoration:none}
+.example-cover{display:block;width:44px;height:62px;object-fit:contain}
 .example-theme{display:block;margin-bottom:.13rem;font-size:var(--type-meta);color:var(--muted)}
 .example-link:hover .example-title{color:var(--red)}
 .examples+.blog-index{margin-top:1rem}

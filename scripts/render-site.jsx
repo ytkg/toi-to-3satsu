@@ -324,7 +324,7 @@ function SampleQuestions() {
     <h2 id="examples-heading">たとえば、こんな問い</h2>
     <ul role="list">{examples.map(q => <li key={q.id}>
       <a className="example-link" href={`questions/${q.id}/`}>
-        <img className="example-cover" src={`covers/thumbs/${sampleCover(q.id)}`} width="38" height="54" alt="" decoding="async" />
+        <img className="example-cover" src={`covers/thumbs/${sampleCover(q.id)}`} width="44" height="62" alt="" decoding="async" />
         <span><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></span>
       </a>
     </li>)}</ul>
