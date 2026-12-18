@@ -31,7 +31,7 @@ function shuffleExamples() {
     const [theme, questions] = group;
     const [id, title, cover] = choose(questions);
     link.setAttribute('href', questionPath(id));
-    link.querySelector('.example-cover').src = `covers/thumbs/${cover}`;
+    link.querySelector('.example-cover').src = `covers/editorial/${cover}`;
     link.querySelector('.example-theme').textContent = theme;
     link.querySelector('.example-title').textContent = title;
     return questionPath(id);

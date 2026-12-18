@@ -21,7 +21,8 @@ const { books, questions: selections } = read('data/selections.json');
 const covers = read('data/covers.json');
 const tags = read('data/tags.json');
 const thumb = key => covers[key].file?.replace(/\.[^.]+$/, '.jpg') ?? null;
-const sampleCover = id => selections[id].map(({ book }) => thumb(book)).find(Boolean);
+const sampleCover = id => selections[id].map(({ book }) => thumb(book))
+  .find(file => file && existsSync(join(ROOT, 'covers', 'editorial', file)));
 const validGoogleCover = ({ image, url }) =>
   /^https:\/\/books\.google\.com\/books\/content\?id=[\w-]+&printsec=frontcover&img=1&zoom=5$/.test(image) &&
   /^https:\/\/books\.google\.com\/books\?id=[\w-]+&source=gbs_ViewAPI$/.test(url);
@@ -324,7 +325,7 @@ function SampleQuestions() {
     <h2 id="examples-heading">たとえば、こんな問い</h2>
     <ul role="list">{examples.map(q => <li key={q.id}>
       <a className="example-link" href={`questions/${q.id}/`}>
-        <img className="example-cover" src={`covers/thumbs/${sampleCover(q.id)}`} width="44" height="62" alt="" decoding="async" />
+        <img className="example-cover" src={`covers/editorial/${sampleCover(q.id)}`} width="44" height="62" alt="" loading="lazy" decoding="async" />
         <span><span className="example-theme">{q.theme}</span><span className="example-title">{q.text}</span></span>
       </a>
     </li>)}</ul>
