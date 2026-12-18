@@ -715,7 +715,7 @@ function BookDetail({ id }) {
       {covers[id].googleBooks ? <GoogleCover id={id} className="book-detail-cover" />
         : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
-        <p className="issue"><span>本の詳細</span></p><h1>{book.title}</h1>
+        <h1>{book.title}</h1>
         <p className="byline">{credit(id)}</p>
         <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>

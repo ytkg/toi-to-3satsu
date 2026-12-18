@@ -91,6 +91,7 @@ h1{font-size:var(--type-page);margin:0;letter-spacing:.01em;overflow-wrap:anywhe
 .book-index-cover{display:block;width:36px;height:52px;object-fit:contain}
 .book-detail-hero{display:grid;grid-template-columns:clamp(5.25rem,19vw,11rem) minmax(0,1fr);gap:clamp(.85rem,3vw,2rem);align-items:start}
 .book-detail-cover{display:block;width:100%;height:auto}
+.book-detail-meta h1{font-size:clamp(1.4375rem,2.45vw,1.8125rem)}
 .book-detail-meta .byline{margin-top:.55rem}
 .related-questions{list-style:none;margin:0 0 1rem;padding:0;max-width:48rem}
 .related-questions a{display:flex;align-items:center;min-height:44px;padding:.55rem 0;overflow-wrap:anywhere}
