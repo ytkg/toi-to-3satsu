@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "ids": [
+    "seeds-try-again",
     "diary-start-small",
     "one-store-same-seat",
     "chores-after-moving-in",
@@ -94,6 +95,7 @@
     "try-hobby-after-work": "2026-12-17",
     "wrong-turn-with-company": "2026-12-17",
     "choose-school-on-normal-day": "2026-12-17",
-    "research-stop-when-not-sure": "2026-12-17"
+    "research-stop-when-not-sure": "2026-12-17",
+    "seeds-try-again": "2026-12-18"
   }
 }

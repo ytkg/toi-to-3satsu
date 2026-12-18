@@ -1407,6 +1407,11 @@
     "research-stop-when-not-sure": [
       "decision",
       "learning"
+    ],
+    "seeds-try-again": [
+      "growing-plants",
+      "failure",
+      "observe"
     ]
   },
   "books": {
