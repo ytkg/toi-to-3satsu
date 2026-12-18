@@ -278,8 +278,8 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
  .mast-nav a{font-size:var(--type-meta);padding-inline:.26rem}
  .editor-lead{grid-template-columns:1fr}
  .lead-copy{grid-row:1}
- .lead-art{grid-row:2;justify-content:center;grid-template-columns:repeat(3,minmax(0,6.75rem));padding:.92rem 1rem;gap:.9rem}
- .lead-art img{height:clamp(5.35rem,25vw,8.75rem);max-height:none;aspect-ratio:auto}
+ .lead-art{grid-row:2;justify-content:center;grid-template-columns:repeat(3,minmax(0,7.5rem));padding:.92rem 1rem;gap:.9rem}
+ .lead-art img{height:clamp(6rem,31vw,10rem);max-height:none;aspect-ratio:auto}
  .home-features .feature-list{grid-template-columns:1fr}
  .lead-link{margin-top:.45rem}
 }
