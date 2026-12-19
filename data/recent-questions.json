@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "ids": [
+    "library-next-shelf",
     "map-without-reviews",
     "seeds-try-again",
     "diary-start-small",
     "one-store-same-seat",
     "chores-after-moving-in",
     "field-notes-with-nothing",
-    "friend-as-emergency-contact",
-    "directions-different-route"
+    "friend-as-emergency-contact"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -98,11 +98,12 @@
     "choose-school-on-normal-day": "2026-12-17",
     "research-stop-when-not-sure": "2026-12-17",
     "seeds-try-again": "2026-12-18",
-    "map-without-reviews": "2026-12-19"
+    "map-without-reviews": "2026-12-19",
+    "library-next-shelf": "2026-12-20"
   },
   "featured": {
-    "forQuestion": "map-without-reviews",
-    "id": "007",
-    "teaser": "帰ってきたのに、気持ちがまだ外にいる。家にあるもの、庭に来るもの、頼れる人から、落ち着ける場所を考える3冊です。"
+    "forQuestion": "library-next-shelf",
+    "id": "011",
+    "teaser": "来客用の茶碗や、引き出しの奥の箸。大事に取っておいたものを、何でもない日に使うことを考える3冊です。"
   }
 }

@@ -1417,6 +1417,10 @@
       "travel",
       "map-landscape",
       "decision"
+    ],
+    "library-next-shelf": [
+      "reading",
+      "learning"
     ]
   },
   "books": {

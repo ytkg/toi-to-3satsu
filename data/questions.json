@@ -984,6 +984,10 @@
       {
         "id": "stories-kids-dont-remember",
         "text": "子どものころ好きだった話は、筋を忘れたらもう自分の一部じゃない？"
+      },
+      {
+        "id": "library-next-shelf",
+        "text": "図書館で目当ての本がなかったとき、隣の棚まで見る？"
       }
     ]
   },
