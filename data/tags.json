@@ -58,6 +58,13 @@
     "language-study": "外国語を学ぶ"
   },
   "questions": {
+    "100": [
+      "dialogue",
+      "decision"
+    ],
+    "101": [
+      "decision"
+    ],
     "001": [
       "habit",
       "decision"
@@ -594,13 +601,6 @@
     ],
     "099": [
       "memory",
-      "decision"
-    ],
-    "100": [
-      "dialogue",
-      "decision"
-    ],
-    "101": [
       "decision"
     ],
     "renewed-use": [
@@ -1412,6 +1412,11 @@
       "growing-plants",
       "failure",
       "observe"
+    ],
+    "map-without-reviews": [
+      "travel",
+      "map-landscape",
+      "decision"
     ]
   },
   "books": {

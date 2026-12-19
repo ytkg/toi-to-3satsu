@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "ids": [
+    "map-without-reviews",
     "seeds-try-again",
     "diary-start-small",
     "one-store-same-seat",
@@ -96,11 +97,12 @@
     "wrong-turn-with-company": "2026-12-17",
     "choose-school-on-normal-day": "2026-12-17",
     "research-stop-when-not-sure": "2026-12-17",
-    "seeds-try-again": "2026-12-18"
+    "seeds-try-again": "2026-12-18",
+    "map-without-reviews": "2026-12-19"
   },
   "featured": {
-    "forQuestion": "seeds-try-again",
-    "id": "006",
-    "teaser": "早く済ませたぶん、手元に残るはずの時間。いつの間に何で埋まったのか、時計を見ないで考える3冊です。"
+    "forQuestion": "map-without-reviews",
+    "id": "007",
+    "teaser": "帰ってきたのに、気持ちがまだ外にいる。家にあるもの、庭に来るもの、頼れる人から、落ち着ける場所を考える3冊です。"
   }
 }

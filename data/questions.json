@@ -704,6 +704,10 @@
       {
         "id": "what-old-boundary-stays",
         "text": "地図から境目が消えても、どんなことで「向こう側」だとわかる？"
+      },
+      {
+        "id": "map-without-reviews",
+        "text": "地図に口コミが一件もない場所を、行き先に選べる？"
       }
     ]
   },
