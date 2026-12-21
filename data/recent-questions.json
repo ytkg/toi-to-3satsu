@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "ids": [
+    "cafe-between-songs",
     "library-next-shelf",
     "map-without-reviews",
     "seeds-try-again",
     "diary-start-small",
     "one-store-same-seat",
     "chores-after-moving-in",
-    "field-notes-with-nothing",
-    "friend-as-emergency-contact"
+    "field-notes-with-nothing"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -99,11 +99,12 @@
     "research-stop-when-not-sure": "2026-12-17",
     "seeds-try-again": "2026-12-18",
     "map-without-reviews": "2026-12-19",
-    "library-next-shelf": "2026-12-20"
+    "library-next-shelf": "2026-12-20",
+    "cafe-between-songs": "2026-12-21"
   },
   "featured": {
-    "forQuestion": "library-next-shelf",
-    "id": "011",
-    "teaser": "来客用の茶碗や、引き出しの奥の箸。大事に取っておいたものを、何でもない日に使うことを考える3冊です。"
+    "forQuestion": "cafe-between-songs",
+    "id": "007",
+    "teaser": "椅子を替えれば落ち着く日も、誰かと話したほうが落ち着く日もありそうです。帰ってきたのに休まらない夜に読む3冊。"
   }
 }

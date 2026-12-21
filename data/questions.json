@@ -708,6 +708,10 @@
       {
         "id": "map-without-reviews",
         "text": "地図に口コミが一件もない場所を、行き先に選べる？"
+      },
+      {
+        "id": "cafe-between-songs",
+        "text": "喫茶店で曲が途切れたとき、最初に何の音に気づく？"
       }
     ]
   },
