@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "ids": [
+    "last-piece-on-the-plate",
     "cafe-between-songs",
     "library-next-shelf",
     "map-without-reviews",
@@ -100,11 +101,12 @@
     "seeds-try-again": "2026-12-18",
     "map-without-reviews": "2026-12-19",
     "library-next-shelf": "2026-12-20",
-    "cafe-between-songs": "2026-12-21"
+    "cafe-between-songs": "2026-12-21",
+    "last-piece-on-the-plate": "2026-12-22"
   },
   "featured": {
-    "forQuestion": "cafe-between-songs",
-    "id": "007",
-    "teaser": "椅子を替えれば落ち着く日も、誰かと話したほうが落ち着く日もありそうです。帰ってきたのに休まらない夜に読む3冊。"
+    "forQuestion": "last-piece-on-the-plate",
+    "id": "079",
+    "teaser": "湯気の立つお茶がうれしくなったり、いつもの道で見かける草が変わったり。暦を見る前に季節を知る、その小さな手がかりを読む3冊。"
   }
 }
