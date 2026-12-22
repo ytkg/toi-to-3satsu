@@ -456,15 +456,10 @@ a:has(>.arrow-label){text-decoration:none}
   border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:translateY(-50%) rotate(45deg)
 }
 
-/* Unmodified official Amazon availability badges, with their original clear space. */
-.book-links{container-type:inline-size}
-.book-link{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0;border:1px solid #b98425;border-radius:.4rem;background:#fffdf6;color:#352709;text-decoration:none;text-align:center}
-.book-link:hover{background:#f5d38b;color:#352709}
-.book-link img{display:block;width:194px;height:auto;max-width:100%}
-.book-link .amazon-badge-vertical{display:none;width:120px}
-.amazon-badge-label{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
-@container (width < 182px){.book-link .amazon-badge-horizontal{display:none}.book-link .amazon-badge-vertical{display:block}}
-@container (width < 115px){.book-link .amazon-badge-vertical{display:none}.amazon-badge-label{position:static;width:auto;height:auto;clip-path:none;overflow:visible;white-space:normal;padding:.35rem;font-weight:var(--type-strong)}}
+/* Purchase links are warm, clearly labelled buttons, not third-party logos. */
+.book-link{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.15em .42em;max-width:100%;min-height:44px;padding:.36rem .65rem;border:1px solid #b98425;border-radius:.4rem;background:#f5d38b;color:#352709;text-decoration:none;font-weight:var(--type-strong);line-height:1.35;text-align:center}
+.book-link:hover{background:#edc36c;color:#352709}
+.book-link .amazon-button-label{overflow-wrap:anywhere}
 .book-title-amazon{color:inherit;text-decoration:none}
 .book-title-amazon:is(:hover,:focus-visible){color:var(--red)}
 .book-title-text{text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
