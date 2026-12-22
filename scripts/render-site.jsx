@@ -571,10 +571,14 @@ function ReadingList() {
   </Site>;
 }
 
+function AffiliateNote() {
+  return <p className="affiliate-note">Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。</p>;
+}
+
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
     <a className="book-link" href={amazonUrl(book)} target="_blank" rel="noopener sponsored">
-      <span className="amazon-button-label">Amazonで見る</span><span className="amazon-button-ad">広告 <span aria-hidden="true">↗</span></span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+      <span className="amazon-button-label">Amazonで見る</span><span aria-hidden="true">↗</span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
     </a>
   </div>;
 }
@@ -678,6 +682,7 @@ function Question({ q, group }) {
         <div className="hero"><div className="hero-copy"><p className="issue"><a className="same-category-link" href={`../../${categoryPath(group.id)}`}>{group.title}</a></p><h1 id="question">{q.text}</h1></div></div>
         <section className="shelf" aria-labelledby="shelf-heading">
           <div className="section-heading"><h2 id="shelf-heading">選んだ3冊</h2></div>
+          <AffiliateNote />
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
@@ -714,11 +719,12 @@ function BookDetail({ id }) {
   const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
   return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
     <Breadcrumbs name={book.title} path={path} book />
+    <AffiliateNote />
     <div className="hero book-detail-hero">
       {covers[id].googleBooks ? <GoogleCover id={id} className="book-detail-cover" />
         : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
-        <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored">{book.title}<span className="book-title-destination">Amazon・広告 <span aria-hidden="true">↗</span></span><span className="sr">（別タブで開く）</span></a></h1>
+        <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored"><span className="book-title-text">{book.title}</span><span className="book-title-destination">Amazon <span aria-hidden="true">↗</span></span><span className="sr">（別タブで開く）</span></a></h1>
         <p className="byline">{credit(id)}</p>
         <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>
