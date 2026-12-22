@@ -571,8 +571,8 @@ function ReadingList() {
   </Site>;
 }
 
-function AffiliateNote() {
-  return <p className="affiliate-note">Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。</p>;
+function AffiliateNote({ detail = false }) {
+  return <p className="affiliate-note">{detail ? '書名と購入ボタンはAmazonへの紹介リンクです。購入により当サイトに紹介料が入ることがあります。' : 'Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。'}</p>;
 }
 
 function BookLinks({ book, detail = false }) {
@@ -719,12 +719,12 @@ function BookDetail({ id }) {
   const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
   return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
     <Breadcrumbs name={book.title} path={path} book />
-    <AffiliateNote />
+    <AffiliateNote detail />
     <div className="hero book-detail-hero">
       {covers[id].googleBooks ? <GoogleCover id={id} className="book-detail-cover" />
         : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
-        <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored"><span className="book-title-text">{book.title}</span><span className="book-title-destination">Amazon <span aria-hidden="true">↗</span></span><span className="sr">（別タブで開く）</span></a></h1>
+        <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored"><span className="book-title-text">{book.title}</span><span className="sr">（Amazonで見る・別タブで開く）</span></a></h1>
         <p className="byline">{credit(id)}</p>
         <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>

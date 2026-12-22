@@ -465,4 +465,3 @@ a:has(>.arrow-label){text-decoration:none}
 .book-title-text{text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
 .affiliate-note{font-size:var(--type-label);color:var(--muted);line-height:1.55;margin:.15rem 0 .8rem}
 .book-detail .affiliate-note{margin:.5rem 0 .65rem}
-.book-title-destination{display:inline-block;margin-inline-start:.45rem;font:400 var(--type-meta)/1.35 var(--sans);color:var(--muted);white-space:nowrap}
