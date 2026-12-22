@@ -15,6 +15,7 @@ function versioned(src, file) {
 const BASE = 'https://3satsu.com/';
 const NAME = 'その問いに、3冊。';
 const AMAZON_ASSOCIATE_TAG = 'ytkg04-22';
+const amazonUrl = book => `${book.amazon}?tag=${AMAZON_ASSOCIATE_TAG}`;
 const AMAZON_DISCLOSURE = `Amazonのアソシエイトとして、「${NAME}」は適格販売により収入を得ています。`;
 const HOME = 'ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。';
 const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
@@ -572,8 +573,8 @@ function ReadingList() {
 
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
-    <a className="book-link" href={`${book.amazon}?tag=${AMAZON_ASSOCIATE_TAG}`} target="_blank" rel="noopener sponsored">
-      <ArrowLabel external>Amazonで見る（広告）</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+    <a className="book-link" href={amazonUrl(book)} target="_blank" rel="noopener sponsored">
+      <span className="amazon-button-label">Amazonで見る</span><span className="amazon-button-ad">広告 <span aria-hidden="true">↗</span></span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
     </a>
   </div>;
 }
@@ -717,7 +718,7 @@ function BookDetail({ id }) {
       {covers[id].googleBooks ? <GoogleCover id={id} className="book-detail-cover" />
         : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
-        <h1>{book.title}</h1>
+        <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored">{book.title}<span className="book-title-destination">Amazon・広告 <span aria-hidden="true">↗</span></span><span className="sr">（別タブで開く）</span></a></h1>
         <p className="byline">{credit(id)}</p>
         <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>

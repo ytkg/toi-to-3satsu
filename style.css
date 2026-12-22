@@ -455,3 +455,12 @@ a:has(>.arrow-label){text-decoration:none}
   content:"";position:absolute;inset-inline-end:.3rem;top:50%;width:.35rem;height:.35rem;
   border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:translateY(-50%) rotate(45deg)
 }
+
+/* Purchase links are warm, clearly labelled buttons, not third-party logos. */
+.book-link{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.15em .42em;max-width:100%;min-height:44px;padding:.36rem .65rem;border:1px solid #b98425;border-radius:.4rem;background:#f5d38b;color:#352709;text-decoration:none;font-weight:var(--type-strong);line-height:1.35;text-align:center}
+.book-link:hover{background:#edc36c;color:#352709}
+.book-link .amazon-button-label{overflow-wrap:anywhere}
+.amazon-button-ad{font-size:.7rem;font-weight:400;white-space:nowrap;color:#5d4418}
+.book-title-amazon{color:inherit;text-decoration:none}
+.book-title-amazon:is(:hover,:focus-visible){color:var(--red);text-decoration:underline}
+.book-title-destination{display:inline-block;margin-inline-start:.45rem;font:400 var(--type-meta)/1.35 var(--sans);color:var(--muted);white-space:nowrap}
