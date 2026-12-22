@@ -255,7 +255,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
-      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}<span className="affiliate-disclosure">{AMAZON_DISCLOSURE}</span></footer>
+      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}<span className="affiliate-disclosure">{AMAZON_DISCLOSURE}<br />AmazonおよびAmazonロゴは、Amazon.com, Inc.またはその関連会社の商標です。</span></footer>
       <script src={versioned(root + 'mast-scroll.js', 'mast-scroll.js')} defer />
       {scripts?.map(src => <script key={src} src={versioned(src, join(seo.path || "", src))} defer />)}
     </body>
@@ -578,7 +578,9 @@ function AffiliateNote({ detail = false }) {
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
     <a className="book-link" href={amazonUrl(book)} target="_blank" rel="noopener sponsored">
-      <span className="amazon-button-label">Amazonで見る</span><span aria-hidden="true">↗</span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+      <img className="amazon-badge-horizontal" src={versioned('../../assets/amazon-available-horizontal.png', 'assets/amazon-available-horizontal.png')} alt="" width="2142" height="562" />
+      <img className="amazon-badge-vertical" src={versioned('../../assets/amazon-available-vertical.png', 'assets/amazon-available-vertical.png')} alt="" width="1254" height="730" />
+      <span className="amazon-badge-label">Amazonで見る</span><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
     </a>
   </div>;
 }
