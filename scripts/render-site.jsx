@@ -14,6 +14,8 @@ function versioned(src, file) {
 }
 const BASE = 'https://3satsu.com/';
 const NAME = 'その問いに、3冊。';
+const AMAZON_ASSOCIATE_TAG = 'ytkg04-22';
+const AMAZON_DISCLOSURE = `Amazonのアソシエイトとして、「${NAME}」は適格販売により収入を得ています。`;
 const HOME = 'ふと立ち止まった問いに、角度の違う本を3冊。暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。';
 const read = path => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const groups = read('data/questions.json');
@@ -252,7 +254,7 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
-      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}</footer>
+      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}<span className="affiliate-disclosure">{AMAZON_DISCLOSURE}</span></footer>
       <script src={versioned(root + 'mast-scroll.js', 'mast-scroll.js')} defer />
       {scripts?.map(src => <script key={src} src={versioned(src, join(seo.path || "", src))} defer />)}
     </body>
@@ -570,8 +572,8 @@ function ReadingList() {
 
 function BookLinks({ book, detail = false }) {
   return <div className="book-links">
-    <a className="book-link" href={book.amazon} target="_blank" rel="noopener">
-      <ArrowLabel external>Amazonで見る</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
+    <a className="book-link" href={`${book.amazon}?tag=${AMAZON_ASSOCIATE_TAG}`} target="_blank" rel="noopener sponsored">
+      <ArrowLabel external>Amazonで見る（広告）</ArrowLabel><span className="sr">{!detail && `：${book.title}`}（別タブで開く）</span>
     </a>
   </div>;
 }
