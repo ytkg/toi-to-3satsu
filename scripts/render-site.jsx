@@ -99,6 +99,31 @@ for (const [id, meta] of Object.entries(bibliography)) {
   }
 }
 
+// Split only known co-author credits; a middle dot is also part of many single names.
+const coCredits = new Map([
+  ['向田邦子・向田和子', ['向田邦子', '向田和子']],
+  ['角田光代・芳川泰久', ['角田光代', '芳川泰久']],
+  ['本田創・高山英男・吉村生・三土たつお', ['本田創', '高山英男', '吉村生', '三土たつお']],
+  ['三浦篤、森村泰昌', ['三浦篤', '森村泰昌']],
+  ['角田光代・河野丈洋', ['角田光代', '河野丈洋']],
+]);
+const authorNames = credit => [...new Set(credit.split('／').flatMap(part => {
+  const name = part.trim().replace(/\s+(著|訳|編|編訳|監訳|絵)$/, '');
+  return coCredits.get(name) || [name];
+}))];
+const authorId = name => createHash('sha256').update(name.normalize('NFC')).digest('hex').slice(0, 10);
+const authors = new Map();
+for (const id of rows.keys()) {
+  for (const name of authorNames(books[id].author)) {
+    if (!name) fail(`Missing contributor: ${id}`);
+    const key = authorId(name);
+    if (!authors.has(key)) authors.set(key, { name, books: [] });
+    const author = authors.get(key);
+    if (author.name !== name) fail(`Contributor ID collision: ${name}`);
+    author.books.push(id);
+  }
+}
+
 function checkTags(mapping, ids, type) {
   if (Object.keys(mapping).length !== ids.length) fail(`Unexpected ${type} tag records`);
   for (const id of ids) {
@@ -262,8 +287,9 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
   </html>;
 }
 
-function Breadcrumbs({ name, path, book = false }) {
-  const entries = [[NAME, ''], ...(book ? [['本から探す', 'books/']] : [['問いを探す', 'questions/']]), [name, path]];
+function Breadcrumbs({ name, path, book = false, author = false }) {
+  const parent = author ? ['著者から探す', 'authors/'] : book ? ['本から探す', 'books/'] : ['問いを探す', 'questions/'];
+  const entries = [[NAME, ''], parent, [name, path]];
   const json = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -274,7 +300,7 @@ function Breadcrumbs({ name, path, book = false }) {
   return <>
     <nav className="crumbs" aria-label="パンくずリスト">
       <a href="../../">ホーム</a>
-      <span aria-hidden="true">›</span><a href="../">{book ? "本から探す" : "問いを探す"}</a>
+      <span aria-hidden="true">›</span><a href="../">{parent[0]}</a>
       <span aria-hidden="true">›</span><span aria-current="page">{name}</span>
     </nav>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(json).replaceAll('<', '\\u003c') }} />
@@ -359,6 +385,7 @@ function Home() {
   const routes = [
     ['questions/', '問いを探す', '言葉・カテゴリー'],
     ['books/', '本から探す', '書名や著者から'],
+    ['authors/', '著者から探す', '著者・編訳者別の本'],
     ['tags/questions/', 'タグから問いを探す', 'テーマ別の問い'],
     ['tags/books/', 'タグから本を探す', 'テーマ別の本'],
   ];
@@ -515,6 +542,7 @@ function BookIndex() {
       <div><p className="issue"><span>選書帖</span></p><h1>本から探す</h1><p className="intro">本を選ぶと、その本を取り上げた問いが読めます。</p></div>
       <Spot art="book-stack" root="../" />
     </div>
+    <nav className="tag-route" aria-label="著者から探す"><a href="../authors/">著者から探す</a></nav>
     <Search kind="book" label="書名・著者で探す" placeholder="例：モモ、益田ミリ" status={`全${keys.length}冊`}
       tagHref="../tags/books/" tagLabel="タグから本を探す" />
     <ul className="book-index" role="list">{keys.map(key => {
@@ -543,6 +571,62 @@ function BookIndex() {
       <button id="books-next" type="button">次へ</button>
     </nav>
   </Site>;
+}
+
+function AuthorIndex() {
+  const entries = [...authors.entries()].sort((a, b) => a[1].name.localeCompare(b[1].name, 'ja'));
+  return <Site root="../" style="../style.css" activeBooks kind="tag-page" scripts={['search.js']}
+    seo={{ path: 'authors/', title: '著者から探す', description: '選書帖に登場する著者・共著者・編訳者から、本と問いを探せます。' }}>
+    <div className="hero spotted-hero"><div><h1>著者から探す</h1>
+      <p className="intro">著者・編訳者ごとに、選んだ本と問いをまとめました。</p></div><Spot art="book-stack" root="../" /></div>
+    <div className="book-search" hidden><label htmlFor="author-search">著者名で検索</label>
+      <Input type="search" id="author-search" autoComplete="off" placeholder="例：桑木野幸司、貞包英之" />
+      <p id="author-search-status" role="status">全{entries.length}人</p></div>
+    <ul className="tag-directory" id="author-directory" role="list">{entries.map(([id, author]) => <li key={id}>
+      <a href={`./${id}/`}><span>{author.name}</span><span>{author.books.length}冊</span></a>
+    </li>)}</ul>
+    <nav className="post-links" aria-label="本一覧へ戻る"><a href="../books/">本から探す</a></nav>
+  </Site>;
+}
+
+function AuthorDetail({ id, author }) {
+  const path = `authors/${id}/`;
+  const related = [...new Map(author.books.flatMap(key => rows.get(key)).map(q => [q.id, q])).values()];
+  const titles = author.books.map(key => books[key].title);
+  return <Site root="../../" style="../../style.css" activeBooks kind="tag-page"
+    seo={{ path, title: `${author.name}の本と問い`, description: `${author.name}が関わった${author.books.length}冊（${titles.slice(0, 3).join('、')}）と、その本を選んだ${related.length}の問い。` }}>
+    <Breadcrumbs name={author.name} path={path} author />
+    <div className="hero"><h1>{author.name}</h1><p className="intro">{author.books.length}冊・{related.length}の問い</p></div>
+    <section aria-labelledby="author-books"><div className="section-heading"><h2 id="author-books">掲載している本</h2></div>
+      <ul className="book-index" role="list">{author.books.map(key => <li key={key}>
+        <a className="book-index-link" href={`../../books/${key}/`}>
+          {covers[key].googleBooks ? <img className="book-index-cover" src={covers[key].googleBooks.image} alt="" width="36" height="52" loading="lazy" decoding="async" referrerPolicy="no-referrer" /> : <IndexCover cover={thumb(key)} root="../../" />}
+          <div><h3>{books[key].title}</h3><p className="byline">{books[key].author} ／ {rows.get(key).length}の問い</p></div>
+        </a>
+      </li>)}</ul>
+    </section>
+    <section aria-labelledby="author-questions"><div className="section-heading"><h2 id="author-questions">{author.books.length === 1 ? "この本を選んだ問い" : "これらの本を選んだ問い"}</h2></div>
+      <ul className="related-questions related-selections" role="list">{related.map(q => <li key={q.id}>
+        <a href={`../../questions/${q.id}/`}><span className="related-selection-title">{q.text}</span>
+          {author.books.length > 1 && <span className="related-selection-reason">{selections[q.id].filter(entry => author.books.includes(entry.book)).map(entry => books[entry.book].title).join('、')}</span>}</a>
+      </li>)}</ul>
+    </section>
+    <nav className="post-links" aria-label="著者一覧へ戻る"><a href="../">著者一覧へ戻る</a></nav>
+  </Site>;
+}
+
+// Preserve publisher-specified cover credits verbatim; only wrap the existing names.
+function LinkedCredit({ id }) {
+  const text = credit(id);
+  const names = authorNames(books[id].author).map(name => ({ name, start: text.indexOf(name) })).sort((a, b) => a.start - b.start);
+  let offset = 0;
+  const parts = [];
+  for (const { name, start } of names) {
+    if (start < offset) fail(`Cannot link contributor in cover credit: ${id} / ${name}`);
+    parts.push(text.slice(offset, start), <a key={name} href={`../../authors/${authorId(name)}/`}>{name}</a>);
+    offset = start + name.length;
+  }
+  return <>{parts}{text.slice(offset)}</>;
 }
 
 function credit(key) {
@@ -725,7 +809,7 @@ function BookDetail({ id }) {
         : <img className="book-detail-cover" src={`../../covers/${covers[id].file}`} alt="" decoding="async" />}
       <div className="book-detail-meta">
         <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored"><span className="book-title-text">{book.title}</span><span className="sr">（Amazonで見る・別タブで開く）</span></a></h1>
-        <p className="byline">{credit(id)}</p>
+        <p className="byline"><LinkedCredit id={id} /></p>
         <BookMetadata id={id} />
         <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>
         <TagLinks list={tags.books[id]} mode="books" />
@@ -763,6 +847,8 @@ function add(path, element, indexable = true) {
 
 add('', <Home />);
 add('books/', <BookIndex />);
+add('authors/', <AuthorIndex />);
+for (const [id, author] of authors) add(`authors/${id}/`, <AuthorDetail id={id} author={author} />);
 add('books/reading-list/', <ReadingList />, false);
 for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
@@ -798,7 +884,7 @@ const check = process.argv.includes('--check');
 const categoryDirs = existsSync(join(ROOT, 'questions/categories'))
   ? readdirSync(join(ROOT, 'questions/categories'), { withFileTypes: true }).filter(dir => dir.isDirectory()).map(dir => `questions/categories/${dir.name}/page`)
   : [];
-for (const dir of ['questions', 'questions/categories', ...categoryDirs, 'books', 'tags', 'tags/questions', 'tags/books']) {
+for (const dir of ['questions', 'questions/categories', ...categoryDirs, 'books', 'authors', 'tags', 'tags/questions', 'tags/books']) {
   if (!existsSync(join(ROOT, dir))) continue;
   for (const child of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
     const path = `${dir}/${child.name}/index.html`;
@@ -814,4 +900,4 @@ for (const [relative, contents] of pages) {
     writeFileSync(path, contents);
   }
 }
-console.log(`${Object.keys(selections).length} questions, ${rows.size} books, ${sitePaths.length} indexed URLs`);
+console.log(`${Object.keys(selections).length} questions, ${rows.size} books, ${authors.size} contributors, ${sitePaths.length} indexed URLs`);
