@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "ids": [
+    "shop-in-old-photo",
     "last-piece-on-the-plate",
     "cafe-between-songs",
     "library-next-shelf",
@@ -102,11 +103,12 @@
     "map-without-reviews": "2026-12-19",
     "library-next-shelf": "2026-12-20",
     "cafe-between-songs": "2026-12-21",
-    "last-piece-on-the-plate": "2026-12-22"
+    "last-piece-on-the-plate": "2026-12-22",
+    "shop-in-old-photo": "2026-12-23"
   },
   "featured": {
-    "forQuestion": "last-piece-on-the-plate",
-    "id": "079",
-    "teaser": "湯気の立つお茶がうれしくなったり、いつもの道で見かける草が変わったり。暦を見る前に季節を知る、その小さな手がかりを読む3冊。"
+    "forQuestion": "shop-in-old-photo",
+    "id": "picture-before-caption",
+    "teaser": "絵の横にある解説を読む前と後では、同じ絵が違って見えることがあります。自分の目と、知ってから見る目を考える3冊です。"
   }
 }

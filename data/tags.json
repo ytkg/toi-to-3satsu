@@ -1429,6 +1429,11 @@
     "last-piece-on-the-plate": [
       "food",
       "dialogue"
+    ],
+    "shop-in-old-photo": [
+      "photo-memory",
+      "neighborhood-shops",
+      "map-landscape"
     ]
   },
   "books": {
