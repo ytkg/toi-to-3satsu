@@ -287,7 +287,23 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
-      <footer className="wrap footer">{root === './' ? <span>{NAME}</span> : <a href={root}>{NAME}</a>}<span className="affiliate-disclosure">{AMAZON_DISCLOSURE}</span></footer>
+      <footer className="wrap footer">
+        <div className="footer-grid">
+          <div className="footer-site">
+            <a className="footer-brand" href={root}>その問いに、<span>3</span>冊。</a>
+            <p className="footer-tagline">ふと立ち止まった問いに、角度の違う本を3冊。</p>
+            <a href={root + 'about/'}>このサイトについて</a>
+          </div>
+          <nav className="footer-sisters" aria-label="姉妹サイト">
+            <p className="footer-label">姉妹サイト</p>
+            <ul role="list">
+              <li><a href="https://ehon.3satsu.com/">その子に、3冊。</a></li>
+              <li><a href="https://nayami.3satsu.com/">その悩みに、3冊。</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div className="footer-legal"><p className="affiliate-disclosure">{AMAZON_DISCLOSURE}</p></div>
+      </footer>
       <script src={versioned(root + 'mast-scroll.js', 'mast-scroll.js')} defer />
       {scripts?.map(src => <script key={src} src={versioned(src, join(seo.path || "", src))} defer />)}
     </body>
@@ -876,10 +892,50 @@ function BookDetail({ id }) {
   </Site>;
 }
 
+function About() {
+  const path = 'about/', title = 'このサイトについて';
+  return <Site root="../" style="../style.css" kind="about-page" seo={{
+    path, title, description: 'その問いに、3冊。の選書方針、書誌・書影の出典、アフィリエイト、姉妹サイトについて。',
+    schema: { '@type': 'AboutPage', url: BASE + path, name: title, inLanguage: 'ja' },
+  }}>
+    <div className="about-content">
+      <h1>{title}</h1>
+      <p className="about-intro">「{NAME}」は、暮らしや仕事、人との関係など、気になる問いから本を探す選書帖です。ひとつの問いに、違う角度から考えられる3冊を選んでいます。</p>
+      <section>
+        <h2>選書について</h2>
+        <p>出版社などの公開情報をもとに、問いごとに異なる視点で考えられる3冊を選び、その理由を添えています。紹介文は読了レビューではありません。本に順位はつけません。</p>
+      </section>
+      <section>
+        <h2>書誌・書影について</h2>
+        <p>書誌情報は掲載版のISBNを確認し、判型・刊行日・ページ数など、不明な項目は省略します。各本の詳細ページから、書誌情報の出典をたどることができます。</p>
+        <p>書影は、利用条件を確認した出版社などの書影、またはGoogle Booksから提供される画像を使っています。書籍名・著者名・発行元などを併記しています。価格・在庫は購入先でご確認ください。</p>
+      </section>
+      <section>
+        <h2>アフィリエイトについて</h2>
+        <p>{AMAZON_DISCLOSURE}</p>
+        <p>Amazonの購入リンクを経由して購入されると、紹介料が発生する場合があります。</p>
+      </section>
+      <section>
+        <h2>姉妹サイト</h2>
+        <ul className="about-sisters" role="list">
+          <li><a href="https://ehon.3satsu.com/">その子に、3冊。</a><p>子どもの年齢や場面に合わせて絵本を3冊ずつ選ぶサイト。</p></li>
+          <li><a href="https://nayami.3satsu.com/">その悩みに、3冊。</a><p>気になる悩みと、どうしたいかに合わせて本を3冊ずつ選ぶサイト。</p></li>
+        </ul>
+      </section>
+    </div>
+  </Site>;
+}
+
 function add(path, element, indexable = true) {
   const markup = renderToStaticMarkup(element);
   const html = /^<!doctype html>/i.test(markup) ? markup : '<!doctype html>' + markup;
   const expected = BASE + path;
+  const footer = html.match(/<footer class="wrap footer">[\s\S]*?<\/footer>/)?.[0];
+  const root = path ? '../'.repeat(path.split('/').filter(Boolean).length) : './';
+  if (!footer || !footer.includes(`href="${root}about/"`) ||
+      !footer.includes('href="https://ehon.3satsu.com/"') ||
+      !footer.includes('href="https://nayami.3satsu.com/"') ||
+      !footer.includes(AMAZON_DISCLOSURE)) fail(`Missing footer links or disclosure: ${path || 'home'}`);
   if (indexable && (!html.includes(`<link rel="canonical" href="${expected}"`) ||
       !html.includes('<meta name="description"') || html.includes('name="robots" content="noindex"'))) {
     fail(`Bad search metadata: ${path || 'home'}`);
@@ -890,6 +946,7 @@ function add(path, element, indexable = true) {
 }
 
 add('', <Home />);
+add('about/', <About />);
 add('books/', <BookIndex />);
 add('authors/', <AuthorIndex />);
 for (const [id, author] of authors) add(`authors/${id}/`, <AuthorDetail id={id} author={author} />);

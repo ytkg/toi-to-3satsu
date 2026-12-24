@@ -19,6 +19,13 @@ assert.equal(read('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}sit
 assert.equal(schema('index.html', 'WebSite').url, base);
 assert(read('index.html').includes('id="about"'));
 const sitemap = read('sitemap.xml');
+const about = read('about/index.html');
+assert.equal(schema('about/index.html', 'AboutPage').url, base + 'about/');
+assert(sitemap.includes(`<loc>${base}about/</loc>`));
+assert.match(about, /<h1>このサイトについて<\/h1>/);
+assert.deepEqual([...about.matchAll(/<h2>([^<]+)<\/h2>/g)].map(match => match[1]),
+  ['選書について', '書誌・書影について', 'アフィリエイトについて', '姉妹サイト']);
+
 for (const [id, book] of Object.entries(books)) {
   const path = `books/${id}/index.html`;
   const html = read(path);
