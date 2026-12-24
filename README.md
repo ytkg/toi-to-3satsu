@@ -12,7 +12,7 @@ Amazonアソシエイトに参加しています。購入リンクがあるペ�
 
 問いの名前に通し番号はつけません。URLは既存のIDを維持し、新規の問いには内容に合う短い英数字のIDを設定できます。選書を見直し中の旧URLは一覧への案内を表示し、検索対象から外します。
 
-問いと選書は `data/questions.json` と `data/selections.json` で管理します。書影を追加・差し替えたら、Mac では `sh scripts/thumbnail-covers.sh` で一覧用の画像も更新します。編集後は `npm ci`、`npm run build`、`npm run check`。生成されたHTMLとサイトマップもコミットします。プレビューは `python3 -m http.server 8080` で開けます。ページの正規URL・説明・パンくずは生成側で管理します。
+問いと選書は `data/questions.json` と `data/selections.json` で管理します。書影を追加・差し替えたら、Mac では `sh scripts/thumbnail-covers.sh` で一覧用の画像も更新します。編集後は `npm ci`、`npm run build`、`npm run check`。生成されたHTMLとサイトマップもコミットします。プレビューは `python3 -m http.server 8080` で開けます。ページの正規URL・説明・パンくず、robots.txt、サイトマップは生成側で管理します。公開中の本詳細は書誌情報に沿った Book、問い詳細は選書順と理由を含む CollectionPage / ItemList の構造化データも生成します。書誌情報の出典リンクは購入リンクと区別します。
 
 [本一覧](/toi-to-3satsu/books/) は公開中の選書から自動生成します。同じ本を取り上げた問いをまとめ、各問いからも該当する本へ戻れます。
 

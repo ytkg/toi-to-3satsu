@@ -222,7 +222,13 @@ function LegacyTag({ id, questions, relatedBooks }) {
   </Site>;
 }
 
-function Seo({ path, title, description, retired = false }) {
+function StructuredData({ data }) {
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+    '@context': 'https://schema.org', ...data,
+  }).replaceAll('<', '\\u003c') }} />;
+}
+
+function Seo({ path, title, description, retired = false, schema }) {
   return <>
     <title>{title ? `${title} | ${NAME}` : NAME}</title>
     {retired && <meta name="robots" content="noindex" />}
@@ -240,6 +246,7 @@ function Seo({ path, title, description, retired = false }) {
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="その問いに、3冊。 ふと立ち止まった問いに、角度の違う本を3冊。" />
       <meta name="twitter:card" content="summary_large_image" />
+      {schema && <StructuredData data={schema} />}
     </>}
   </>;
 }
@@ -389,7 +396,9 @@ function Home() {
     ['tags/questions/', 'タグから問いを探す', 'テーマ別の問い'],
     ['tags/books/', 'タグから本を探す', 'テーマ別の本'],
   ];
-  return <Site root="./" style="style.css" seo={{ path: '', description: HOME }} kind="editor-home" scripts={['home.js']}>
+  return <Site root="./" style="style.css" seo={{ path: '', description: HOME, schema: {
+      '@type': 'WebSite', url: BASE, name: NAME, description: HOME, inLanguage: 'ja',
+    } }} kind="editor-home" scripts={['home.js']}>
     <div className="editor-intro">
       <p className="intro">ふと立ち止まった問いに、角度の違う本を3冊。</p>
     </div>
@@ -457,7 +466,7 @@ function Home() {
     <section id="about" className="about" aria-labelledby="about-heading">
       <h2 id="about-heading">この本棚について</h2>
       <p>ひとつの問いに、答えはひとつじゃない。違う角度から考えられる3冊を選んだ、小さな本棚です。順位はつけません。</p>
-      <p className="editor-note">選書は出版社などの公開情報をもとにしており、読了レビューではありません。</p>
+      <p className="editor-note">出版社などの公開情報をもとに、問いごとに異なる視点で考えられる3冊を選び、選んだ理由を添えています。紹介文は読了レビューではありません。書誌情報は掲載版のISBNを確認し、不明な項目は省略します。各本の詳細から書誌情報の出典をたどれます。</p>
     </section>
   </Site>;
 }
@@ -758,6 +767,17 @@ function Question({ q, group }) {
   const seo = selection ? {
     path, title: q.text,
     description: `「${q.text}」を違う角度から考える選書。　` + selection.map(e => `『${books[e.book].title}』`).join('、'),
+    schema: {
+      '@type': 'CollectionPage', url: BASE + path, name: q.text, inLanguage: 'ja',
+      mainEntity: {
+        '@type': 'ItemList', itemListOrder: 'https://schema.org/ItemListUnordered',
+        numberOfItems: selection.length,
+        itemListElement: selection.map(({ book, reason }, i) => ({
+          '@type': 'ListItem', position: i + 1, description: reason,
+          item: { '@type': 'Book', '@id': BASE + `books/${book}/#book`, name: books[book].title, url: BASE + `books/${book}/` },
+        })),
+      },
+    },
   } : { title: '選書を見直し中', retired: true };
   return <Site root="../../" style="../../style.css" seo={seo} kind="question-post" scripts={selection ? ['../../reading-list.js'] : []}>
     {selection ? <>
@@ -769,7 +789,7 @@ function Question({ q, group }) {
           <AffiliateNote />
           <div className="books">{selection.map(e => <BookCard key={e.book} entry={e} />)}</div>
         </section>
-        <p className="q-note">出版社などの公開情報をもとにした選書メモです。価格・在庫はリンク先でご確認ください。</p>
+        <p className="q-note">出版社などの公開情報をもとにした選書メモです。<a href="../../#about">選書について</a>。価格・在庫はリンク先でご確認ください。</p>
         <TagLinks list={tags.questions[q.id]} mode="questions" />
       </article>
       <FeatureReadingOrder id={q.id} />
@@ -794,13 +814,37 @@ function BookMetadata({ id }) {
   return <p className="byline book-bibliography">
     {facts.length > 0 && <>{facts.map((fact, i) =>
       <React.Fragment key={i}>{i > 0 && ' · '}{fact}</React.Fragment>)}<br /></>}
-    ISBN {meta.isbn}
+    ISBN {meta.isbn}<br />
+    <a href={meta.source || books[id].url} target="_blank" rel="noopener noreferrer">書誌情報の出典<span className="sr">（別タブで開く）</span></a>
   </p>;
+}
+
+function BookSchema(id) {
+  const book = books[id], meta = bibliography[id], cover = covers[id];
+  const path = `books/${id}/`;
+  const credits = {};
+  for (const part of book.author.split('／')) {
+    const role = part.trim().match(/\s+(著|訳|編|編訳|監訳|絵)$/)?.[1];
+    const properties = ({
+      '訳': ['translator'], '編': ['editor'], '編訳': ['editor', 'translator'],
+      '監訳': ['contributor'], '絵': ['illustrator'],
+    })[role] || ['author'];
+    for (const name of authorNames(part)) {
+      const person = { '@type': 'Person', name, url: BASE + `authors/${authorId(name)}/` };
+      for (const property of properties) (credits[property] ??= []).push(person);
+    }
+  }
+  return {
+    '@type': 'Book', '@id': BASE + path + '#book', url: BASE + path, name: book.title,
+    ...credits, publisher: { '@type': 'Organization', name: cover.publisher },
+    ...(meta && { isbn: meta.isbn, datePublished: meta.published, numberOfPages: meta.pages }),
+    image: cover.googleBooks ? cover.googleBooks.image : BASE + 'covers/' + cover.file,
+  };
 }
 
 function BookDetail({ id }) {
   const book = books[id], related = rows.get(id), path = `books/${id}/`;
-  const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。` };
+  const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。`, schema: BookSchema(id) };
   return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
     <Breadcrumbs name={book.title} path={path} book />
     <AffiliateNote detail />
@@ -876,6 +920,7 @@ pages.set('questions/catalog.json', JSON.stringify({
   })),
 }) + '\n');
 add('features/', <Features />);
+pages.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   sitePaths.map(path => `  <url><loc>${BASE + path}</loc></url>`).join('\n') + '\n</urlset>\n');
