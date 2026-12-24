@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node --import tsx scripts/render-site.jsx",
-    "check": "node --import tsx scripts/render-site.jsx --check && node scripts/check-authors.mjs"
+    "check": "node --import tsx scripts/render-site.jsx --check && node scripts/check-authors.mjs && node scripts/check-aio.mjs"
   },
   "engines": {
     "node": ">=22"
