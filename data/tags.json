@@ -2390,6 +2390,16 @@
       "family",
       "decision",
       "solo-time"
+    ],
+    "isbn-9784865285420": [
+      "reading",
+      "solo-time",
+      "time"
+    ],
+    "isbn-9784910108285": [
+      "reading",
+      "reading-again",
+      "memory"
     ]
   }
 }

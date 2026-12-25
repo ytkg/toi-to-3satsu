@@ -85,6 +85,10 @@ for (const id of Object.keys(books)) {
 }
 
 for (const [id, meta] of Object.entries(bibliography)) {
+  const cover = covers[id];
+  if (cover.rights_url === 'https://www.hanmoto.com/use_bibliographic_information') {
+    if (cover.source !== 'https://www.hanmoto.com/bd/isbn/' + meta.isbn.replaceAll('-', '') || cover.source !== cover.evidence || !cover.conditions.includes('書影利用可') || !cover.conditions.includes('連絡不要') || !/^https:\/\/(img\.hanmoto\.com|cover\.openbd\.jp)\//.test(cover.image) || createHash('sha256').update(readFileSync(join(ROOT, 'covers', cover.file))).digest('hex') !== cover.sha256) fail(`Invalid Hanmoto cover evidence: ${id}`);
+  }
   const isbn = meta.isbn?.replaceAll('-', '');
   const body = '978' + books[id]?.amazon.split('/').at(-1).slice(0, 9);
   const digit = (10 - [...body].reduce((sum, n, i) => sum + Number(n) * (i % 2 ? 3 : 1), 0) % 10) % 10;
@@ -908,7 +912,7 @@ function About() {
       <section>
         <h2>書誌・書影について</h2>
         <p>書誌情報は掲載版のISBNを確認し、判型・刊行日・ページ数など、不明な項目は省略します。各本の詳細ページから、書誌情報の出典をたどることができます。</p>
-        <p>書影は、利用条件を確認した出版社などの書影、またはGoogle Booksから提供される画像を使っています。書籍名・著者名・発行元などを併記しています。価格・在庫は購入先でご確認ください。</p>
+        <p>書影は、版元ドットコムの各書籍詳細で利用条件を確認した画像、利用条件を確認した出版社などの書影、またはGoogle Booksから提供される画像を使っています。書籍名・著者名・発行元などを併記しています。価格・在庫は購入先でご確認ください。</p>
       </section>
       <section>
         <h2>アフィリエイトについて</h2>

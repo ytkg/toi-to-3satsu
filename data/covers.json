@@ -1820,5 +1820,33 @@
       "url": "https://books.google.com/books?id=PjHZxQEACAAJ&source=gbs_ViewAPI"
     },
     "evidence": "https://developers.google.com/books/docs/dynamic-links"
+  },
+  "isbn-9784865285420": {
+    "credit": "永江朗『隠居して好きな本だけ読んでたい』（左右社刊）",
+    "publisher": "左右社",
+    "file": "9784865285420.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784865285420",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784865285420",
+    "image": "https://img.hanmoto.com/bd/img/9784865285420_600.jpg?lastupdated=2026-12-24T17%3A29%3A16%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "96118eb2fc7c098980119a2672441feb38f8fc855cb74da097116d209b7df55c",
+    "width": 600,
+    "height": 872
+  },
+  "isbn-9784910108285": {
+    "credit": "今福龍太『本をたがやす　しあわせになるための読書』（コトニ社刊）",
+    "publisher": "コトニ社",
+    "file": "9784910108285.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910108285",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910108285",
+    "image": "https://img.hanmoto.com/bd/img/9784910108285_600.jpg?lastupdated=2026-12-02T07%3A56%3A34%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "b4421334e8251ab7ddcae2258e7371e277809e2baf5dc0bcae30efffee776239",
+    "width": 600,
+    "height": 757
   }
 }
