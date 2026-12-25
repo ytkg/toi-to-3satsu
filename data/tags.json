@@ -1439,6 +1439,11 @@
       "language",
       "dialogue",
       "writing-prose"
+    ],
+    "time-in-a-burning-candle": [
+      "time",
+      "observe",
+      "solo-time"
     ]
   },
   "books": {

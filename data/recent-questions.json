@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "ids": [
+    "time-in-a-burning-candle",
     "plain-language-notice",
     "shop-in-old-photo",
     "last-piece-on-the-plate",
@@ -9,8 +10,7 @@
     "map-without-reviews",
     "seeds-try-again",
     "diary-start-small",
-    "one-store-same-seat",
-    "chores-after-moving-in"
+    "one-store-same-seat"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -105,11 +105,12 @@
     "cafe-between-songs": "2026-12-21",
     "last-piece-on-the-plate": "2026-12-22",
     "shop-in-old-photo": "2026-12-23",
-    "plain-language-notice": "2026-12-24"
+    "plain-language-notice": "2026-12-24",
+    "time-in-a-burning-candle": "2026-12-25"
   },
   "featured": {
-    "forQuestion": "plain-language-notice",
-    "id": "053",
-    "teaser": "贈り物を手渡すとき、届くのは品物だけでしょうか。値段には表れない、贈る人と受け取る人の関係を考える3冊です。"
+    "forQuestion": "time-in-a-burning-candle",
+    "id": "079",
+    "teaser": "冬が来たことを知らせてくれるのは、日付だけではありません。草木の姿や暮らしの小さな変化から、季節を見つける3冊です。"
   }
 }
