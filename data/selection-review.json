@@ -673,5 +673,545 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784909542250",
     "reason": "古地図や現代地図と、現在の風景に重ねた歴史のイラストで東京を歩くガイド。写真に写った店を今の街で探すときも、同じ場所の昔と今を重ねることで、当時の道筋や街並みに目を向けられる。",
     "reviewed": "2026-12-26"
+  },
+  "004": {
+    "before": [
+      "minimal",
+      "a-mukoda-home",
+      "ua-mukoda-tokyo"
+    ],
+    "after": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "ua-mukoda-tokyo"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+    "reason": "着物研究家が五十人の女性の箪笥を訪ね、着物とともに家族の歴史をたどる写真の本。しまってあった服の色や柄から、以前は何を大切にしていたかが思いがけずよみがえることを、持ち主の物語を通して考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "011": {
+    "before": [
+      "meal",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ],
+    "after": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+    "reason": "着物にまつわる家族の歴史と持ち主の人生を、箪笥を開くという行為から見つめた本。大切すぎてしまい込んだ着物も、新しい着こなしや用途と出会えば、記念の品でありながらふだんの服にもなりうることを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "permission-to-keep-memento": {
+    "before": [
+      "ua-craft-object",
+      "ud-shadow",
+      "a-mukoda-home"
+    ],
+    "after": [
+      "isbn-9784924523555",
+      "ud-shadow",
+      "a-mukoda-home"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+    "reason": "持ち主の箪笥に保管されてきた着物を通して、家族の来歴やその人の思いを聞き取った写真集。贈られた着物を着る機会がなくても、それを大事に残す行為が相手との関係を受け継ぐことになるのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "063": {
+    "before": [
+      "train",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "after": [
+      "isbn-9784907349363",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907349363",
+    "reason": "詩人の井坂洋子が、祖父や父母、娘、孫、旅立った友人たちを振り返る随筆集。写真がなくても、今の自分の感覚から過去の場面を呼び戻し、年月とともに変わった気持ちまで含めて書き残せることに目を向けられる。",
+    "reviewed": "2026-12-26"
+  },
+  "051": {
+    "before": [
+      "train",
+      "b-my-father",
+      "excursion"
+    ],
+    "after": [
+      "train",
+      "b-my-father",
+      "isbn-9784907349363"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907349363",
+    "reason": "祖父の思い出や父との軋み、友人を見送った経験を、年齢を重ねた詩人が文章にする。昔の出来事を語り直すことは、同じ話を繰り返すだけではなく、今の自分が当時をどう受け止めているか確かめることにもなる。",
+    "reviewed": "2026-12-26"
+  },
+  "about-last-time": {
+    "before": [
+      "e-watermelon",
+      "ud-letters-family",
+      "uc-seasons"
+    ],
+    "after": [
+      "e-watermelon",
+      "isbn-9784907349363",
+      "uc-seasons"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907349363",
+    "reason": "親の死や友人との別れ、娘の成長などを振り返った詩人の随筆。過ぎてしまってから日々の出来事の意味が変わる様子を読むと、何でもない場面が最後だったと気づくのはなぜ後からなのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "031": {
+    "before": [
+      "a-eat-together",
+      "friend",
+      "b-my-father"
+    ],
+    "after": [
+      "a-eat-together",
+      "isbn-9784910947037",
+      "b-my-father"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
+    "reason": "写真家が二十数年ぶりに伯母と再会し、その後の十年を写真と日記で記録した本。過去を詳しく共有していなかった二人がその時々の関係を持ち続ける姿から、一緒に暮らすことだけが共有の条件ではないと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "family-photo-absent": {
+    "before": [
+      "ud-letters-family",
+      "b-my-father",
+      "train"
+    ],
+    "after": [
+      "ud-letters-family",
+      "b-my-father",
+      "isbn-9784910947037"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
+    "reason": "伯母の静江さんを写した四十六点の写真に、撮影者である甥の日記を組み合わせた作品。写真に写っている人だけでなく、そばで時間を過ごしてカメラを持った人の気持ちにも目を向ける読み方ができる。",
+    "reviewed": "2026-12-26"
+  },
+  "family-ordinary-record": {
+    "before": [
+      "e-watermelon",
+      "ua-mukoda-tokyo",
+      "isbn-9784480440303"
+    ],
+    "after": [
+      "isbn-9784910947037",
+      "ua-mukoda-tokyo",
+      "isbn-9784480440303"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
+    "reason": "久しぶりに再会した伯母と甥の関係を、写真と日記で十年にわたり追った作品集。特別な行事ではない、その日の表情や会話を記録していくことで、あとから見たときにどんな時間を共有したかわかることを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "camera-alone-or-with": {
+    "before": [
+      "d-araki",
+      "ua-daywalk",
+      "uc-drains"
+    ],
+    "after": [
+      "isbn-9784000245517",
+      "ua-daywalk",
+      "uc-drains"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+    "reason": "銀板写真という古い写真技術で旅先や自分の過去を見つめる写真家の随筆集。撮影しようと決めて機材を持ち、対象と向き合う時間そのものが、何を写すかという選択にどう影響するのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "date-on-backside": {
+    "before": [
+      "e-forget",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "after": [
+      "isbn-9784000245517",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+    "reason": "写真を記憶をつなぐ小さな記念物として制作してきた美術家の文章と写真。撮影日や場所の情報があることで、その写真が個人の思い出にとどまらず、歴史のいつ・どこに結びつくかも見えてくる。",
+    "reviewed": "2026-12-26"
+  },
+  "hidden-detail-that-matters": {
+    "before": [
+      "b-eccentric-art",
+      "b-novelist",
+      "forest-notes"
+    ],
+    "after": [
+      "b-eccentric-art",
+      "b-novelist",
+      "isbn-9784000245517"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+    "reason": "銀板写真をつくり、目に留まった場所や物を言葉とイメージで見つめる美術家の随筆。対象に出会ったときの感覚を伝える表現の方法を探す姿から、見る人にすぐ伝わらなくても大事にしたい細部の意味を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "inherited-checklist": {
+    "before": [
+      "ub-toyota-shopfloor",
+      "c-teach",
+      "isbn-9784480075666"
+    ],
+    "after": [
+      "ub-toyota-shopfloor",
+      "isbn-9784875025924",
+      "isbn-9784480075666"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025924",
+    "reason": "織りものや陶磁器、塗りものなどの女性伝統工芸士を取材し、母から子、師から弟子へ手わざを伝える過程を紹介する本。手順だけでなく、素材の状態や出来栄えを判断する理由をどのように手渡すか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "017": {
+    "before": [
+      "c-teach",
+      "isbn-9784480684912",
+      "ub-toyota-shopfloor"
+    ],
+    "after": [
+      "c-teach",
+      "isbn-9784480684912",
+      "isbn-9784875025924"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025924",
+    "reason": "七人の伝統工芸士の工房を訪ね、世代や師弟間で技術が受け継がれていく話を写真とともにまとめた本。自分の手を思いどおりに動かせることと、その動きを別の人へ教えられることには異なる工夫が必要だと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "lose-the-tool-learn-the-motion": {
+    "before": [
+      "ua-utensils",
+      "b-old-new-work",
+      "isbn-9784103354116"
+    ],
+    "after": [
+      "isbn-9784875025924",
+      "b-old-new-work",
+      "isbn-9784103354116"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025924",
+    "reason": "織り、染め、焼きものなどの手仕事を世代を超えて受け継ぐ工芸士の取材記。道具だけを渡しても伝わらない技の存在に触れ、愛用の道具がなくなったときにも身体に残っている知恵と道具固有の働きを区別して考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-weekday-number": {
+    "before": [
+      "c-carers",
+      "under",
+      "c-teach"
+    ],
+    "after": [
+      "c-carers",
+      "under",
+      "isbn-9784811807157"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784811807157",
+    "reason": "地域の人たちが介護や生活支援を分担する活動の取材記。食事の配達や地域の居場所など、助ける内容を具体的にして支え合う仕組みを通して、漠然とした申し出と実際に頼める時間の違いを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-rotating-witness": {
+    "before": [
+      "c-carers",
+      "uc-mountainhut",
+      "pd-error"
+    ],
+    "after": [
+      "isbn-9784811807157",
+      "uc-mountainhut",
+      "pd-error"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784811807157",
+    "reason": "介護を一人の家族で抱え込まず地域の人たちで支える活動を描く本。交代で生活を支えるには何をしたかだけでなく、その人の日常を知る複数の人の観察や関わりをつなぐことが大切なのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "015": {
+    "before": [
+      "c-relating",
+      "under",
+      "c-carers"
+    ],
+    "after": [
+      "c-relating",
+      "under",
+      "isbn-9784811807157"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784811807157",
+    "reason": "介護する側とされる側の両方の暮らしを尊重して、地域で助け合う仕組みをつくった人たちの記録。自分で全ての世話をする役割と、必要な支援をつなぎ全体を支える役割の違いを考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "022": {
+    "before": [
+      "e-poplar",
+      "chat",
+      "c-listen"
+    ],
+    "after": [
+      "isbn-9784762832888",
+      "chat",
+      "c-listen"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762832888",
+    "reason": "社会心理学の研究から、自分や他者への決めつけを見直す考え方を紹介する本。返事がないという一つの行動から相手の気持ちを決めつけてしまうとき、実際の出来事と自分の解釈を分けて捉える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "024": {
+    "before": [
+      "c-dialogue",
+      "isbn-9784480440730",
+      "body"
+    ],
+    "after": [
+      "c-dialogue",
+      "isbn-9784480440730",
+      "isbn-9784762832888"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762832888",
+    "reason": "他者の行動を性格や自分の思い込みだけで説明する傾向を取り上げる社会心理学の本。相手の事情を確認せずわかったと思う態度が、どんなときに理解ではなく自分の思い込みへと変わるのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "apology-before-explanation": {
+    "before": [
+      "c-listen",
+      "pd-error",
+      "b-not-angry"
+    ],
+    "after": [
+      "c-listen",
+      "pd-error",
+      "isbn-9784762832888"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762832888",
+    "reason": "人の行動を性格だけに帰さず、その場の事情や別の可能性を考えるための社会心理学の本。謝る人が伝えたい状況と、聞く人が受け取った責任の説明は別かもしれないと、双方の捉え方から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "family-favorite-dish": {
+    "before": [
+      "pa-table-night",
+      "a-eat-together",
+      "ud-single-child"
+    ],
+    "after": [
+      "pa-table-night",
+      "a-eat-together",
+      "isbn-9784491053936"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491053936",
+    "reason": "三児の父が家庭での親子の話し合いを具体例から紹介する本。親が以前の好みを前提にするのではなく、今の子どもの気持ちや意見を聞くことを、実際の会話の工夫から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "temporary-house-rule": {
+    "before": [
+      "pd-spin",
+      "pa-housework",
+      "ud-decidable"
+    ],
+    "after": [
+      "pd-spin",
+      "pa-housework",
+      "isbn-9784491053936"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491053936",
+    "reason": "宿題や家の約束を親が一方的に決めず、子どもとも話し合いながら試す方法を紹介する本。試しに始めたルールについても、何のためかを共有し、続けるか変えるかを話し合うという考え方が得られる。",
+    "reviewed": "2026-12-26"
+  },
+  "rules-explain-once": {
+    "before": [
+      "ub-classic-puzzles",
+      "isbn-9784480684660",
+      "c-teach"
+    ],
+    "after": [
+      "isbn-9784491053936",
+      "isbn-9784480684660",
+      "c-teach"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491053936",
+    "reason": "親子の日常で、まず大人が全部を決めてしまうのではなく、実際にやってから話し合う工夫をまとめた本。遊びのルールも、相手が何に困ったのかを一度やって確かめてから教えるという視点を得られる。",
+    "reviewed": "2026-12-26"
+  },
+  "018": {
+    "before": [
+      "under",
+      "train",
+      "isbn-9784480075970"
+    ],
+    "after": [
+      "under",
+      "isbn-9784005010110",
+      "isbn-9784480075970"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010110",
+    "reason": "食べものの生産、家事や自然を守る活動など、貨幣のやり取りに現れにくい働きが経済を支えていることを考える新書。記録や売上に残らない仕事も、生活を営むために何を支えているかという観点から評価できる。",
+    "reviewed": "2026-12-26"
+  },
+  "056": {
+    "before": [
+      "b-old-new-work",
+      "consumption",
+      "train"
+    ],
+    "after": [
+      "b-old-new-work",
+      "consumption",
+      "isbn-9784005010110"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010110",
+    "reason": "食べものを手がかりに、市場での取引以外にも暮らしを支える共同の仕組みがあると考える本。値段と商品だけではなく、買う場所によって生産者や地域との関係がどう変わるかを考えるきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "borrow-a-spoon": {
+    "before": [
+      "ua-utensils",
+      "give",
+      "uc-shops"
+    ],
+    "after": [
+      "ua-utensils",
+      "give",
+      "isbn-9784005010110"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010110",
+    "reason": "食の生産や家事を題材に、金銭を介さず人々が生活を支える「共」の仕組みを考える本。道具の貸し借りを取引としてだけでなく、頼る側も担う側も無理なく続けられる共有の関係として考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "064": {
+    "before": [
+      "ud-decidable",
+      "someday",
+      "isbn-9784480440204"
+    ],
+    "after": [
+      "ud-decidable",
+      "isbn-9784866678375",
+      "isbn-9784480440204"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+    "reason": "なかなか決められない状態を情報・感情・意味づけの三つから整理する本。何も決めなかった時間をただの先延ばしと捉える前に、その間に新しい情報や気持ちの変化があったのかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "101": {
+    "before": [
+      "isbn-9784480685599",
+      "c-unplanned",
+      "ud-decision"
+    ],
+    "after": [
+      "isbn-9784480685599",
+      "isbn-9784866678375",
+      "ud-decision"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+    "reason": "考えているのに進めない状態を、情報の整理や感情、ものの見方の問題に分ける本。決めた後に迷いが戻ったときも、決断の正否をすぐ判断せず、何が新たに引っかかっているのか見つける手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "095": {
+    "before": [
+      "e-mistakes",
+      "e-life-map",
+      "ud-shadow"
+    ],
+    "after": [
+      "e-mistakes",
+      "isbn-9784866678375",
+      "ud-shadow"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+    "reason": "決断を止めている原因を情報や気持ち、その出来事への意味づけから見直す本。以前の約束を守りたい気持ちと現在の状況の変化を切り分けることで、守ること自体が目的になっていないか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "010": {
+    "before": [
+      "a-eat-together",
+      "a-chopsticks",
+      "ua-delicious-life"
+    ],
+    "after": [
+      "a-eat-together",
+      "isbn-9784594099848",
+      "ua-delicious-life"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594099848",
+    "reason": "一人で料理を選び食べる漫画『孤独のグルメ』へのトリビュート漫画や随筆を集めた本。誰かと分け合うときとは異なる、自分の好みやペースで味わう時間から、食卓に相手がいることで変わるものを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "where-to-eat-alone": {
+    "before": [
+      "ud-kitchen",
+      "pa-jam",
+      "a-chopsticks"
+    ],
+    "after": [
+      "ud-kitchen",
+      "pa-jam",
+      "isbn-9784594099848"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594099848",
+    "reason": "漫画家や作家たちが『孤独のグルメ』への思いを漫画や随筆で表した本。場所や形式にとらわれず一人で食べる喜びを読むと、食卓に座らず台所で済ませたい日には何を優先しているのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "038": {
+    "before": [
+      "d-travelpower",
+      "travel",
+      "isbn-9784480441089"
+    ],
+    "after": [
+      "isbn-9784594099848",
+      "travel",
+      "isbn-9784480441089"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594099848",
+    "reason": "一人で街の店に入り料理を選ぶ『孤独のグルメ』を、漫画や文章の異なる視点で楽しむ作品集。見知らぬ街でのお店選びには、未知の味を試す楽しさだけでなく、自分のペースで安心して食べる時間もあると考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "046": {
+    "before": [
+      "writing-reader",
+      "never",
+      "being-read"
+    ],
+    "after": [
+      "writing-reader",
+      "isbn-9784907461515",
+      "being-read"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907461515",
+    "reason": "児童文学を親子で読み、登場人物や場面について言葉を交わす対話読書の本。面白かったという一言の先に、どんな場面や言葉が気になったのかを具体的に話すと、読後の感想がどう広がるか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "045": {
+    "before": [
+      "b-my-father",
+      "never",
+      "ub-charm"
+    ],
+    "after": [
+      "b-my-father",
+      "isbn-9784907461515",
+      "ub-charm"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907461515",
+    "reason": "子どもと大人が同じ物語を読んでも違う感じ方をすることを、対話を通じて見つめる本。自分が以前とは違う年齢や立場で読み返したとき、同じ登場人物の別の面が見えてくるのはなぜか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "no-favorite-book": {
+    "before": [
+      "pb50-many-reading",
+      "isbn-9784480440587",
+      "never"
+    ],
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784480440587",
+      "isbn-9784907461515"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907461515",
+    "reason": "児童文学を手がかりに、親子が作品から受け取った気持ちを言葉にする方法を紹介する本。好きな本を人に話すときに、本の評価を説明することと、自分が実際に心を動かされた部分を伝えることの違いを考えられる。",
+    "reviewed": "2026-12-26"
   }
 }
