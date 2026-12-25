@@ -105,6 +105,8 @@ for (const [id, meta] of Object.entries(bibliography)) {
 
 // Split only known co-author credits; a middle dot is also part of many single names.
 const coCredits = new Map([
+  ['向坂くじら・柳原浩紀', ['向坂くじら', '柳原浩紀']],
+  ['山下玲子・有馬明恵', ['山下玲子', '有馬明恵']],
   ['向田邦子・向田和子', ['向田邦子', '向田和子']],
   ['角田光代・芳川泰久', ['角田光代', '芳川泰久']],
   ['本田創・高山英男・吉村生・三土たつお', ['本田創', '高山英男', '吉村生', '三土たつお']],

@@ -2525,6 +2525,66 @@
       "reading",
       "dialogue",
       "family"
+    ],
+    "isbn-9784534059857": [
+      "dialogue",
+      "language",
+      "writing-prose"
+    ],
+    "isbn-9784910053790": [
+      "money",
+      "prices-and-value",
+      "solo-time"
+    ],
+    "isbn-9784750361857": [
+      "work-role",
+      "time",
+      "dialogue"
+    ],
+    "isbn-9784594095451": [
+      "travel",
+      "solo-time",
+      "decision"
+    ],
+    "isbn-9784911191019": [
+      "decision",
+      "career-choices",
+      "solo-time"
+    ],
+    "isbn-9784622088387": [
+      "care",
+      "family",
+      "listening"
+    ],
+    "isbn-9784750359144": [
+      "learning",
+      "teaching-and-handover",
+      "solo-time"
+    ],
+    "isbn-9784845915699": [
+      "creativity",
+      "failure",
+      "work-in-progress"
+    ],
+    "isbn-9784845923151": [
+      "reading",
+      "creativity",
+      "writing-prose"
+    ],
+    "isbn-9784842918815": [
+      "dialogue",
+      "friendship",
+      "language"
+    ],
+    "isbn-9784911226278": [
+      "money",
+      "food",
+      "prices-and-value"
+    ],
+    "isbn-9784622096955": [
+      "time",
+      "decision",
+      "reading"
     ]
   }
 }

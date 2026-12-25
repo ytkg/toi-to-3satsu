@@ -1213,5 +1213,545 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784907461515",
     "reason": "児童文学を手がかりに、親子が作品から受け取った気持ちを言葉にする方法を紹介する本。好きな本を人に話すときに、本の評価を説明することと、自分が実際に心を動かされた部分を伝えることの違いを考えられる。",
     "reviewed": "2026-12-26"
+  },
+  "voice-on-the-page": {
+    "before": [
+      "b-not-angry",
+      "isbn-9784480512680",
+      "isbn-9784480685261"
+    ],
+    "after": [
+      "isbn-9784534059857",
+      "isbn-9784480512680",
+      "isbn-9784480685261"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+    "reason": "メールやチャットで誤解を防ぐための具体的な文例とルールを集めた本。声の調子や表情が伝わらない文章では、どの言葉や補足が相手の受け取り方を変えるのかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "plain-language-notice": {
+    "before": [
+      "isbn-9784480685001",
+      "isbn-9784480685261",
+      "isbn-9784480512635"
+    ],
+    "after": [
+      "isbn-9784534059857",
+      "isbn-9784480685261",
+      "isbn-9784480512635"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+    "reason": "メールやチャットで伝えたい内容を整理し、誤解を避けるための工夫を紹介する本。やさしい表現に変えても、相手が判断するための期限や条件などの情報は残したいと考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "after-i-dont-know": {
+    "before": [
+      "c-dialogue",
+      "isbn-9784480439659",
+      "isbn-9784480075734"
+    ],
+    "after": [
+      "isbn-9784534059857",
+      "isbn-9784480439659",
+      "isbn-9784480075734"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+    "reason": "仕事で使う文字によるコミュニケーションを具体的な文例で解説する本。チャットでわからないと伝える場面を想像し、何がわかっていてどこを確かめたいのかも伝えると会話がどう進むかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "first-earned-money": {
+    "before": [
+      "abacus",
+      "ua-happy-price",
+      "c-own-work"
+    ],
+    "after": [
+      "abacus",
+      "ua-happy-price",
+      "isbn-9784910053790"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910053790",
+    "reason": "自分の口座残高や借りたお金、自由とお金という関係を、著者の暮らしから見つめるエッセイ。初めて稼いだお金が、買える物の量とは別に、自分で何かを選べるという感覚を持たせることについて考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "055": {
+    "before": [
+      "ua-do-not-pay",
+      "consumption",
+      "ue-liquid"
+    ],
+    "after": [
+      "ua-do-not-pay",
+      "isbn-9784910053790",
+      "ue-liquid"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910053790",
+    "reason": "お金を使うことと自分の自由との関係を、著者自身の経験から考えた随筆集。決まった支払いが続いているとき、それが今の生活で何を支えているのか改めて問うきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "budget-kept-promise": {
+    "before": [
+      "ua-wallet",
+      "e-life-map",
+      "ud-less-life"
+    ],
+    "after": [
+      "ua-wallet",
+      "e-life-map",
+      "isbn-9784910053790"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910053790",
+    "reason": "日々のお金の使い方や人との貸し借り、自分の生活を選ぶ自由を題材にしたエッセイ。貯金につけた目的が変わったとき、数字を守ることと今必要なことに使うことをどう考えるか問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "019": {
+    "before": [
+      "b-old-new-work",
+      "c-own-work",
+      "meal"
+    ],
+    "after": [
+      "b-old-new-work",
+      "isbn-9784750361857",
+      "meal"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750361857",
+    "reason": "労働という考え方の歴史をたどり、人工知能が普及する時代の仕事と協働の意味を問う本。人が手を動かす仕事を機械に替えたとき、効率以外に得ていたものは何かを考えるきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "013": {
+    "before": [
+      "thoughts",
+      "time",
+      "e-own-time"
+    ],
+    "after": [
+      "thoughts",
+      "isbn-9784750361857",
+      "e-own-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750361857",
+    "reason": "人が何のために働くのかを、労働の歴史や他者との協働から問い直す本。目に見える成果物が少ない一日も、人との相談や調整など、次の仕事を可能にした活動から捉え直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "006": {
+    "before": [
+      "time",
+      "thoughts",
+      "someday"
+    ],
+    "after": [
+      "isbn-9784750361857",
+      "thoughts",
+      "someday"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750361857",
+    "reason": "技術が進歩する社会で、労働や協働の意味を考える本。便利な仕組みが生まれても、余った時間が別の仕事に使われると一日は楽にならないかもしれない。何を効率化するための技術なのかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "037": {
+    "before": [
+      "d-travelpower",
+      "d-swallow",
+      "excursion"
+    ],
+    "after": [
+      "d-travelpower",
+      "isbn-9784594095451",
+      "excursion"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594095451",
+    "reason": "五十代からのひとり旅を楽しむ著者が、荷物や店選び、海外旅行の工夫を紹介する本。持ち物を減らすことで、移動先や予定を自分の気持ちに合わせて変えやすくなることを実際の旅から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "041": {
+    "before": [
+      "someday",
+      "d-swallow",
+      "d-travelpower"
+    ],
+    "after": [
+      "someday",
+      "isbn-9784594095451",
+      "d-travelpower"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594095451",
+    "reason": "一人でも出かけられる旅の計画や、旅先での自分の過ごし方を紹介する本。行きたい場所を思い浮かべ続けているとき、実際の移動を難しくしているものが何かを考える手がかりにもなる。",
+    "reviewed": "2026-12-26"
+  },
+  "travel-late-arrival": {
+    "before": [
+      "d-swallow",
+      "pd-bright-night",
+      "uc-far-town"
+    ],
+    "after": [
+      "isbn-9784594095451",
+      "pd-bright-night",
+      "uc-far-town"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594095451",
+    "reason": "ひとり旅を重ねた著者が、滞在先で安心して過ごすための荷物や場所選びの工夫を書いた本。初めての街に遅く着いた場面を想像し、観光の魅力よりも先に安心して過ごせる拠点を見つけたい気持ちを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "001": {
+    "before": [
+      "today",
+      "kind-to-self",
+      "errors"
+    ],
+    "after": [
+      "today",
+      "isbn-9784911191019",
+      "errors"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911191019",
+    "reason": "五人の女性へのインタビューから、周囲の評価に合わせず、自分のものさしで暮らしていくことを考える本。大人ならこうあるべきだと思ってきた基準を、実際に自分が大切にしたいものと比べることができる。",
+    "reviewed": "2026-12-26"
+  },
+  "096": {
+    "before": [
+      "c-own-work",
+      "e-poplar",
+      "house"
+    ],
+    "after": [
+      "c-own-work",
+      "isbn-9784911191019",
+      "house"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911191019",
+    "reason": "仕事や暮らしのなかで自分にとっての基準を考える五人の女性の話を収録する本。生活の形が変わっても手放したくないものがあるとき、何を変えたいかと何を大切にしてきたかを分けて考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "walk-away-from-explanation": {
+    "before": [
+      "isbn-9784480513496",
+      "ud-reflection",
+      "friend"
+    ],
+    "after": [
+      "isbn-9784480513496",
+      "ud-reflection",
+      "isbn-9784911191019"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911191019",
+    "reason": "五人の女性の語りを通じて、他人に自分をよく見せることより自分で納得できる暮らしを考える本。相手の理解を得るために何でも説明する必要があるのか、自分の基準を持つことから問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-receiving-choice": {
+    "before": [
+      "isbn-9784480440327",
+      "ud-garden",
+      "c-witch"
+    ],
+    "after": [
+      "isbn-9784480440327",
+      "ud-garden",
+      "isbn-9784622088387"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622088387",
+    "reason": "精神科医・神谷美恵子が、病や老いを抱える人と支える人の関係を論考や対話で考えた本。支援する側が便利だと思う方法を先に選ぶと、本人の希望や判断を奪うことがあるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-third-party-story": {
+    "before": [
+      "chat",
+      "c-relating",
+      "b-not-angry"
+    ],
+    "after": [
+      "isbn-9784622088387",
+      "c-relating",
+      "b-not-angry"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622088387",
+    "reason": "医療や看護に携わる人が相手の気持ちや尊厳をどう受け止めるかを考える、神谷美恵子の文章や対話をまとめた本。支える側が悩みを話すときにも、話題にされる本人への配慮がどこまで必要か考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "extra-pair-of-hands": {
+    "before": [
+      "under",
+      "c-listen",
+      "isbn-9784480075420"
+    ],
+    "after": [
+      "isbn-9784622088387",
+      "c-listen",
+      "isbn-9784480075420"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622088387",
+    "reason": "医療や看護の場で人を支えるという行為を、する側とされる側の関係から考える本。手を貸す前に本人が何を望み、何を自分で決めたいのかを確かめるという視点は、職場の助け合いにもつながる。",
+    "reviewed": "2026-12-26"
+  },
+  "083": {
+    "before": [
+      "errors",
+      "isbn-9784480684615",
+      "thoughts"
+    ],
+    "after": [
+      "isbn-9784750359144",
+      "isbn-9784480684615",
+      "thoughts"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750359144",
+    "reason": "集団での学習が合わない人や大人の学び直しについて、国語教室や自学自習の実践から考える本。上達を他人との比較で測らず、自分が何を面白がっていたかを出発点に学び直す方法を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "beginner-at-something-else": {
+    "before": [
+      "c-teach",
+      "ub-toyota-shopfloor",
+      "isbn-9784480684318"
+    ],
+    "after": [
+      "c-teach",
+      "isbn-9784750359144",
+      "isbn-9784480684318"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750359144",
+    "reason": "学習塾や国語教室での実践を通して、集団の速度に合わせない学び方を問い直す本。慣れた分野での成果を新しい分野へ持ち込まず、自分に合った始め方を探すきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "090": {
+    "before": [
+      "b-mathplay",
+      "isbn-9784480075758",
+      "b-novelist"
+    ],
+    "after": [
+      "isbn-9784750359144",
+      "isbn-9784480075758",
+      "b-novelist"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750359144",
+    "reason": "自分で学ぶことを、教室で決められた方法に従うこととは違うものとして考える本。白紙の前で自由に作ることが難しいときも、自分で試す小さな題材や手がかりを選べるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "092": {
+    "before": [
+      "e-mistakes",
+      "errors",
+      "c-unplanned"
+    ],
+    "after": [
+      "e-mistakes",
+      "isbn-9784845915699",
+      "c-unplanned"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845915699",
+    "reason": "美術や科学、音楽など多様な分野の事例を通じて、行き詰まりを乗り越える発想を紹介する本。最初から正解に向かうことだけを求めず、試した結果から次の方法を見つける創作の考え方に触れられる。",
+    "reviewed": "2026-12-26"
+  },
+  "what-failed-prototypes-record": {
+    "before": [
+      "b-mathplay",
+      "e-mistakes",
+      "ub-how-i-write"
+    ],
+    "after": [
+      "isbn-9784845915699",
+      "e-mistakes",
+      "ub-how-i-write"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845915699",
+    "reason": "創造性を養う八十六の発想を、さまざまな創作者の事例から紹介する本。うまくいかなかった過程に注目することで、完成品には表れない判断や別の可能性も見つかるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "collecting-without-a-project": {
+    "before": [
+      "ua-craft-object",
+      "b-creative-gene",
+      "ub-renaissance"
+    ],
+    "after": [
+      "isbn-9784845915699",
+      "b-creative-gene",
+      "ub-renaissance"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845915699",
+    "reason": "芸術家や科学者などが新しい見方を見つけるために試してきた発想の工夫を紹介する本。まだ目的が決まっていない素材を集めることも、後から異なるものを組み合わせるための下地になりうると考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "047": {
+    "before": [
+      "b-creative-gene",
+      "b-translation",
+      "isbn-9784480513458"
+    ],
+    "after": [
+      "b-creative-gene",
+      "isbn-9784845923151",
+      "isbn-9784480513458"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845923151",
+    "reason": "小説やノンフィクションを読みながら語り方や文章の技法を自分の創作に生かすための本。好きな作品から学んだ表現をそのまま借りるのではなく、なぜその表現が効果的かを理解したうえで使うことを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "042": {
+    "before": [
+      "ub-fashion",
+      "b-translation",
+      "b-creative-gene"
+    ],
+    "after": [
+      "ub-fashion",
+      "b-translation",
+      "isbn-9784845923151"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845923151",
+    "reason": "文学作品の登場人物や視点、文章の特徴を分析しながら、書く力を養う読書術の本。うまく説明できない好みも、具体的な一文や場面を選んで見せることから言葉にできるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "049": {
+    "before": [
+      "isbn-9784480513779",
+      "isbn-9784480512635",
+      "isbn-9784480441140"
+    ],
+    "after": [
+      "isbn-9784480513779",
+      "isbn-9784845923151",
+      "isbn-9784480441140"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845923151",
+    "reason": "小説やノンフィクションの語りや視点、文章の構造を読み解く本。書かれていないことでも、語り手の選んだ場面や視点によって読者に伝わるものがあるのか、自分で読む際に確かめられる。",
+    "reviewed": "2026-12-26"
+  },
+  "025": {
+    "before": [
+      "isbn-9784480441126",
+      "friend",
+      "body"
+    ],
+    "after": [
+      "isbn-9784480441126",
+      "isbn-9784842918815",
+      "body"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784842918815",
+    "reason": "自己評価や他人への印象、人の行動をどう解釈するかを扱う社会心理学の入門書。親しい相手ほど自分に対する評価を気にすることがあるのか、親密さと言いづらさの関係を考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "friendship-unequal-address": {
+    "before": [
+      "friend",
+      "c-friendship",
+      "c-dialogue"
+    ],
+    "after": [
+      "isbn-9784842918815",
+      "c-friendship",
+      "c-dialogue"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784842918815",
+    "reason": "集団の中や人との関係において、自己評価や他者への印象がどう生まれるかを扱う心理学の本。大人数で話す際と二人きりの場面では、同じ人に対しても振る舞いが変わる理由を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "043": {
+    "before": [
+      "friend",
+      "body",
+      "b-not-angry"
+    ],
+    "after": [
+      "friend",
+      "isbn-9784842918815",
+      "b-not-angry"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784842918815",
+    "reason": "社会心理学の研究から、他者の行動への理解や印象の形成を学ぶ本。呼び名の違いが自分や相手の役割をどう意識させ、関係を捉える手がかりになっているのかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "052": {
+    "before": [
+      "consumption",
+      "ua-happy-price",
+      "abacus"
+    ],
+    "after": [
+      "consumption",
+      "ua-happy-price",
+      "isbn-9784911226278"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226278",
+    "reason": "米の値段や地域の経済など身近な問題を通して、お金の価値を問い直す随筆や対談を収録した雑誌。いつも安い方を選ぶことが生産者や地域との関係、暮らしの先々にどのような意味を持つのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "receipt-for-staples": {
+    "before": [
+      "ua-wallet",
+      "ua-happy-price",
+      "isbn-9784480076069"
+    ],
+    "after": [
+      "ua-wallet",
+      "isbn-9784911226278",
+      "isbn-9784480076069"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226278",
+    "reason": "お金と暮らしを特集し、米の価格や地域でお金が回る仕組みについて考える雑誌。いつもの買い物で値段の変化を感じたとき、その背景にどんな作り手や売り手の事情があるのか目を向けられる。",
+    "reviewed": "2026-12-26"
+  },
+  "054": {
+    "before": [
+      "consumption",
+      "minimal",
+      "ua-craft-object"
+    ],
+    "after": [
+      "consumption",
+      "isbn-9784911226278",
+      "ua-craft-object"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226278",
+    "reason": "米の値段や地域でのお金の流れなど、生活者の経験から経済を考える雑誌。買うか買わないかという個人の判断も、何を大切にしてどんな暮らしや仕事にお金を回したいかと結びつくことを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "070": {
+    "before": [
+      "c-own-work",
+      "thoughts",
+      "e-forget"
+    ],
+    "after": [
+      "c-own-work",
+      "isbn-9784622096955",
+      "e-forget"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622096955",
+    "reason": "著者自身の経験とモンテーニュの『エセー』を行き来しながら、自由や読書、老いをめぐる考えを深める本。締切がない営みを、成果の完成だけでなく自分で選んでいつまで続けるかという視点から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "071": {
+    "before": [
+      "time",
+      "e-what-time",
+      "e-own-time"
+    ],
+    "after": [
+      "time",
+      "isbn-9784622096955",
+      "e-own-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622096955",
+    "reason": "モンテーニュの文章を手がかりに、日常や読書の時間をどう生きるか考える随筆。予定の間の余った時間を無駄として扱うことと、その時間自体を自分のものとして味わうことの違いを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "097": {
+    "before": [
+      "c-unplanned",
+      "c-witch",
+      "ud-less-life"
+    ],
+    "after": [
+      "c-unplanned",
+      "c-witch",
+      "isbn-9784622096955"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622096955",
+    "reason": "モンテーニュの『エセー』を自らの経験に照らして読み、自由や生き方について考える本。一度選んだ道を絶対の正解と決めつけず、選んだあとの生活のなかでどう考え続けるかを問い直せる。",
+    "reviewed": "2026-12-26"
   }
 }

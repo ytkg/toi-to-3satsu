@@ -17,7 +17,7 @@ for (const id of paths) {
   for (const book of bookIds) assert(read(`books/${book}/index.html`).includes(`href="../../authors/${id}/"`));
   for (const question of questions) assert(read(`questions/${question}/index.html`).includes('<link rel="canonical"'));
 }
-for (const [name, book] of [['向田邦子','a-mukoda-home'], ['向田和子','a-mukoda-home'], ['角田光代','e-proust'], ['芳川泰久','e-proust'], ['マルセル・プルースト','e-proust'], ['栩木伸明','isbn-9784480441140'], ['佐藤徹郎','isbn-9784875025924'], ['田中克佳','isbn-9784875025924']]) {
+for (const [name, book] of [['向田邦子','a-mukoda-home'], ['向田和子','a-mukoda-home'], ['角田光代','e-proust'], ['芳川泰久','e-proust'], ['マルセル・プルースト','e-proust'], ['栩木伸明','isbn-9784480441140'], ['佐藤徹郎','isbn-9784875025924'], ['田中克佳','isbn-9784875025924'], ['向坂くじら','isbn-9784750359144'], ['柳原浩紀','isbn-9784750359144'], ['山下玲子','isbn-9784842918815'], ['有馬明恵','isbn-9784842918815'], ['神谷美恵子','isbn-9784622088387'], ['外口玉子','isbn-9784622088387'], ['エリン・M・プッシュマン','isbn-9784845923151'], ['中田勝猛','isbn-9784845923151']]) {
   const id = authorId(name);
   assert(paths.includes(id));
   assert(read(`authors/${id}/index.html`).includes(`href="../../books/${book}/"`));
