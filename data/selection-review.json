@@ -88,5 +88,590 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784910108285",
     "reason": "少年時代の昆虫の本や、年月を置いて読み返す本との出会いをつづる随筆。すぐに開かない本も、いつか違う自分が出会い直すために手元に残しているのかもしれない。引っ越しのたびに持ち運ぶ理由を考えたいときに。",
     "reviewed": "2026-12-26"
+  },
+  "008": {
+    "before": [
+      "meal",
+      "a-soup-road",
+      "kind-to-self"
+    ],
+    "after": [
+      "meal",
+      "a-soup-road",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326653935",
+    "reason": "手帳術や片づけの指南書が、日常をどのように自己改善の対象にしているか研究する本。自分のために始めた習慣が、いつの間にか「もっとよくしなければ」という義務に変わる仕組みを、社会の側から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "061": {
+    "before": [
+      "kind-to-self",
+      "time",
+      "b-not-angry"
+    ],
+    "after": [
+      "kind-to-self",
+      "time",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326653935",
+    "reason": "自己啓発の言説が生き方や日々の管理に入り込む様子を、読者や作り手の調査から捉える。ご褒美さえ達成度と結びつけてしまうとき、楽しむことまで自己評価の仕組みになっていないか問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "rest-no-tally": {
+    "before": [
+      "kind-to-self",
+      "ud-less-life",
+      "time"
+    ],
+    "after": [
+      "kind-to-self",
+      "ud-less-life",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326653935",
+    "reason": "手帳術や生活改善の情報を社会学的に読み解く研究書。休息を記録して良し悪しを評価する行為まで自己改善の一部になると、休む時間の意味が変わることを考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "003": {
+    "before": [
+      "minimal",
+      "consumption",
+      "give"
+    ],
+    "after": [
+      "minimal",
+      "isbn-9784910512266",
+      "give"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910512266",
+    "reason": "物を一つずつ見直し、短い時間で生活空間を整える片づけの本。買うときの期待とは違い、手放すときに何を残したいと考えるのか、小さな持ち物から自分の暮らしに必要な条件を見つけられる。",
+    "reviewed": "2026-12-26"
+  },
+  "007": {
+    "before": [
+      "house",
+      "minimal",
+      "under"
+    ],
+    "after": [
+      "house",
+      "isbn-9784910512266",
+      "under"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910512266",
+    "reason": "一度に家全体を変えず、ペン一本のような小さな場所から暮らしを整える実用書。理想の家を目指すより、いま自分が不便に感じる一角を変えることが、家で落ち着くための具体的な手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "old-label-in-drawer": {
+    "before": [
+      "ub-renaissance",
+      "pa-housework",
+      "minimal"
+    ],
+    "after": [
+      "ub-renaissance",
+      "isbn-9784910512266",
+      "minimal"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910512266",
+    "reason": "完璧な収納を目指すのではなく、今の生活に合った小さな片づけを積み重ねる方法を紹介する。分類のラベルを増やすことが目的になっていないか、使う物の量や置き方から見直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "whose-housework-standard": {
+    "before": [
+      "under",
+      "c-carers",
+      "pa-housework"
+    ],
+    "after": [
+      "isbn-9784787235022",
+      "c-carers",
+      "pa-housework"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+    "reason": "日本・中国・デンマークの家族とケアを比較した社会学の本。家事を担う人への愛情や役割の期待があると、誰が終わりを決めるかまで当然視されやすい。家庭ごとの基準を社会的な規範と分けて考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-is-not-a-debt": {
+    "before": [
+      "c-carers",
+      "pd-spin",
+      "ud-letters-family"
+    ],
+    "after": [
+      "c-carers",
+      "isbn-9784787235022",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+    "reason": "家族の介護や育児を愛情と結びつける規範を国際比較から明らかにする本。世話を愛情の証しと考えると、お返しまで同じ形で引き受ける義務になりやすい。ケアする側とされる側の権利を分けて考える視点が得られる。",
+    "reviewed": "2026-12-26"
+  },
+  "hours-on-loan": {
+    "before": [
+      "isbn-9784480077363",
+      "c-carers",
+      "e-own-time"
+    ],
+    "after": [
+      "isbn-9784480077363",
+      "c-carers",
+      "isbn-9784787235022"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+    "reason": "ケアを家族だけで支えるのではなく、社会とのつながりの中で捉える研究書。誰かに付き添った時間を失われた自分の時間としてだけ数えず、その時間を自分が選べるのか、別の支えも得られるのかを問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "014": {
+    "before": [
+      "c-dialogue",
+      "c-listen",
+      "isbn-9784480440778"
+    ],
+    "after": [
+      "isbn-9784910024004",
+      "c-listen",
+      "isbn-9784480440778"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910024004",
+    "reason": "子どもや大人の哲学対話を実践するため、進行や問いかけ、場の準備を紹介する本。結論を急がず、発言の多い人だけで話を進めない場をつくる工夫は、職場の会議で黙っている人の声を聞く方法にもつながる。",
+    "reviewed": "2026-12-26"
+  },
+  "100": {
+    "before": [
+      "chat",
+      "c-dialogue",
+      "ud-reflection"
+    ],
+    "after": [
+      "chat",
+      "isbn-9784910024004",
+      "ud-reflection"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910024004",
+    "reason": "答えが決まっていない問いを、違う考えの人と話し合うための手引き。考えを変えることが失敗ではなく、対話で新しく気づいたことにもなる場を想像すると、以前と違う結論も伝えやすくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "not-taking-side-yet": {
+    "before": [
+      "c-listen",
+      "ud-reflection",
+      "isbn-9784480076090"
+    ],
+    "after": [
+      "isbn-9784910024004",
+      "ud-reflection",
+      "isbn-9784480076090"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910024004",
+    "reason": "子ども哲学の実践を通して、唯一の正解を求めず考えを深める対話の進め方を紹介する。賛否をただ保留することと、相手の言葉を受けて別の問いを見つけることの違いを、場づくりから考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "069": {
+    "before": [
+      "e-poplar",
+      "e-mistakes",
+      "c-witch"
+    ],
+    "after": [
+      "isbn-9784004312703",
+      "e-mistakes",
+      "c-witch"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784004312703",
+    "reason": "希望学の研究と、挫折を経験した人々への聞き取りをもとに、希望がどこから生まれるかを考える本。間に合わなかったときにも、その経験から生まれる新しい出会いや予想外の方向に目を向けられる。",
+    "reviewed": "2026-12-26"
+  },
+  "093": {
+    "before": [
+      "e-life-map",
+      "c-unplanned",
+      "isbn-9784480439291"
+    ],
+    "after": [
+      "e-life-map",
+      "isbn-9784004312703",
+      "isbn-9784480439291"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784004312703",
+    "reason": "希望はあらかじめ決めた計画だけでなく、人との出会いや失敗の経験からも生まれると考える本。選ばなかった道が気になる気持ちを、現在への不満だけでなく、これからの可能性に気づく手がかりとして眺められる。",
+    "reviewed": "2026-12-26"
+  },
+  "099": {
+    "before": [
+      "travel",
+      "train",
+      "someday"
+    ],
+    "after": [
+      "travel",
+      "train",
+      "isbn-9784004312703"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784004312703",
+    "reason": "偶然の出会いや挫折を通して希望がどう生まれるかを考える社会科学の本。目的を立てて進んだ道だけが人生なのではなく、後から意味を見いだした経験を自分の歩みとして取り直す視点を得られる。",
+    "reviewed": "2026-12-26"
+  },
+  "why-pay-for-free-place": {
+    "before": [
+      "isbn-9784480684448",
+      "ue-loss",
+      "isbn-9784480685070"
+    ],
+    "after": [
+      "isbn-9784865592948",
+      "ue-loss",
+      "isbn-9784480685070"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865592948",
+    "reason": "図書館は何のためにあるのか、書物の共有は社会に何をもたらすのかを論じた講演と随筆の本。自分が今すぐ利用しなくても、誰かが未知の本と出会える場所を共同で支えるという価値を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "library-next-shelf": {
+    "before": [
+      "isbn-9784480684448",
+      "pb50-many-reading",
+      "isbn-9784480440679"
+    ],
+    "after": [
+      "isbn-9784480684448",
+      "isbn-9784865592948",
+      "isbn-9784480440679"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865592948",
+    "reason": "図書館を、知っている本を取り出すだけでなく未知の世界につながる場所として考える本。目当ての本がなくても隣の棚を見る時間は、効率的な検索では得られなかった問いや自分の知らないことに気づく機会になる。",
+    "reviewed": "2026-12-26"
+  },
+  "spending-to-keep-place": {
+    "before": [
+      "uc-shops",
+      "isbn-9784480684448",
+      "consumption"
+    ],
+    "after": [
+      "uc-shops",
+      "isbn-9784480684448",
+      "isbn-9784865592948"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865592948",
+    "reason": "図書館や独立書店など、本を守る人たちと書物の公共性についての講演・随筆集。必要な商品を買うだけではなく、街に本を選び思いがけないものと出会える場所を残すために買うという行為を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "021": {
+    "before": [
+      "c-own-work",
+      "c-unplanned",
+      "isbn-9784480684127"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "c-unplanned",
+      "isbn-9784480684127"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "reason": "何度も転職した人たちの語りを分析し、一つの企業に所属し続けるのとは異なるキャリアの形を考える研究書。肩書きの変化を並べるより、それぞれの職場を通して身につけたことや自分の仕事の意味をたどれる。",
+    "reviewed": "2026-12-26"
+  },
+  "rules-from-my-last-job": {
+    "before": [
+      "c-unplanned",
+      "ub-toyota-shopfloor",
+      "b-old-new-work"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "ub-toyota-shopfloor",
+      "b-old-new-work"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "reason": "転職を重ねた人が、職場の経験を通して自分の仕事をどう捉え直したかを聞き取った研究。前の職場のやり方が自分の仕事観に結びついていると、新しい職場でそれを変えることは単なる手順の変更ではないと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "094": {
+    "before": [
+      "c-own-work",
+      "c-witch",
+      "kind-to-self"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "c-witch",
+      "kind-to-self"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "reason": "転職を重ねた人の経験を分析し、退職や転職を失敗という一つの物差しで捉え直さないキャリア研究。仕事を辞めることを考えているとき、今の職場で過ごした期間だけでなく、経験が次にどうつながるかを問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "084": {
+    "before": [
+      "forest-notes",
+      "museum",
+      "b-my-father"
+    ],
+    "after": [
+      "isbn-9784817041227",
+      "museum",
+      "b-my-father"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784817041227",
+    "reason": "毛筆と体の関係から、自分らしい線や文字のあり方を学ぶ書道の入門書。誰かに見せるためでなく描くとき、完成した形よりも手を動かしながら自分が感じたことを大切にする、という別の創作のあり方を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "087": {
+    "before": [
+      "isbn-9784480513397",
+      "ub-renaissance",
+      "b-eccentric-art"
+    ],
+    "after": [
+      "isbn-9784817041227",
+      "ub-renaissance",
+      "b-eccentric-art"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784817041227",
+    "reason": "座り方や筆の動かし方、楷書と行書の実践を通して、自分の書を探すための本。同じ筆と墨を使っても、身体の使い方や線を選ぶ感覚の違いで表現が変わることを、身近な実践から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "091": {
+    "before": [
+      "b-mathplay",
+      "thoughts",
+      "b-eccentric-art"
+    ],
+    "after": [
+      "b-mathplay",
+      "isbn-9784817041227",
+      "b-eccentric-art"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784817041227",
+    "reason": "毛筆の運びから文字の形へと、書の技法と自分の表現を学ぶ本。完成した文字だけでなく、それを作る身体の動きや筆の扱いが理解できた瞬間に嬉しさがあるのはなぜか、実際に手を動かしながら考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "020": {
+    "before": [
+      "isbn-9784480684981",
+      "thoughts",
+      "e-own-time"
+    ],
+    "after": [
+      "isbn-9784480684981",
+      "isbn-9784877232153",
+      "e-own-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+    "reason": "森の湖畔で暮らしたソローの言葉を中心に編んだ本。物や人から離れた環境で静けさや自然の観察を楽しむ姿を通して、自分で選んだ一人の時間と、望んでいない孤立との違いに目を向けられる。",
+    "reviewed": "2026-12-26"
+  },
+  "028": {
+    "before": [
+      "c-friendship",
+      "isbn-9784480684431",
+      "isbn-9784480440488"
+    ],
+    "after": [
+      "isbn-9784877232153",
+      "isbn-9784480684431",
+      "isbn-9784480440488"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+    "reason": "ソローが森での日々から考えた静けさや一人の暮らしを、言葉を集めて紹介する本。一人でいることが心地よく感じられるのか、それとも人とのつながりを求めているのか、自分の時間の質から区別するきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "002": {
+    "before": [
+      "time",
+      "ua-daywalk",
+      "kind-to-self"
+    ],
+    "after": [
+      "time",
+      "ua-daywalk",
+      "isbn-9784877232153"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+    "reason": "森の生活を題材に、静かな時間や持ち物の少ない暮らしの豊かさを考えたソローの言葉を編んだ本。成果や予定を増やすことだけではなく、外の景色や自分の思索に時間を使う休日のよさを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "076": {
+    "before": [
+      "d-weeds",
+      "uc-entomologist",
+      "d-garden"
+    ],
+    "after": [
+      "d-weeds",
+      "uc-entomologist",
+      "isbn-9784829962084"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784829962084",
+    "reason": "身近な野生植物と、それを訪れる昆虫などの関係を、若い研究者の観察・実験から紹介する本。虫の種類を知ると、葉や花のそばでその虫が何をしているのかも気になり、道ばたの見え方が変わる。",
+    "reviewed": "2026-12-26"
+  },
+  "walk-nature-slowness": {
+    "before": [
+      "uc-entomologist",
+      "d-weeds",
+      "forest-notes"
+    ],
+    "after": [
+      "uc-entomologist",
+      "d-weeds",
+      "isbn-9784829962084"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784829962084",
+    "reason": "ハチやアリなど、花を訪れる動物と植物との関わりを、身近な野草の観察から読み解く本。ゆっくり歩くと一輪の花に集まる生きものの違いまで見える。景色を点ではなく関係として眺め直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "keeping-insect-distance": {
+    "before": [
+      "uc-entomologist",
+      "forest-notes",
+      "under"
+    ],
+    "after": [
+      "uc-entomologist",
+      "forest-notes",
+      "isbn-9784829962084"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784829962084",
+    "reason": "野生植物の花と動物の関係について、研究者たちが観察や仮説を重ねた過程を紹介する本。花粉を運ぶ虫が自然に近づく様子を知るには、触れて確認するだけでなく、少し離れて行動を待つことにも意味がある。",
+    "reviewed": "2026-12-26"
+  },
+  "buried-river": {
+    "before": [
+      "uc-drains",
+      "e-map",
+      "pc-strange-placenames"
+    ],
+    "after": [
+      "uc-drains",
+      "isbn-9784902695045",
+      "pc-strange-placenames"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784902695045",
+    "reason": "江戸から現代の東京に存在した川や堀、用水路を、古い測量図と現在の地図を対照してたどる本。水面が消えたあとでも、道路の曲がり方や地形、地名に川の来歴を見つけられるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "river-without-bridge": {
+    "before": [
+      "e-map",
+      "uc-far-town",
+      "excursion"
+    ],
+    "after": [
+      "e-map",
+      "uc-far-town",
+      "isbn-9784902695045"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784902695045",
+    "reason": "江戸・東京の現旧水路を地図と写真で追い、川を挟んだ街の成り立ちを知るための本。地図上の距離と、橋や通路の有無で変わる実際の行き来との違いから、近所という感覚を問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "address-of-a-bridge": {
+    "before": [
+      "e-map",
+      "uc-drains",
+      "train"
+    ],
+    "after": [
+      "e-map",
+      "uc-drains",
+      "isbn-9784902695045"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784902695045",
+    "reason": "東京二十三区の河川や過去の水路を、古地図と現代地図から復元する辞典。川の流れが街の道や地形をつくってきたことを知ると、橋を渡った瞬間に感じる境目が、どこから生まれたかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "first-picture-in-the-museum": {
+    "before": [
+      "museum",
+      "ub-unusual-paintings",
+      "pb50-permanent-collection"
+    ],
+    "after": [
+      "museum",
+      "isbn-9784907542320",
+      "pb50-permanent-collection"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542320",
+    "reason": "名画の全体と細部を行き来しながら、絵の中に描かれた小さなものを探す絵本。題名や作者名でなく、人物のしぐさや気になる形にまず目が留まるという体験から、一枚の絵を選ぶ理由を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "move-in-museum": {
+    "before": [
+      "museum",
+      "d-araki",
+      "ub-unusual-paintings"
+    ],
+    "after": [
+      "museum",
+      "isbn-9784907542320",
+      "ub-unusual-paintings"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542320",
+    "reason": "絵の全体を眺めたり、細部の探しものをしたりする遊びを通して名画に親しむ本。作品から離れると全体の配置が見え、近づくと人物や物の違いに気づくという、鑑賞する距離の変化を実感しやすい。",
+    "reviewed": "2026-12-26"
+  },
+  "picture-before-caption": {
+    "before": [
+      "museum",
+      "ub-unusual-paintings",
+      "isbn-9784480513571"
+    ],
+    "after": [
+      "museum",
+      "ub-unusual-paintings",
+      "isbn-9784907542320"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542320",
+    "reason": "名画を見ながら絵の中のものを探し、描かれた歴史や物語にも親しめる本。最初に自分の目で探して気づいたことと、後で説明を読んでわかったことを比べると、見る楽しさと知識の役割を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "039": {
+    "before": [
+      "train",
+      "e-map",
+      "isbn-9784480075529"
+    ],
+    "after": [
+      "isbn-9784909542250",
+      "e-map",
+      "isbn-9784480075529"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909542250",
+    "reason": "現在の東京の風景に江戸時代などの人物のイラストを重ね、古地図と現代地図を使って歴史の現場を紹介する本。見慣れた街も、過去にそこで起きた出来事を知れば、初めて歩く場所のように探訪できる。",
+    "reviewed": "2026-12-26"
+  },
+  "040": {
+    "before": [
+      "d-araki",
+      "e-map",
+      "uc-drains"
+    ],
+    "after": [
+      "isbn-9784909542250",
+      "e-map",
+      "uc-drains"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909542250",
+    "reason": "いまの東京の道や建物に昔の武者や町の人々の姿を重ねて描き、場所の歴史を伝える本。車から降りて道の形や坂を見直すと、移動の通り道だった街に昔の人の暮らしを想像する余地が生まれる。",
+    "reviewed": "2026-12-26"
+  },
+  "shop-in-old-photo": {
+    "before": [
+      "ua-mukoda-tokyo",
+      "isbn-9784480440990",
+      "isbn-9784480684196"
+    ],
+    "after": [
+      "isbn-9784909542250",
+      "isbn-9784480440990",
+      "isbn-9784480684196"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909542250",
+    "reason": "古地図や現代地図と、現在の風景に重ねた歴史のイラストで東京を歩くガイド。写真に写った店を今の街で探すときも、同じ場所の昔と今を重ねることで、当時の道筋や街並みに目を向けられる。",
+    "reviewed": "2026-12-26"
   }
 }

@@ -2400,6 +2400,71 @@
       "reading",
       "reading-again",
       "memory"
+    ],
+    "isbn-9784326653935": [
+      "habit",
+      "time",
+      "rest"
+    ],
+    "isbn-9784910512266": [
+      "home",
+      "letting-go",
+      "housework-rhythm"
+    ],
+    "isbn-9784787235022": [
+      "care",
+      "family",
+      "housework-rhythm"
+    ],
+    "isbn-9784910024004": [
+      "dialogue",
+      "listening",
+      "teaching-and-handover"
+    ],
+    "isbn-9784004312703": [
+      "decision",
+      "career-choices",
+      "failure"
+    ],
+    "isbn-9784865592948": [
+      "reading",
+      "place",
+      "neighborhood-shops"
+    ],
+    "isbn-9784762830525": [
+      "career-choices",
+      "work-role",
+      "decision"
+    ],
+    "isbn-9784817041227": [
+      "craft",
+      "creativity",
+      "learning"
+    ],
+    "isbn-9784877232153": [
+      "solo-time",
+      "rest",
+      "time"
+    ],
+    "isbn-9784829962084": [
+      "nature",
+      "observe",
+      "seasons"
+    ],
+    "isbn-9784902695045": [
+      "map-landscape",
+      "place",
+      "travel"
+    ],
+    "isbn-9784907542320": [
+      "museum-looking",
+      "observe",
+      "play"
+    ],
+    "isbn-9784909542250": [
+      "place",
+      "map-landscape",
+      "memory"
     ]
   }
 }
