@@ -1753,5 +1753,545 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784622096955",
     "reason": "モンテーニュの『エセー』を自らの経験に照らして読み、自由や生き方について考える本。一度選んだ道を絶対の正解と決めつけず、選んだあとの生活のなかでどう考え続けるかを問い直せる。",
     "reviewed": "2026-12-26"
+  },
+  "072": {
+    "before": [
+      "d-garden",
+      "d-weeds",
+      "forest-notes"
+    ],
+    "after": [
+      "isbn-9784806715368",
+      "d-weeds",
+      "forest-notes"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784806715368",
+    "reason": "アジサイを含む樹木十九種について、外見の特徴と生き残る仕組みを解説する本。葉の色や形の小さな変化に、植物が生きるための工夫が表れていると知ると、毎日の観察の見方が変わる。",
+    "reviewed": "2026-12-26"
+  },
+  "078": {
+    "before": [
+      "d-garden",
+      "d-salmon",
+      "isbn-9784480440389"
+    ],
+    "after": [
+      "isbn-9784806715368",
+      "d-salmon",
+      "isbn-9784480440389"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784806715368",
+    "reason": "日本の樹木がそれぞれの生育環境や他の生きものとの関係の中で生き残る仕組みを解説する本。人の望む姿になるよう手を入れるだけでなく、その木に備わる性質を知ることから育て方を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "075": {
+    "before": [
+      "d-mountains",
+      "uc-mountainhut",
+      "uc-mountain-pocket"
+    ],
+    "after": [
+      "d-mountains",
+      "isbn-9784806715368",
+      "uc-mountain-pocket"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784806715368",
+    "reason": "森林インストラクターが身近な樹木十九種の個性を解説する本。同じ山でも、木の種類や生き残るための違いを知って歩くと、前の登山では見過ごしていたものが目に入るかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "wild-seed-in-pot": {
+    "before": [
+      "d-weeds",
+      "d-garden",
+      "uc-seasons"
+    ],
+    "after": [
+      "isbn-9784875025573",
+      "d-garden",
+      "uc-seasons"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025573",
+    "reason": "ソバ畑やシジミチョウなど身近な里山の生きものと、人の営みとの関係を描く生態学のエッセイ。意図せず生えた植物も、他の生きものの住まいや食べ物になる可能性を考えてから残すか決められる。",
+    "reviewed": "2026-12-26"
+  },
+  "footprint-on-path": {
+    "before": [
+      "forest-notes",
+      "uc-entomologist",
+      "isbn-9784480440174"
+    ],
+    "after": [
+      "isbn-9784875025573",
+      "uc-entomologist",
+      "isbn-9784480440174"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025573",
+    "reason": "生態学者が里山の景観と生きもの、人の活動を結びつけて観察する本。動物を直接見なかった日も、植物や生育環境に残った手がかりから、その場所で起きていることを想像してみたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "flowers-in-map-work": {
+    "before": [
+      "uc-seasons",
+      "pd-notice",
+      "isbn-9784480684974"
+    ],
+    "after": [
+      "isbn-9784875025573",
+      "pd-notice",
+      "isbn-9784480684974"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025573",
+    "reason": "長野のソバ畑とミヤマシジミの観察から、人と生きものの関係を考えるエッセイ。花の場所を記録した地図に、周囲の環境やそこを訪れる昆虫の情報も重ねれば、別の風景が見えてくる。",
+    "reviewed": "2026-12-26"
+  },
+  "shared-grief-anniversary": {
+    "before": [
+      "ud-kitchen",
+      "pa-cold-night",
+      "e-forget"
+    ],
+    "after": [
+      "isbn-9784991417306",
+      "pa-cold-night",
+      "e-forget"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+    "reason": "祖母の戦時体験を聞いた七十一人が同じ八月十五日について日記を書いた集成。同じ日付に異なる人生の記憶が重なることを通して、大切な人を思い出す日が人によって異なるという時間のあり方を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "remembered-by-someone-else": {
+    "before": [
+      "ud-letters-family",
+      "ud-single-child",
+      "train"
+    ],
+    "after": [
+      "isbn-9784991417306",
+      "ud-single-child",
+      "train"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+    "reason": "九十四歳の祖母の戦時体験の録音を聞き、七十一人が自分の八月十五日の日記を書いた本。自分の体験ではない記憶をどう受け止め、現在の生活と結びつけて受け継ぐのかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "family-unknown-chapter": {
+    "before": [
+      "ud-letters-family",
+      "ud-shadow",
+      "b-my-father"
+    ],
+    "after": [
+      "isbn-9784991417306",
+      "ud-shadow",
+      "b-my-father"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+    "reason": "祖母の体験談を録音し、その記憶を聞く人たちの文章と合わせた日記集。家族の昔話に初めて知る出来事が出てきたとき、本人に話を聞いておくことにどんな意味があるか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "079": {
+    "before": [
+      "d-weeds",
+      "uc-seasons",
+      "isbn-9784480440754"
+    ],
+    "after": [
+      "isbn-9784781417370",
+      "uc-seasons",
+      "isbn-9784480440754"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784781417370",
+    "reason": "俳人が二〇二四年の毎日の句と文章をつづる一年の日記。花の散り方など身の回りで見つけた変化や季語を通して、暦の数字とは違う季節の感じ方に触れられる。",
+    "reviewed": "2026-12-26"
+  },
+  "diary-start-small": {
+    "before": [
+      "ub-how-i-write",
+      "isbn-9784480685261",
+      "isbn-9784480512635"
+    ],
+    "after": [
+      "ub-how-i-write",
+      "isbn-9784781417370",
+      "isbn-9784480512635"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784781417370",
+    "reason": "日々の出来事の中で見つけた題材を俳句にして、その句について短い文章を添えた日記集。何があったかという報告でなく、小さな発見や引っかかりから日記を書き始めてみたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "noticing-heat-later": {
+    "before": [
+      "pd-notice",
+      "isbn-9784480684189",
+      "isbn-9784480513571"
+    ],
+    "after": [
+      "isbn-9784781417370",
+      "isbn-9784480684189",
+      "isbn-9784480513571"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784781417370",
+    "reason": "日常の小さな気づきを季語や俳句にして書き留める日記。季節を温度計の数値で確かめるだけでなく、風や花、体の感覚に現れた変化を言葉にしてみるきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "062": {
+    "before": [
+      "e-watermelon",
+      "ud-garden",
+      "e-what-time"
+    ],
+    "after": [
+      "e-watermelon",
+      "ud-garden",
+      "isbn-9784491044040"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491044040",
+    "reason": "人の時間感覚や生きものの体内時計について、心理学や生物学の研究をたどる本。夏休みが同じ長さでも、過ごす環境や時間の感じ方が違えば、長さの印象まで変わることを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "065": {
+    "before": [
+      "e-forget",
+      "e-poplar",
+      "e-what-time"
+    ],
+    "after": [
+      "isbn-9784491044040",
+      "e-poplar",
+      "e-what-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491044040",
+    "reason": "時計で測る時間と人間が感じる時間の違いを科学の取材から探る本。過去の出来事までどれくらい経ったと感じるかという感覚が、時計やカレンダーの目盛りと一致しない不思議に目を向けられる。",
+    "reviewed": "2026-12-26"
+  },
+  "clock-cut-from-trip": {
+    "before": [
+      "pc-comfortable-travel",
+      "pa-fool-train",
+      "e-what-time"
+    ],
+    "after": [
+      "pc-comfortable-travel",
+      "pa-fool-train",
+      "isbn-9784491044040"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491044040",
+    "reason": "現在や時間の流れを人がどのように感じているのかを研究や取材から考える本。実際の移動時間が同じでも体感が違うのはなぜか、時計の時間とは別の仕組みから考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "032": {
+    "before": [
+      "d-araki",
+      "e-map",
+      "d-swallow"
+    ],
+    "after": [
+      "d-araki",
+      "isbn-9784863114616",
+      "d-swallow"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863114616",
+    "reason": "多摩川をひたすら歩き、昔のカーナビで道を探すなど、身近な場所で独自の旅をしてきた著者のエッセイ。いつもの街でも、少しだけ歩き方を変えると知らなかった道に足を踏み入れる理由ができる。",
+    "reviewed": "2026-12-26"
+  },
+  "036": {
+    "before": [
+      "excursion",
+      "stargazing",
+      "museum"
+    ],
+    "after": [
+      "excursion",
+      "isbn-9784863114616",
+      "museum"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863114616",
+    "reason": "多摩川を河口から源流まで歩くなど、移動そのものを旅にする著者の随筆集。最短距離で目的地を目指さないことで、その道の景色や時間の記憶がどのように増えていくか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "085": {
+    "before": [
+      "b-mathplay",
+      "stargazing",
+      "museum"
+    ],
+    "after": [
+      "b-mathplay",
+      "stargazing",
+      "isbn-9784863114616"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863114616",
+    "reason": "古いカーナビの指示で歩くなど、独自のルールを作って日常の街を旅したエッセイ。いつもの道に一つ条件を加えるだけで、普段なら気に留めない分かれ道が楽しみに変わることを実例から考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "033": {
+    "before": [
+      "train",
+      "isbn-9784480076243",
+      "isbn-9784480441058"
+    ],
+    "after": [
+      "isbn-9784863115064",
+      "isbn-9784480076243",
+      "isbn-9784480441058"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863115064",
+    "reason": "東京に生まれ暮らす著者が、浅草や東京タワーなど近すぎて訪れなかった観光地を日帰りで巡ったエッセイ。暮らす人が見知っているはずの街と、旅行者として歩いた街との違いを楽しめる。",
+    "reviewed": "2026-12-26"
+  },
+  "changing-street-front": {
+    "before": [
+      "uc-shops",
+      "pc-nameless-sign",
+      "isbn-9784480075642"
+    ],
+    "after": [
+      "isbn-9784863115064",
+      "pc-nameless-sign",
+      "isbn-9784480075642"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863115064",
+    "reason": "築地や浅草など東京の定番観光地で、知っていた場所を改めて歩き、思いがけない面白さを拾う日帰り旅の記録。いつもの視点から離れて通りを眺めると、自分の知らなかった街の顔が見えるかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "public-vs-photo": {
+    "before": [
+      "d-araki",
+      "isbn-9784480075895",
+      "pc-nameless-sign"
+    ],
+    "after": [
+      "d-araki",
+      "isbn-9784480075895",
+      "isbn-9784863115064"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863115064",
+    "reason": "著者が浅草、東京タワー、築地などおなじみの場所を実際に訪れて書き下ろした日帰り旅のエッセイ。定番の写真や観光情報からは伝わらない、その場での発見をどう受け取るか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "034": {
+    "before": [
+      "uc-shops",
+      "isbn-9784480076083",
+      "isbn-9784480440990"
+    ],
+    "after": [
+      "isbn-9784860116125",
+      "isbn-9784480076083",
+      "isbn-9784480440990"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+    "reason": "東京・中井で親子二代が営んだ書店の開店から閉店までを記録した本。店がなくなると本を買う場所だけでなく、街の習慣や人が立ち寄る時間も変わることを、実際の商いから考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "shop-vacant-floor": {
+    "before": [
+      "isbn-9784480440990",
+      "isbn-9784480076083",
+      "isbn-9784480075529"
+    ],
+    "after": [
+      "isbn-9784860116125",
+      "isbn-9784480076083",
+      "isbn-9784480075529"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+    "reason": "六十九年続いた伊野尾書店について、店主が家業の歩みと閉店までをつづる本。営業を終えても、店の名前が街で過ごした時間とともに残るとすれば、それはどんな記憶なのか考えたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "one-store-same-seat": {
+    "before": [
+      "isbn-9784480440990",
+      "isbn-9784480440051",
+      "isbn-9784480075628"
+    ],
+    "after": [
+      "isbn-9784480440990",
+      "isbn-9784860116125",
+      "isbn-9784480075628"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+    "reason": "街の書店を親子で営んだ著者が、店の歴史や商いを振り返る本。いつもそこにあった店は、買い物をする場所以上に生活の目印になり得る。その使い慣れた一部が変わってしまう気持ちを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "first-recipe": {
+    "before": [
+      "a-soup-road",
+      "a-chopsticks",
+      "pa-table-night"
+    ],
+    "after": [
+      "a-soup-road",
+      "isbn-9784903063577",
+      "pa-table-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784903063577",
+    "reason": "食品科学者が、肉を焼くことやパスタをゆでることなどの身近な疑問を科学から解く本。最初に覚えた手順の理由を知ると、そのまま守る部分と工夫していい部分を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "recipe-reader": {
+    "before": [
+      "ua-rice",
+      "isbn-9784480684417",
+      "d-fishsushi"
+    ],
+    "after": [
+      "isbn-9784903063577",
+      "isbn-9784480684417",
+      "d-fishsushi"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784903063577",
+    "reason": "食品や調理で起きる現象を身近な例から科学的に説明する本。レシピの言葉を読んだだけでは想像できなかった火の通り方や味の変化について、実際に作ることと知識がどう結びつくか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "substitute-ingredient": {
+    "before": [
+      "isbn-9784480512543",
+      "pa-unbuyable",
+      "a-chopsticks"
+    ],
+    "after": [
+      "isbn-9784480512543",
+      "pa-unbuyable",
+      "isbn-9784903063577"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784903063577",
+    "reason": "食材や調理で起こる現象を解説する食品科学の本。材料を代えたとき、風味だけでなく熱や水分など料理の仕組みへの影響にも目を向けて、どこまで同じ料理と言えるか考える手がかりになる。",
+    "reviewed": "2026-12-26"
+  },
+  "taste-name-journey": {
+    "before": [
+      "pa-localtaste",
+      "d-fishsushi",
+      "isbn-9784480075628"
+    ],
+    "after": [
+      "pa-localtaste",
+      "isbn-9784540251245",
+      "isbn-9784480075628"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540251245",
+    "reason": "景観工学者と人文地理学者が旅先の食事や農業、風景について交わした書簡集。見知らぬ土地で口にした料理の背景にある環境や人の暮らしを知ると、味わう意味が変わるのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-dropped-off-kit": {
+    "before": [
+      "give",
+      "ua-utensils",
+      "pa-housework"
+    ],
+    "after": [
+      "isbn-9784540251245",
+      "ua-utensils",
+      "pa-housework"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540251245",
+    "reason": "食事をつくって食べる営みを、誰かに気を配り、支え合うこととしても考える往復書簡。手料理を渡すときには、相手の手間を増やさずに気づかいを届けることも大切なのではないかと考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "last-piece-on-the-plate": {
+    "before": [
+      "a-chopsticks",
+      "pa-table-night",
+      "isbn-9784480440488"
+    ],
+    "after": [
+      "a-chopsticks",
+      "isbn-9784540251245",
+      "isbn-9784480440488"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540251245",
+    "reason": "日々の食事を人と人、環境との関係から問い直す書簡集。大皿の最後の一口について確認する何気ないやり取りにも、一緒に食べる相手を気づかう気持ちが表れているのではないか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "one-person-portion": {
+    "before": [
+      "ud-kitchen",
+      "isbn-9784480440853",
+      "pa-unbuyable"
+    ],
+    "after": [
+      "isbn-9784540201141",
+      "isbn-9784480440853",
+      "pa-unbuyable"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540201141",
+    "reason": "料理研究家が子ども食堂や家族、自分のための料理の思い出をレシピとともにつづった本。自分のために調理するとき、どの手間に意味や楽しみを感じるのか、料理と生活を結びつけて考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "005": {
+    "before": [
+      "a-soup-road",
+      "a-chopsticks",
+      "ua-rice"
+    ],
+    "after": [
+      "a-soup-road",
+      "a-chopsticks",
+      "isbn-9784540201141"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540201141",
+    "reason": "料理研究家が自分や他の人のためにごはんを作ってきた日々を、十八編のエッセイとレシピで振り返る本。毎日の食事の楽しみは献立の新しさだけでなく、作ったり食べたりする時間や記憶にあるのかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "taste-we-stop": {
+    "before": [
+      "ua-daywalk",
+      "a-eat-together",
+      "pa-localtaste"
+    ],
+    "after": [
+      "ua-daywalk",
+      "isbn-9784540201141",
+      "pa-localtaste"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540201141",
+    "reason": "子ども時代の家庭の食卓や、父の思い出と結びついた料理をエッセイとレシピで紹介する本。以前の味にまつわる人や出来事を思い返すことから、成長して好みが変わる背景を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "notice-workflow": {
+    "before": [
+      "ub-toyota-shopfloor",
+      "c-own-work",
+      "pb50-factory"
+    ],
+    "after": [
+      "isbn-9784910413198",
+      "c-own-work",
+      "pb50-factory"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910413198",
+    "reason": "別の職業や海外での挑戦を経て大工の見習いになった女性が、現場での日々を書いた本。新米の目を通して熟練の職人が身につけた技術や日々の仕事を眺めると、経験を積むことで見えてくるものを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "private-trial-first": {
+    "before": [
+      "pb50-errors-new",
+      "uc-entomologist",
+      "pd-spin"
+    ],
+    "after": [
+      "pb50-errors-new",
+      "isbn-9784910413198",
+      "pd-spin"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910413198",
+    "reason": "家業である大工の世界に飛び込み、見習いとして過ごした日々の記録。考えるだけではわからなかった仕事の手触りを実際に始めてみることで知った著者の経験から、新しい仕事を試すことの意味を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "new-colleague-obvious-questions": {
+    "before": [
+      "pb50-factory",
+      "isbn-9784480439949",
+      "c-dialogue"
+    ],
+    "after": [
+      "pb50-factory",
+      "isbn-9784480439949",
+      "isbn-9784910413198"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910413198",
+    "reason": "三十六歳で初めて大工見習いとして働き始めた女性の日記。仕事に慣れた人には当たり前に見える現場を、初めて入る人の視点で捉え直すと、教える側にも新しい問いが生まれるのではないかと考えられる。",
+    "reviewed": "2026-12-26"
   }
 }

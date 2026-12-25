@@ -2585,6 +2585,66 @@
       "time",
       "decision",
       "reading"
+    ],
+    "isbn-9784806715368": [
+      "nature",
+      "growing-plants",
+      "observe"
+    ],
+    "isbn-9784875025573": [
+      "nature",
+      "observe",
+      "growing-plants"
+    ],
+    "isbn-9784991417306": [
+      "memory",
+      "daily-records",
+      "family-stories"
+    ],
+    "isbn-9784781417370": [
+      "daily-records",
+      "seasons",
+      "language"
+    ],
+    "isbn-9784491044040": [
+      "time",
+      "observe",
+      "memory"
+    ],
+    "isbn-9784863114616": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "isbn-9784863115064": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "isbn-9784860116125": [
+      "neighborhood-shops",
+      "place",
+      "memory"
+    ],
+    "isbn-9784903063577": [
+      "food",
+      "kitchen-improv",
+      "observe"
+    ],
+    "isbn-9784540251245": [
+      "food",
+      "travel",
+      "care"
+    ],
+    "isbn-9784540201141": [
+      "food",
+      "food-memories",
+      "care"
+    ],
+    "isbn-9784910413198": [
+      "work-role",
+      "learning",
+      "daily-records"
     ]
   }
 }
