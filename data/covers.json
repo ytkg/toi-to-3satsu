@@ -2688,5 +2688,33 @@
     "sha256": "a1dc22c71f245d079bd57bd6c763db7b328bdd3a61fdd1c91af14df9a3664822",
     "width": 600,
     "height": 848
+  },
+  "isbn-9784794974754": {
+    "credit": "阿川佐和子 著『だいたいしあわせ』（晶文社刊）",
+    "publisher": "晶文社",
+    "file": "9784794974754.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "image": "https://img.hanmoto.com/bd/img/9784794974754_600.jpg?lastupdated=2025-10-04T12%3A27%3A41%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "7e888e0a2361fd5b31d354a99f809a00cef3f2c64632a96699f3aa84bf0985b8",
+    "width": 600,
+    "height": 938
+  },
+  "isbn-9784787726070": {
+    "credit": "田中義昭 著『故郷に明日を わたしの島根県美濃郡鎌手村』（新泉社刊）",
+    "publisher": "新泉社",
+    "file": "9784787726070.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784787726070",
+    "image": "https://img.hanmoto.com/bd/img/9784787726070_600.jpg?lastupdated=2026-11-19T17%3A19%3A48%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "77e75488f60a65e58b7ed1c764eddbcf12eb8336ad5d9d762de3684b9bfa9d30",
+    "width": 600,
+    "height": 865
   }
 }

@@ -2799,5 +2799,95 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784907300081",
     "reason": "母の最晩年と、娘である自分の記憶や映画制作について書いたエッセイ。相手のそばにいることと、自分が作家として仕事をし自分の時間を生きることは、必ずしも相反しないのではないかという問いを深められる。",
     "reviewed": "2026-12-26"
+  },
+  "057": {
+    "before": [
+      "kind-to-self",
+      "abacus",
+      "ue-loss"
+    ],
+    "after": [
+      "isbn-9784794974754",
+      "abacus",
+      "ue-loss"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "reason": "ピアノを買った話やゴルフ、メダカの飼育など、趣味と日常の小さな出来事をユーモアを交えて綴る随筆。費やしたお金を取り返したいという気持ちから少し離れ、そもそも何が楽しくて始めたのかを思い出したい。",
+    "reviewed": "2026-12-26"
+  },
+  "082": {
+    "before": [
+      "ub-evening-drink",
+      "stargazing",
+      "b-mathplay"
+    ],
+    "after": [
+      "ub-evening-drink",
+      "stargazing",
+      "isbn-9784794974754"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "reason": "ゴルフやメダカの飼育、ピアノなど、仕事でも義務でもない楽しみに向き合う阿川佐和子のエッセイ。成果の大小とは別に、自分で選んだ小さな遊びが毎日のなかでどんな意味を持つかを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "games-without-a-scorekeeper": {
+    "before": [
+      "isbn-9784480075598",
+      "forest-notes",
+      "d-garden"
+    ],
+    "after": [
+      "isbn-9784480075598",
+      "isbn-9784794974754",
+      "d-garden"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "reason": "メダカの子やピアノ、日々の失敗も題材にするエッセイ。上達や達成を数値だけで計らず、以前は見過ごしていた変化を楽しめるようになることも、趣味を続けるうちに生まれる成長ではないだろうか。",
+    "reviewed": "2026-12-26"
+  },
+  "town-from-window": {
+    "before": [
+      "pa-fool-train",
+      "train",
+      "e-map"
+    ],
+    "after": [
+      "pa-fool-train",
+      "isbn-9784787726070",
+      "e-map"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
+    "reason": "島根県の旧鎌手村の近代史を、家族の農業や学校生活、自身の記憶とともに振り返る本。窓から見えた田畑や集落にも住んでいた人の具体的な時間が積み重なっていることを知り、通り過ぎることとその場所を知ることの違いを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "town-from-souvenir-counter": {
+    "before": [
+      "pa-localtaste",
+      "pc-strange-placenames",
+      "uc-shops"
+    ],
+    "after": [
+      "pa-localtaste",
+      "isbn-9784787726070",
+      "uc-shops"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
+    "reason": "生まれ育った鎌手村の成り立ちや家業、学校の変化を自分史と結びつけて描いた記録。土地を代表する商品や名前だけでは見えにくい、暮らしてきた人の仕事や歴史にも目を向けるきっかけになる。",
+    "reviewed": "2026-12-26"
+  },
+  "map-without-reviews": {
+    "before": [
+      "isbn-9784480684196",
+      "pa-fool-train",
+      "uc-far-town"
+    ],
+    "after": [
+      "isbn-9784480684196",
+      "isbn-9784787726070",
+      "uc-far-town"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
+    "reason": "観光地としてではなく、一人の住民が生まれ育った場所の家族史、学校や村政の変化をたどる本。旅行者による評価が少ない場所にも、地域の人には大切な風景や記憶があるという見方から、行き先の選び方を考えられる。",
+    "reviewed": "2026-12-26"
   }
 }
