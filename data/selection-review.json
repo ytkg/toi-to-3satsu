@@ -2304,5 +2304,230 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
     "reason": "新着の問い。三つの異なる出版社の書影許諾・書誌を確認した本から、他者の記憶・日常の観察・仕事の記録を選定した。",
     "reviewed": "2026-12-26"
+  },
+  "035": {
+    "before": [
+      "d-espresso",
+      "isbn-9784480440051",
+      "uc-far-town"
+    ],
+    "after": [
+      "d-espresso",
+      "isbn-9784480440051",
+      "isbn-9784908465130"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784908465130",
+    "reason": "北海道の十五の街で、喫茶店の内装を撮影し、店主が歩んだ時間を話に聞いた記録集。訪れた回数だけでなく、店の歴史やそこで長く人を迎えてきた人の思いに触れることも、居場所と感じるきっかけになるのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "city-between-shop-and-home": {
+    "before": [
+      "uc-far-town",
+      "d-espresso",
+      "c-relating"
+    ],
+    "after": [
+      "isbn-9784908465130",
+      "d-espresso",
+      "c-relating"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784908465130",
+    "reason": "北海道の喫茶店を訪ね、椅子や照明などの空間と店主の言葉を記録した本。長い時間を過ごしても構わないと語る店主のように、訪れる人が自分のペースで過ごせる場はどのようにつくられているのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "cafe-between-songs": {
+    "before": [
+      "isbn-9784480440051",
+      "d-espresso",
+      "pd-notice"
+    ],
+    "after": [
+      "isbn-9784480440051",
+      "isbn-9784908465130",
+      "pd-notice"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784908465130",
+    "reason": "喫茶店の内装や店主の記憶を紹介する写真と文章の本。音楽が途切れた瞬間に、店主の声やカウンターで働く音など店そのものの気配へ注意を移してみると、コーヒー以外にもその店を覚えている理由があるかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "shop-signs": {
+    "before": [
+      "uc-shops",
+      "pc-nameless-sign",
+      "ua-mukoda-tokyo"
+    ],
+    "after": [
+      "uc-shops",
+      "pc-nameless-sign",
+      "isbn-9784254266467"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784254266467",
+    "reason": "地域の地形や歴史、生活からまちの景観を読み解く方法を事例で紹介する本。今の店名とは違う看板が残ることを、単なる古さでなく、通りがどう使われてきたかを示す手がかりとして見直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "whose-placename": {
+    "before": [
+      "pc-strange-placenames",
+      "isbn-9784480684196",
+      "isbn-9784480684370"
+    ],
+    "after": [
+      "pc-strange-placenames",
+      "isbn-9784254266467",
+      "isbn-9784480684370"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784254266467",
+    "reason": "都市や地域の風景を歴史・地形・生活の重なりから考える本。地図で決まった名前だけでなく、住む人が日頃どのように場所を区別しているかも、そのまちを読み解く情報として考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "directions-different-route": {
+    "before": [
+      "isbn-9784480684196",
+      "isbn-9784480076083",
+      "pc-strange-placenames"
+    ],
+    "after": [
+      "isbn-9784254266467",
+      "isbn-9784480076083",
+      "pc-strange-placenames"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784254266467",
+    "reason": "地形や人の営みからまちを理解する方法を紹介する本。自分が歩く道と人に伝える道の違いも、距離だけでなく坂道や通りの景観など、相手が実際に見分けられる目印から考えれば理由が見えてくる。",
+    "reviewed": "2026-12-26"
+  },
+  "029": {
+    "before": [
+      "c-listen",
+      "isbn-9784101058375",
+      "meal"
+    ],
+    "after": [
+      "c-listen",
+      "isbn-9784101058375",
+      "isbn-9784326299430"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+    "reason": "特定の結論を出すのでなく、話し続けることを大切にする集まり「ゆるサバ部」についての研究。会話の成果やうまさではなく、無理に話を進めなくても一緒にいられる関係を考えるために。",
+    "reviewed": "2026-12-26"
+  },
+  "friendship-inherited-joke": {
+    "before": [
+      "body",
+      "isbn-9784480685001",
+      "c-dialogue"
+    ],
+    "after": [
+      "body",
+      "isbn-9784480685001",
+      "isbn-9784326299430"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+    "reason": "参加者が語り合いながら、各人の経験に新しい意味を見いだし、共通の物語をつくる過程を描く本。内輪の話に入れない人がいるとき、既存の物語を守るより、その人も参加できる話を一緒につくる発想を持てる。",
+    "reviewed": "2026-12-26"
+  },
+  "friendship-host-signup": {
+    "before": [
+      "time",
+      "ud-less-life",
+      "ud-kitchen"
+    ],
+    "after": [
+      "isbn-9784326299430",
+      "ud-less-life",
+      "ud-kitchen"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+    "reason": "全員が楽しめることと対話が続くことを目指す集まりを題材にした本。開催する人だけが場をつくるのではなく、参加者がそれぞれ場について考えるようになると、集まる意味がどう変わるのか想像できる。",
+    "reviewed": "2026-12-26"
+  },
+  "repair-spot-light": {
+    "before": [
+      "ua-utensils",
+      "ua-craft-object",
+      "ub-toyota-shopfloor"
+    ],
+    "after": [
+      "ua-utensils",
+      "isbn-9784909910370",
+      "ub-toyota-shopfloor"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909910370",
+    "reason": "手芸や裁縫などの手仕事を見直す特集で、靴下を繕う行為と社会や自分を修復することを結びつけた文章も収録する。日頃から物の手触りやすり減り方を見ることを、ただ壊れた後に直す以上の営みとして考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "why-keep-flaw": {
+    "before": [
+      "ub-unusual-paintings",
+      "ua-craft-object",
+      "b-eccentric-art"
+    ],
+    "after": [
+      "ub-unusual-paintings",
+      "isbn-9784909910370",
+      "b-eccentric-art"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909910370",
+    "reason": "手を使ったものづくりを、美しさや効率だけでは測れない社会的な営みとして考える特集。形を整える代わりに、繕った跡や手で作ったことが伝わる部分を残す理由について、新しい見方ができる。",
+    "reviewed": "2026-12-26"
+  },
+  "deliberately-leave-a-trace": {
+    "before": [
+      "ua-craft-object",
+      "pc-nameless-sign",
+      "pa-housework"
+    ],
+    "after": [
+      "isbn-9784909910370",
+      "pc-nameless-sign",
+      "pa-housework"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909910370",
+    "reason": "靴下の繕いを出発点に修復を考える文章など、手仕事とケアを取り上げる雑誌の一号。修理跡を消さずに残すことで、物に費やされた手間や使い続けた時間が、見える形で残ることを考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "058": {
+    "before": [
+      "house",
+      "ua-utensils",
+      "a-mukoda-home"
+    ],
+    "after": [
+      "house",
+      "ua-utensils",
+      "isbn-9784867931745"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
+    "reason": "築百五十年の古民家を移築再生し、飛驒高山で工藝店を営む店主が十年間の歩みをつづる本。古いものを手間をかけて再生することで、物の機能だけでなく土地や暮らしとの関係がどのように続くのか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "used-owner-marks": {
+    "before": [
+      "ua-craft-object",
+      "ua-utensils",
+      "b-creative-gene"
+    ],
+    "after": [
+      "ua-craft-object",
+      "isbn-9784867931745",
+      "b-creative-gene"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
+    "reason": "古民家を再生して器を販売する店主が、店の営みや老舗、老いについてつづるエッセイ。使われてきた物を新しい日常に迎えるとき、以前の使われ方を消すだけでなく、時間を引き継いで使う意味を考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "renewed-use": {
+    "before": [
+      "ua-utensils",
+      "ua-craft-object",
+      "ua-rice"
+    ],
+    "after": [
+      "ua-utensils",
+      "isbn-9784867931745",
+      "ua-rice"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
+    "reason": "飛驒高山の工藝店が、開業から十年を経て、民藝の形にこだわる店から日常の営みを大切にする店へと変化したことを店主が回想する。持ち物を入れ替えるのではなく、道具と関わる自分の考え方を変える余地に目を向けられる。",
+    "reviewed": "2026-12-26"
   }
 }

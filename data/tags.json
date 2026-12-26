@@ -2650,6 +2650,31 @@
       "work-role",
       "learning",
       "daily-records"
+    ],
+    "isbn-9784908465130": [
+      "neighborhood-shops",
+      "place",
+      "memory"
+    ],
+    "isbn-9784254266467": [
+      "place",
+      "map-landscape",
+      "observe"
+    ],
+    "isbn-9784326299430": [
+      "friendship",
+      "dialogue",
+      "home"
+    ],
+    "isbn-9784909910370": [
+      "craft",
+      "repair-and-reuse",
+      "care"
+    ],
+    "isbn-9784867931745": [
+      "craft",
+      "tools",
+      "neighborhood-shops"
     ]
   }
 }
