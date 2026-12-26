@@ -2979,5 +2979,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
     "reason": "長時間の寝台列車で移動しながら美しい景色に出会った経験も語られる旅のエッセイ。目的地に早く着くことだけを気にしない時間には、列車の音や知らない行き先ばかり眺めてしまうことも、小さな旅の楽しさとして感じられる。",
     "reviewed": "2026-12-26"
+  },
+  "016": {
+    "before": [
+      "errors",
+      "chat",
+      "isbn-9784480441065"
+    ],
+    "after": [
+      "errors",
+      "isbn-9784910693019",
+      "isbn-9784480441065"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+    "reason": "非暴力コミュニケーションの実践をもとに、自分の内面を確かめながら相手の気持ちや望みに耳を傾ける方法を説く本。失敗の報告を受けたとき、すぐに責任や対策を求める前に何が起きて何に困っているのかを聴く習慣が、報告しやすい環境につながる。",
+    "reviewed": "2026-12-27"
+  },
+  "friendship-good-news-first": {
+    "before": [
+      "c-friendship",
+      "c-listen",
+      "pd-bright-night"
+    ],
+    "after": [
+      "c-friendship",
+      "isbn-9784910693019",
+      "pd-bright-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+    "reason": "感情や望みを言葉にし、相手の気持ちを決めつけずに聴く対話の方法を紹介する。知らせを受け取る人の反応によって、喜びや戸惑いをどこまで自分の言葉で話せるかが変わることに目を向けると、先に知らせたい相手が思い浮かぶ理由を考えられる。",
+    "reviewed": "2026-12-27"
+  },
+  "friendship-return-book": {
+    "before": [
+      "never",
+      "pb50-creative-reread",
+      "c-listen"
+    ],
+    "after": [
+      "never",
+      "pb50-creative-reread",
+      "isbn-9784910693019"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+    "reason": "自分と相手、それぞれの気持ちや望みを確かめるための対話を解説する本。借りた本を読めなかったことを隠す代わりに、どんな気持ちで勧めてくれたのかを尋ねてみれば、感想を返すだけではわからなかった相手の思いに触れられる。",
+    "reviewed": "2026-12-27"
   }
 }

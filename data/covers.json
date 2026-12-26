@@ -2744,5 +2744,19 @@
     "sha256": "57782398b392bc50a879ad072a1fd9f97385473cec3c023296627fa8b5b52594",
     "width": 600,
     "height": 911
+  },
+  "isbn-9784910693019": {
+    "credit": "由佐美加子 著・中村伸也 著『レゾナント・コミュニケーション 「話し合う」ではなく「聴き合う」ための対話の技術』（オオルリ社刊）",
+    "publisher": "オオルリ社",
+    "file": "9784910693019.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910693019",
+    "image": "https://img.hanmoto.com/bd/img/9784910693019_600.jpg?lastupdated=2026-10-07T11%3A11%3A46%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "184114353865823b68c5f593edb78d7a7c10abc7f6d967834016ce75050c11c9",
+    "width": 600,
+    "height": 868
   }
 }
