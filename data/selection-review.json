@@ -2709,5 +2709,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
     "reason": "本を読める場所を営む店主が、本と生活の関係を記した長い日記。用事の間の短い時間も効率を問うだけでなく、一頁だけ本を開く、いま読んだことを思い返す、といった読書の時間として扱えることを考えるために。",
     "reviewed": "2026-12-26"
+  },
+  "weekday-guest-cup": {
+    "before": [
+      "d-espresso",
+      "meal",
+      "a-mukoda-home"
+    ],
+    "after": [
+      "d-espresso",
+      "isbn-9784865784381",
+      "a-mukoda-home"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "reason": "休息を単なる疲労回復ではなく、祝祭や日常の外へ出る時間としても探った歴史の本。来客用の器を自分のために使う五分間も、仕事や家事を再開する準備ではなく、いつもの暮らしに小さな区切りをつける時間になり得る。",
+    "reviewed": "2026-12-26"
+  },
+  "family-every-year": {
+    "before": [
+      "pa-table-night",
+      "a-eat-together",
+      "meal"
+    ],
+    "after": [
+      "pa-table-night",
+      "a-eat-together",
+      "isbn-9784865784381"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "reason": "歴史の中で祝祭や社会生活から離れることにも休息の意味があったという視点。家族の年中行事を一度休んでみると、皆で日常を離れることそのものが楽しみだったのか、決められた手順を守ることが大事だったのか、改めて問い直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "sleep-boundary-message": {
+    "before": [
+      "pd-sleepless",
+      "ue-reward",
+      "e-own-time"
+    ],
+    "after": [
+      "pd-sleepless",
+      "ue-reward",
+      "isbn-9784865784381"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "reason": "産業化に伴って休息が労働時間と対になるものと捉えられてきた歴史をたどる。通知を切っても他人の返答を待ち続けているなら、仕事や連絡から離れた時間とはどんな状態なのか、休息の意味そのものを考え直したくなる。",
+    "reviewed": "2026-12-26"
   }
 }

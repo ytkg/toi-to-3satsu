@@ -2660,5 +2660,19 @@
     "sha256": "54b511a41b6edd3206be09db6d9acc300637d529d998c410fb8162af07bd0457",
     "width": 600,
     "height": 837
+  },
+  "isbn-9784865784381": {
+    "credit": "アラン・コルバン 著／小倉孝誠・佐野有沙 訳『休息の歴史』（藤原書店刊）",
+    "publisher": "藤原書店",
+    "file": "9784865784381.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "image": "https://img.hanmoto.com/bd/img/9784865784381_600.jpg?lastupdated=2024-10-24T10%3A18%3A06%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "6de9d59e4addbdd3d5fb17874a056722b227c585042085c9f80824d3e4253d70",
+    "width": 600,
+    "height": 929
   }
 }
