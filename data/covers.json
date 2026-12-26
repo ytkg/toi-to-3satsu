@@ -2604,5 +2604,47 @@
     "sha256": "d44db78054301c9bc3fdbfcbeed6dddb118c6a1ae7035ce6863956481106eed3",
     "width": 600,
     "height": 881
+  },
+  "isbn-9784844137764": {
+    "credit": "鈴木純 文・写真『種から種へ 命つながるお野菜の一生』（雷鳥社刊）",
+    "publisher": "雷鳥社",
+    "file": "9784844137764.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "image": "https://img.hanmoto.com/bd/img/9784844137764_600.jpg?lastupdated=2023-05-12T16%3A11%3A44%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "1f452e0279a51f6ca45553838456a9d5cf3099af9afdffa60d93193519020a16",
+    "width": 600,
+    "height": 854
+  },
+  "isbn-9784863111349": {
+    "credit": "清永安雄 写真『雨情』（産業編集センター刊）",
+    "publisher": "産業編集センター",
+    "file": "9784863111349.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "image": "https://img.hanmoto.com/bd/img/9784863111349_600.jpg?lastupdated=2016-04-25T16%3A02%3A05%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "04ad3e6a9616b63e9e3aaed56ac0cccc6e11c95e6b937d4b6cdc4999613a2e64",
+    "width": 600,
+    "height": 547
+  },
+  "isbn-9784491056029": {
+    "credit": "ジェス・ベイカー、ロッド・ヴィンセント 著／佐藤やえ 訳『「人のため」にばかり頑張ってきたあなたへ』（東洋館出版社刊）",
+    "publisher": "東洋館出版社",
+    "file": "9784491056029.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784491056029",
+    "image": "https://img.hanmoto.com/bd/img/9784491056029_600.jpg?lastupdated=2024-09-19T16%3A09%3A33%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。第三者・東洋館出版社・関係者に迷惑や不快感を抱かせる行為等の禁止に従う。",
+    "checked": "2026-12-26",
+    "sha256": "e441e38f99e26d3ddc6df3cdaf3a21786a4d38c79bc9bb5a89f2819aeb1b02e3",
+    "width": 600,
+    "height": 852
   }
 }

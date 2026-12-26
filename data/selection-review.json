@@ -2529,5 +2529,140 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
     "reason": "飛驒高山の工藝店が、開業から十年を経て、民藝の形にこだわる店から日常の営みを大切にする店へと変化したことを店主が回想する。持ち物を入れ替えるのではなく、道具と関わる自分の考え方を変える余地に目を向けられる。",
     "reviewed": "2026-12-26"
+  },
+  "073": {
+    "before": [
+      "d-garden",
+      "house",
+      "e-poplar"
+    ],
+    "after": [
+      "isbn-9784844137764",
+      "house",
+      "e-poplar"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "reason": "六年にわたり、野菜が芽を出し、花が咲き、次の種を作るまでを写真で観察した本。枯れた鉢の姿を成長の失敗としてだけ見ず、育てていた植物の一生のどこを見守ってきたのか、振り返られる。",
+    "reviewed": "2026-12-26"
+  },
+  "balcony-weather": {
+    "before": [
+      "d-garden",
+      "uc-mountain-pocket",
+      "isbn-9784480684189"
+    ],
+    "after": [
+      "isbn-9784844137764",
+      "uc-mountain-pocket",
+      "isbn-9784480684189"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "reason": "食べられる部分だけでなく、芽や花、種の形が変わる過程も観察した写真記録。鉢の位置を変えたときも、葉の形や茎の伸び方など同じ部分を時間を追って撮ると、育ち方の違いを具体的に話せる。",
+    "reviewed": "2026-12-26"
+  },
+  "seeds-try-again": {
+    "before": [
+      "d-garden",
+      "isbn-9784480513571",
+      "pb50-errors-new"
+    ],
+    "after": [
+      "d-garden",
+      "isbn-9784480513571",
+      "isbn-9784844137764"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "reason": "野菜の種から始まる生涯を六年間の観察で記録した本。芽が出るところだけを見るのではなく、種ができたときの状態や土の上で変化する姿を知ることで、同じ種をまく前に何を観察しておきたいか考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "077": {
+    "before": [
+      "forest-notes",
+      "uc-rain-people",
+      "meal"
+    ],
+    "after": [
+      "isbn-9784863111349",
+      "uc-rain-people",
+      "meal"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "reason": "雨が落ちる瞬間や残す痕跡を、抽象画のような写真と風景の両方として捉えた写真集。天気が良いか悪いかを考えるより、水滴が生む色や形を眺めていると、雨の日を嬉しいと感じる別の理由が見つかるかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "street-after-rain": {
+    "before": [
+      "d-araki",
+      "uc-drains",
+      "uc-rain-people"
+    ],
+    "after": [
+      "d-araki",
+      "uc-drains",
+      "isbn-9784863111349"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "reason": "一瞬で消える雨の痕跡を集めた写真集。雨がやんで歩きやすくなっただけと思っていた街でも、路面の水や反射した光に注目すると、晴れた日には出会えない風景があったことに気づける。",
+    "reviewed": "2026-12-26"
+  },
+  "cloud-next-town": {
+    "before": [
+      "uc-rain-people",
+      "stargazing",
+      "isbn-9784480684226"
+    ],
+    "after": [
+      "uc-rain-people",
+      "isbn-9784863111349",
+      "isbn-9784480684226"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "reason": "目の前に降った雨がどんな形を残すか、写真で確かめられる本。隣町では雨だったという話を聞いた後、こちらの空だけでなく、濡れた地面など雲が過ぎた後に確かめられるものも思い返してみたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "059": {
+    "before": [
+      "give",
+      "ua-money-traps",
+      "friend"
+    ],
+    "after": [
+      "give",
+      "ua-money-traps",
+      "isbn-9784491056029"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+    "reason": "頼まれると断れず、自分の必要を後回しにする人たちの経験を調査し、その傾向を見直すための問いを紹介する本。無料でも誘いに応じるために休息や自分の予定を譲っていないか、その負担を具体的に考えるために。",
+    "reviewed": "2026-12-26"
+  },
+  "accept-or-leave-invitation": {
+    "before": [
+      "ua-money-traps",
+      "isbn-9784480440488",
+      "isbn-9784480441126"
+    ],
+    "after": [
+      "ua-money-traps",
+      "isbn-9784491056029",
+      "isbn-9784480441126"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+    "reason": "他人に手を差し伸べることと、自分の都合を大切にすることを両立できるよう考える本。理由を説明しなければ断れないと思うとき、相手に納得してもらうための努力まで自分が引き受ける必要があるのか見直せる。",
+    "reviewed": "2026-12-26"
+  },
+  "care-money-envelope": {
+    "before": [
+      "give",
+      "isbn-9784480685070",
+      "abacus"
+    ],
+    "after": [
+      "isbn-9784491056029",
+      "isbn-9784480685070",
+      "abacus"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+    "reason": "世話を引き受け続ける人の葛藤と、自分の生活も大事にする方法を考える本。交通費を渡すことを単にお金のお返しと捉えず、世話に来るために使った時間や労力を互いに認め、無理のない関係を築くきっかけとして考えられる。",
+    "reviewed": "2026-12-26"
   }
 }
