@@ -1444,6 +1444,11 @@
       "time",
       "observe",
       "solo-time"
+    ],
+    "different-diaries-same-date": [
+      "memory",
+      "daily-records",
+      "observe"
     ]
   },
   "books": {

@@ -1244,6 +1244,10 @@
       {
         "id": "time-in-a-burning-candle",
         "text": "ロウソクが短くなるのを眺めると、時計を見るのとは違う時間を感じる？"
+      },
+      {
+        "id": "different-diaries-same-date",
+        "text": "同じ日付の日記を何人分も読むと、その日はどんな一日だったと思うだろう？"
       }
     ]
   },
