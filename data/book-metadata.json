@@ -1755,5 +1755,19 @@
     "published": "2026-12-02",
     "pages": 344,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784787726070"
+  },
+  "isbn-9784750323978": {
+    "isbn": "9784750323978",
+    "format": "単行本",
+    "published": "2006-09-30",
+    "pages": 168,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784750323978"
+  },
+  "isbn-9784863113220": {
+    "isbn": "9784863113220",
+    "format": "単行本",
+    "published": "2022-02-16",
+    "pages": 216,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784863113220"
   }
 }

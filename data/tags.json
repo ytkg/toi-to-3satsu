@@ -2715,6 +2715,15 @@
       "place",
       "memory",
       "family-stories"
+    ],
+    "isbn-9784750323978": [
+      "language",
+      "dialogue"
+    ],
+    "isbn-9784863113220": [
+      "travel",
+      "solo-time",
+      "transit-wait"
     ]
   }
 }

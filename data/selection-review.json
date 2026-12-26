@@ -2889,5 +2889,95 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
     "reason": "観光地としてではなく、一人の住民が生まれ育った場所の家族史、学校や村政の変化をたどる本。旅行者による評価が少ない場所にも、地域の人には大切な風景や記憶があるという見方から、行き先の選び方を考えられる。",
     "reviewed": "2026-12-26"
+  },
+  "048": {
+    "before": [
+      "b-not-angry",
+      "isbn-9784480077271",
+      "chat"
+    ],
+    "after": [
+      "b-not-angry",
+      "isbn-9784480077271",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "reason": "助詞の使い分けや言葉の省略を手がかりに、言葉が意味を持つ仕組みと心の働きを考える言語学の本。以前からあった気持ちに新しく言葉を当てはめたとき、気づいていなかった違いまで意識に上るのかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "familiar-words": {
+    "before": [
+      "isbn-9784480685582",
+      "ud-single-child",
+      "ua-mukoda-tokyo"
+    ],
+    "after": [
+      "isbn-9784480685582",
+      "ud-single-child",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "reason": "言葉として表れた部分だけでなく、省かれたものからも意味が伝わる仕組みを扱う本。家族の間では言わなくても通じたことが、家の外では説明を求められる経験を、共通の認識がどこまであるかという角度で考えられる。",
+    "reviewed": "2026-12-26"
+  },
+  "quotation-in-someone-elses-mouth": {
+    "before": [
+      "b-translation",
+      "pb50-creative-reread",
+      "being-read"
+    ],
+    "after": [
+      "b-translation",
+      "pb50-creative-reread",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "reason": "言葉の意味が話し手の認識や表現の仕方に関わることを説く。文章から一節だけを取り出したとき、元の文脈では何を示す言葉だったのか、引用する人がそこに別の意味を与えていないかを考えてみたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "first-hour-of-travel": {
+    "before": [
+      "travel",
+      "pc-comfortable-travel",
+      "isbn-9784480441003"
+    ],
+    "after": [
+      "travel",
+      "isbn-9784863113220",
+      "isbn-9784480441003"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
+    "reason": "旅先で人に出会い、その土地の食べ物を味わう一人旅の経験を綴る本。着いた瞬間に強く感じた匂いや景色は、初めての土地でそれまでの日常がいったんほどけたことと結びついて記憶に残るのかもしれない。",
+    "reviewed": "2026-12-26"
+  },
+  "shared-trip-different": {
+    "before": [
+      "pc-comfortable-travel",
+      "ud-letters-family",
+      "d-swallow"
+    ],
+    "after": [
+      "pc-comfortable-travel",
+      "ud-letters-family",
+      "isbn-9784863113220"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
+    "reason": "一人旅の面白さと誰かと旅する難しさを、計画を好む人や行き当たりばったりを楽しむ人の実例から考える本。同じ街でも一緒に行った相手がどこを楽しみにし、何を気にしていたのかによって、帰宅後に話したくなる場面が違ってくる。",
+    "reviewed": "2026-12-26"
+  },
+  "quiet-platform": {
+    "before": [
+      "pa-fool-train",
+      "pc-galaxytrain",
+      "pc-comfortable-travel"
+    ],
+    "after": [
+      "pa-fool-train",
+      "pc-galaxytrain",
+      "isbn-9784863113220"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
+    "reason": "長時間の寝台列車で移動しながら美しい景色に出会った経験も語られる旅のエッセイ。目的地に早く着くことだけを気にしない時間には、列車の音や知らない行き先ばかり眺めてしまうことも、小さな旅の楽しさとして感じられる。",
+    "reviewed": "2026-12-26"
   }
 }

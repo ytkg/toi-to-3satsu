@@ -2716,5 +2716,33 @@
     "sha256": "77e75488f60a65e58b7ed1c764eddbcf12eb8336ad5d9d762de3684b9bfa9d30",
     "width": 600,
     "height": 865
+  },
+  "isbn-9784750323978": {
+    "credit": "三浦つとむ 著『こころとことば』（明石書店刊）",
+    "publisher": "明石書店",
+    "file": "9784750323978.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "image": "https://img.hanmoto.com/bd/img/9784750323978_600.jpg?lastupdated=2015-08-22T10%3A23%3A50%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "3649e55a0df3e3afc87c5c94a5ff1ca71d4864ae0e1448e8002c953374f49663",
+    "width": 136,
+    "height": 200
+  },
+  "isbn-9784863113220": {
+    "credit": "坂田ミギー 著『かわいい我には旅をさせよ ソロ旅のすすめ』（産業編集センター刊）",
+    "publisher": "産業編集センター",
+    "file": "9784863113220.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784863113220",
+    "image": "https://img.hanmoto.com/bd/img/9784863113220_600.jpg?lastupdated=2026-05-20T11%3A18%3A03%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "57782398b392bc50a879ad072a1fd9f97385473cec3c023296627fa8b5b52594",
+    "width": 600,
+    "height": 911
   }
 }
