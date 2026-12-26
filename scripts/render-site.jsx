@@ -111,10 +111,11 @@ const coCredits = new Map([
   ['角田光代・芳川泰久', ['角田光代', '芳川泰久']],
   ['本田創・高山英男・吉村生・三土たつお', ['本田創', '高山英男', '吉村生', '三土たつお']],
   ['三浦篤、森村泰昌', ['三浦篤', '森村泰昌']],
+  ['ジェス・ベイカー、ロッド・ヴィンセント', ['ジェス・ベイカー', 'ロッド・ヴィンセント']],
   ['角田光代・河野丈洋', ['角田光代', '河野丈洋']],
 ]);
 const authorNames = credit => [...new Set(credit.split('／').flatMap(part => {
-  const name = part.trim().replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/, '');
+  const name = part.trim().replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/, '');
   return coCredits.get(name) || [name];
 }))];
 const authorId = name => createHash('sha256').update(name.normalize('NFC')).digest('hex').slice(0, 10);
@@ -846,10 +847,10 @@ function BookSchema(id) {
   const path = `books/${id}/`;
   const credits = {};
   for (const part of book.author.split('／')) {
-    const role = part.trim().match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/)?.[1];
+    const role = part.trim().match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/)?.[1];
     const properties = ({
       '訳': ['translator'], '編': ['editor'], '編訳': ['editor', 'translator'],
-      '監訳': ['contributor'], '絵': ['illustrator'], '写真': ['contributor'],
+      '監訳': ['contributor'], '絵': ['illustrator'], '写真': ['contributor'], '文・写真': ['author', 'contributor'],
     })[role] || ['author'];
     for (const name of authorNames(part)) {
       const person = { '@type': 'Person', name, url: BASE + `authors/${authorId(name)}/` };
@@ -956,6 +957,14 @@ add('about/', <About />);
 add('books/', <BookIndex />);
 add('authors/', <AuthorIndex />);
 for (const [id, author] of authors) add(`authors/${id}/`, <AuthorDetail id={id} author={author} />);
+// Keep immediately superseded contributor routes accessible without indexing duplicate authors.
+for (const [oldName, target] of [
+  ['ジェス・ベイカー、ロッド・ヴィンセント', 'books/isbn-9784491056029/'],
+  ['鈴木純 文・写真', `authors/${authorId('鈴木純')}/`],
+]) {
+  pages.set(`authors/${authorId(oldName)}/index.html`, `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${BASE + target}"><meta http-equiv="refresh" content="0;url=../../${target}"><title>著者ページを移動しました</title></head><body><a href="../../${target}">新しいページへ</a></body></html>\n`);
+}
+
 add('books/reading-list/', <ReadingList />, false);
 for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));

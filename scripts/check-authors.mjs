@@ -23,4 +23,9 @@ for (const [name, book] of [['向田邦子','a-mukoda-home'], ['向田和子','a
   assert(read(`authors/${id}/index.html`).includes(`href="../../books/${book}/"`));
 }
 assert(read(`authors/${authorId('角田光代')}/index.html`).includes('href="../../books/ua-happy-price/"'));
+for (const [name, book] of [['ジェス・ベイカー','isbn-9784491056029'], ['ロッド・ヴィンセント','isbn-9784491056029'], ['佐藤やえ','isbn-9784491056029'], ['鈴木純','isbn-9784844137764']]) {
+  const id = authorId(name);
+  assert(paths.includes(id));
+  assert(read(`authors/${id}/index.html`).includes(`href="../../books/${book}/"`));
+}
 console.log(`${paths.length} contributor pages: directory, book and question links verified`);
