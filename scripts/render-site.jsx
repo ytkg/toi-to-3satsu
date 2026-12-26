@@ -156,7 +156,6 @@ function TagLinks({ list, mode }) {
   </ul>;
 }
 
-const printByFeature = {'city-water':'river-walk','changing-eyes':'magnifier','so-far-so-near':'street-house'};
 function Spot({ art, root = './', className = '', lazy = false }) {
   const file = `assets/${art}.png`;
   if (!existsSync(join(ROOT, file))) fail(`Missing editorial illustration: ${file}`);
@@ -265,7 +264,7 @@ function ArrowLabel({ children, external = false }) {
 function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
   const active = activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
     /^(?:questions|tags\/questions)\//.test(seo.path) || kind === "question-post" ? "questions" :
-    seo.path === "features/" ? "features" : "";
+    "";
   return <html lang="ja">
     <head>
       <meta charSet="utf-8" />
@@ -281,7 +280,6 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
         <nav className="mast-nav" aria-label="サイト">
           <a href={root + 'questions/'} aria-current={active === 'questions' ? 'page' : undefined}>問いを探す</a>
           <a href={root + 'books/'} aria-current={active === 'books' ? 'page' : undefined}>本から探す</a>
-          <a href={root + 'features/'} aria-current={active === 'features' ? 'page' : undefined}>特集</a>
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
@@ -345,11 +343,6 @@ function Search({ kind, label, placeholder, status, tagHref, tagLabel }) {
   </div><noscript><p className="tag-route"><a href={tagHref}>{tagLabel}</a></p></noscript></>;
 }
 
-const featureSets = [
-  { id: 'city-water', title: '水のあとを歩く', text: '雨がやんだ道、地図から消えた川、橋の向こう。水そのものより、水が通ったあとの街を見に行く特集です。', ids: ['street-after-rain', 'buried-river', 'address-of-a-bridge'] },
-  { id: 'changing-eyes', title: '目のつけどころ', text: '美術館の説明を読む順番と、道ばたの虫の名前。ものは同じでも、何を知っているかで風景がどこまで変わるのか考えます。', ids: ['picture-before-caption', '076', 'wild-seed-in-pot'] },
-  { id: 'so-far-so-near', title: '遠くにある、近いもの', text: '車窓の町と、久しく会っていない友達。歩ける距離や会った回数だけでは測れない近さを、三つの問いから考えます。', ids: ['town-from-window', '023', 'river-without-bridge'] },
-];
 const questionById = new Map(archive.flatMap(group => group.live.map(q => [q.id, { ...q, theme: group.title }])));
 function editorialQuestion(id) {
   const q = questionById.get(id);
@@ -441,14 +434,6 @@ function Home() {
       </li>)}</ul>
     </section>
     <SampleQuestions />
-    <section className="home-features" aria-labelledby="home-feature-title">
-      <h2 id="home-feature-title">特集</h2>
-      <ul className="feature-list" role="list">{featureSets.map(f => <li className="feature-entry" key={f.id}>
-        <h3><a href={`features/#${f.id}`}>{f.title}</a></h3><p>{f.text}</p>
-        <Spot art={printByFeature[f.id]} className="feature-print" lazy />
-      </li>)}</ul>
-      <a className="feature-all" href="features/"><ArrowLabel>特集をまとめて見る</ArrowLabel></a>
-    </section>
     <section className="home-browse" id="archive" aria-labelledby="find-title">
       <h2 id="find-title">探す</h2>
       <div className="home-browse-columns">
@@ -538,19 +523,6 @@ function QuestionCategory({ group, page }) {
       {page < pageCount && <a rel="next" href={href(page + 1)}>次へ</a>}
     </nav>}
     <nav className="post-links" aria-label="一覧へ戻る"><a href={root + 'questions/'}>カテゴリー一覧へ戻る</a></nav>
-  </Site>;
-}
-
-function Features() {
-  return <Site root="../" style="../style.css" kind="feature-page" seo={{ path: 'features/', title: '特集', description: '街や自然、人との距離。選書帖の問いを、カテゴリーの枠を越えて読みつなぐ特集です。' }}>
-    <div className="hero feature-intro"><p className="issue"><span>選書帖</span></p>
-      <h1>特集</h1><p className="intro">テーマごとに問いを3つ。番号順に読むと、視点の違いを楽しめます。</p></div>
-    <div className="feature-list">{featureSets.map((f, i) => <section className="feature-entry" key={f.id} id={f.id} aria-labelledby={`feature-${f.id}`}>
-      <p className="issue"><span>特集 {String(i+1).padStart(2, '0')}</span></p>
-      <h2 id={`feature-${f.id}`}>{f.title}</h2><p>{f.text}</p>
-      <Spot art={printByFeature[f.id]} root="../" className="feature-print" />
-      <ol className="feature-order">{f.ids.map(editorialQuestion).map(q => <li key={q.id}><a href={`../questions/${q.id}/`}>{q.text}</a></li>)}</ol>
-    </section>)}</div>
   </Site>;
 }
 
@@ -741,20 +713,6 @@ function MoreQuestions({ q, group }) {
   </section>;
 }
 
-function FeatureReadingOrder({ id }) {
-  const features = featureSets.filter(feature => feature.ids.includes(id));
-  if (!features.length) return null;
-  return <nav className="feature-reading" aria-label="特集の読み順">{features.map(feature => {
-    const step = feature.ids.indexOf(id);
-    const nextId = feature.ids[step + 1], next = nextId && editorialQuestion(nextId);
-    return <div className="feature-step" key={feature.id}>
-      <p><span>特集</span> <a href={`../../features/#${feature.id}`}>{feature.title}</a>
-        <span className="feature-position">{step + 1} / {feature.ids.length}</span></p>
-      {next && <a className="feature-next" href={`../${next.id}/`}><ArrowLabel>次の問い：{next.text}</ArrowLabel></a>}
-    </div>;
-  })}</nav>;
-}
-
 function Question({ q, group }) {
   const selection = selections[q.id];
   const path = `questions/${q.id}/`;
@@ -786,7 +744,6 @@ function Question({ q, group }) {
         <p className="q-note">出版社などの公開情報をもとにした選書メモです。<a href="../../#about">選書について</a>。価格・在庫はリンク先でご確認ください。</p>
         <TagLinks list={tags.questions[q.id]} mode="questions" />
       </article>
-      <FeatureReadingOrder id={q.id} />
       <MoreQuestions q={q} group={group} />
     </> : <div className="hero"><h1>この問いの選書を見直し中です。</h1><p>現在とり上げている問いは、問い一覧からご覧ください。</p></div>}
     <nav className="post-links" aria-label="一覧へ戻る"><a href={selection ? `../#q-${q.id}` : '../'}>問い一覧へ戻る</a></nav>
@@ -963,7 +920,6 @@ pages.set('questions/catalog.json', JSON.stringify({
     questions: g.live.map(q => [q.id, q.text, tags.questions[q.id].map(tag => tags.labels[tag])]),
   })),
 }) + '\n');
-add('features/', <Features />);
 pages.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
 pages.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
