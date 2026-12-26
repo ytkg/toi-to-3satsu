@@ -2664,5 +2664,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
     "reason": "世話を引き受け続ける人の葛藤と、自分の生活も大事にする方法を考える本。交通費を渡すことを単にお金のお返しと捉えず、世話に来るために使った時間や労力を互いに認め、無理のない関係を築くきっかけとして考えられる。",
     "reviewed": "2026-12-26"
+  },
+  "044": {
+    "before": [
+      "today",
+      "excursion",
+      "isbn-9784480077301"
+    ],
+    "after": [
+      "isbn-9784909242105",
+      "excursion",
+      "isbn-9784480077301"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+    "reason": "本を読むための店fuzkueを営む阿久津隆が、読んだ本や仕事、身近な人のことを記した日記。書きながら、その日の読書と暮らしが自分にとってどうつながっていたかを言葉にすることにも、日記の意味があると感じられる。",
+    "reviewed": "2026-12-26"
+  },
+  "title-that-does-not-explain": {
+    "before": [
+      "pd-spin",
+      "e-proust",
+      "pa-cold-night"
+    ],
+    "after": [
+      "pd-spin",
+      "isbn-9784909242105",
+      "pa-cold-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+    "reason": "題名に並ぶInDesign、入籍、山口くんは、一つの主張を説明する言葉には見えない。読書と暮らしの出来事を追う日記を読むとき、そのばらばらな言葉がどんな一冊の手触りを伝えているのか確かめたくなる。",
+    "reviewed": "2026-12-26"
+  },
+  "minute-between-tasks": {
+    "before": [
+      "time",
+      "pd-sleepless",
+      "e-what-time"
+    ],
+    "after": [
+      "isbn-9784909242105",
+      "pd-sleepless",
+      "e-what-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+    "reason": "本を読める場所を営む店主が、本と生活の関係を記した長い日記。用事の間の短い時間も効率を問うだけでなく、一頁だけ本を開く、いま読んだことを思い返す、といった読書の時間として扱えることを考えるために。",
+    "reviewed": "2026-12-26"
   }
 }
