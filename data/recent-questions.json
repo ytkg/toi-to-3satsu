@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "ids": [
+    "wildlife-behind-vegetables",
     "different-diaries-same-date",
     "time-in-a-burning-candle",
     "plain-language-notice",
@@ -9,8 +10,7 @@
     "cafe-between-songs",
     "library-next-shelf",
     "map-without-reviews",
-    "seeds-try-again",
-    "diary-start-small"
+    "seeds-try-again"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -107,11 +107,12 @@
     "shop-in-old-photo": "2026-12-23",
     "plain-language-notice": "2026-12-24",
     "time-in-a-burning-candle": "2026-12-25",
-    "different-diaries-same-date": "2026-12-26"
+    "different-diaries-same-date": "2026-12-26",
+    "wildlife-behind-vegetables": "2026-12-27"
   },
   "featured": {
-    "forQuestion": "different-diaries-same-date",
-    "id": "picture-before-caption",
-    "teaser": "展示室でまず絵を見るか、説明を読んでから見るか。名画の見どころを探す楽しさと、解説が開いてくれる別の視点を考える3冊です。"
+    "forQuestion": "wildlife-behind-vegetables",
+    "id": "what-failed-prototypes-record",
+    "teaser": "作り直した跡や、うまくいかなかった案。完成品だけでは見えない試行錯誤の意味を、発想・失敗・文章づくりから考える3冊です。"
   }
 }

@@ -1449,6 +1449,11 @@
       "memory",
       "daily-records",
       "observe"
+    ],
+    "wildlife-behind-vegetables": [
+      "food",
+      "nature",
+      "growing-plants"
     ]
   },
   "books": {
