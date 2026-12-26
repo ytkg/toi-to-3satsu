@@ -2758,5 +2758,19 @@
     "sha256": "184114353865823b68c5f593edb78d7a7c10abc7f6d967834016ce75050c11c9",
     "width": 600,
     "height": 868
+  },
+  "isbn-9784901908368": {
+    "credit": "安部朋子『ギスギスした人間関係をまーるくする心理学 エリック・バーンのTA』（西日本出版社刊）",
+    "publisher": "西日本出版社",
+    "file": "9784901908368.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784901908368",
+    "image": "https://img.hanmoto.com/bd/img/9784901908368_600.jpg?lastupdated=2015-08-22T10%3A24%3A35%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "82b38b5a9204a22d01137fe04ab8678792a9684db4310035935bf768c19cc4e8",
+    "width": 104,
+    "height": 149
   }
 }

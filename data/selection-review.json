@@ -3024,5 +3024,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
     "reason": "自分と相手、それぞれの気持ちや望みを確かめるための対話を解説する本。借りた本を読めなかったことを隠す代わりに、どんな気持ちで勧めてくれたのかを尋ねてみれば、感想を返すだけではわからなかった相手の思いに触れられる。",
     "reviewed": "2026-12-27"
+  },
+  "027": {
+    "before": [
+      "b-not-angry",
+      "friend",
+      "a-eat-together"
+    ],
+    "after": [
+      "isbn-9784901908368",
+      "friend",
+      "a-eat-together"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+    "reason": "交流分析の考え方を、日常の対人関係の実例とワークで学べる本。相手とのやり取りで繰り返す自分の反応に気づくと、関係を修復することと、同じ距離に戻ることを別々に考えられる。",
+    "reviewed": "2026-12-27"
+  },
+  "equal-split-after-order": {
+    "before": [
+      "give",
+      "a-eat-together",
+      "c-dialogue"
+    ],
+    "after": [
+      "give",
+      "isbn-9784901908368",
+      "c-dialogue"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+    "reason": "交流分析を通して、会話のかみ合わなさを捉え直す方法を学ぶ本。相手のお金の使い方を責めるのではなく、自分の予算や希望を率直に伝える余地がどの段階にあったかを考える。",
+    "reviewed": "2026-12-27"
+  },
+  "family-door-keys": {
+    "before": [
+      "house",
+      "c-relating",
+      "isbn-9784480077394"
+    ],
+    "after": [
+      "house",
+      "isbn-9784901908368",
+      "isbn-9784480077394"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+    "reason": "交流分析の事例から、家族や身近な人との会話で生じるすれ違いを見つめる。合鍵を渡すという行為だけで訪問の約束が共有されたと思わず、互いの期待を言葉にすることの意味を考えられる。",
+    "reviewed": "2026-12-27"
   }
 }
