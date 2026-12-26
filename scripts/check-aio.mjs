@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const base = 'https://3satsu.com/';
+const base = 'https://toi.3satsu.com/';
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 const { books, questions } = JSON.parse(read('data/selections.json'));
 const metadata = JSON.parse(read('data/book-metadata.json'));

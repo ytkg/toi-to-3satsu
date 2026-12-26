@@ -5,7 +5,7 @@ const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'
 const authorId = name => createHash('sha256').update(name).digest('hex').slice(0, 10);
 const sitemap = read('sitemap.xml');
 const directory = read('authors/index.html');
-const paths = [...sitemap.matchAll(/<loc>https:\/\/3satsu\.com\/authors\/([a-f0-9]{10})\/<\/loc>/g)].map(match => match[1]);
+const paths = [...sitemap.matchAll(/<loc>https:\/\/toi\.3satsu\.com\/authors\/([a-f0-9]{10})\/<\/loc>/g)].map(match => match[1]);
 assert(paths.length > 0 && paths.length === new Set(paths).size);
 for (const id of paths) {
   assert(directory.includes(`href="./${id}/"`));

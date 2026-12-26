@@ -12,7 +12,7 @@ function versioned(src, file) {
   if (!revisions.has(file)) revisions.set(file, createHash('sha256').update(readFileSync(join(ROOT, file))).digest('hex').slice(0, 12));
   return `${src}?v=${revisions.get(file)}`;
 }
-const BASE = 'https://3satsu.com/';
+const BASE = 'https://toi.3satsu.com/';
 const NAME = 'その問いに、3冊。';
 const AMAZON_ASSOCIATE_TAG = 'ytkg04-22';
 const amazonUrl = book => `${book.amazon}?tag=${AMAZON_ASSOCIATE_TAG}`;
