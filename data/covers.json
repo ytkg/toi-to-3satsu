@@ -2674,5 +2674,19 @@
     "sha256": "6de9d59e4addbdd3d5fb17874a056722b227c585042085c9f80824d3e4253d70",
     "width": 600,
     "height": 929
+  },
+  "isbn-9784907300081": {
+    "credit": "シャンタル・アケルマン 著／永田千奈 訳『母が笑う』（モ・クシュラ刊）",
+    "publisher": "モ・クシュラ",
+    "file": "9784907300081.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907300081",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784907300081",
+    "image": "https://img.hanmoto.com/bd/img/9784907300081_600.jpg?lastupdated=2026-10-26T00%3A59%3A56%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-26",
+    "sha256": "a1dc22c71f245d079bd57bd6c763db7b328bdd3a61fdd1c91af14df9a3664822",
+    "width": 600,
+    "height": 848
   }
 }

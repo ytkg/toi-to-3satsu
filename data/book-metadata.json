@@ -1734,5 +1734,12 @@
     "format": "単行本",
     "published": "2024-10-29",
     "pages": 176
+  },
+  "isbn-9784907300081": {
+    "isbn": "9784907300081",
+    "format": "単行本",
+    "published": "2026-10-06",
+    "pages": 272,
+    "pages_source": "https://www.amazon.co.jp/dp/4907300085"
   }
 }
