@@ -2772,5 +2772,19 @@
     "sha256": "82b38b5a9204a22d01137fe04ab8678792a9684db4310035935bf768c19cc4e8",
     "width": 104,
     "height": 149
+  },
+  "isbn-9784004317951": {
+    "credit": "大竹文雄『行動経済学の使い方』（岩波書店刊）",
+    "publisher": "岩波書店",
+    "file": "9784004317951.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784004317951",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784004317951",
+    "image": "https://img.hanmoto.com/bd/img/9784004317951_600.jpg?lastupdated=2025-02-05T11%3A20%3A43%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "cc3c2e4b9b7316c148af9fa356e44c0eed02b1254e9935a7dbf7e26d1f015a0b",
+    "width": 186,
+    "height": 300
   }
 }
