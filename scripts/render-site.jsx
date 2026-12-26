@@ -262,15 +262,8 @@ function ArrowLabel({ children, external = false }) {
   return <span className="arrow-label">{children}<span aria-hidden="true">{external ? '\u00a0↗' : '\u00a0→'}</span></span>;
 }
 
-function HeartIcon() {
-  return <svg className="heart-icon" aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24">
-    <path d="M12 20.2S3 15 3 8.9a4.55 4.55 0 0 1 9-1 4.55 4.55 0 0 1 9 1c0 6.1-9 11.3-9 11.3Z" />
-  </svg>;
-}
-
 function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
-  const active = seo.path === "books/reading-list/" ? "reading-list" :
-    activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
+  const active = activeBooks || /^(?:books|tags\/books)\//.test(seo.path) ? "books" :
     /^(?:questions|tags\/questions)\//.test(seo.path) || kind === "question-post" ? "questions" :
     seo.path === "features/" ? "features" : "";
   return <html lang="ja">
@@ -289,8 +282,6 @@ function Site({ root, style, seo, scripts, activeBooks, kind, children }) {
           <a href={root + 'questions/'} aria-current={active === 'questions' ? 'page' : undefined}>問いを探す</a>
           <a href={root + 'books/'} aria-current={active === 'books' ? 'page' : undefined}>本から探す</a>
           <a href={root + 'features/'} aria-current={active === 'features' ? 'page' : undefined}>特集</a>
-          <a className="mast-reading" href={root + 'books/reading-list/'} aria-label="読みたい本"
-            title="読みたい本" aria-current={active === 'reading-list' ? 'page' : undefined}><HeartIcon /></a>
         </nav>
       </div></header>
       <main className="wrap" id="main">{children}</main>
@@ -667,26 +658,6 @@ function credit(key) {
   return name.includes(publisher) || name.endsWith('新潮文庫刊）') ? name : name + ' ／ ' + publisher;
 }
 
-function SaveBook({ id }) {
-  return <button type="button" className="save-book" data-save-book={id} hidden
-    aria-label={`読みたい本：${books[id].title}`} aria-pressed="false" title="読みたい本に追加"><HeartIcon /></button>;
-}
-
-function ReadingList() {
-  const catalog = [...rows.keys()].map(id => [id, books[id].title, books[id].author, thumb(id)]);
-  return <Site root="../../" style="../../style.css" kind="reading-page" activeBooks scripts={['../../reading-list.js']}
-    seo={{ path: 'books/reading-list/', title: '読みたい本', retired: true }}>
-    <div className="hero spotted-hero"><div><p className="issue"><span>自分の本棚</span></p><h1>読みたい本</h1>
-      <p className="intro">保存した本はこのブラウザにだけ残ります。</p></div><Spot art="book-stack" root="../../" /></div>
-    <div className="reading-list-head">
-      <p id="reading-list-status" role="status">保存した本を表示するには JavaScript が必要です。</p>
-      <nav className="post-links" aria-label="本一覧へ戻る"><a href="../"><ArrowLabel>本を探す</ArrowLabel></a></nav>
-    </div>
-    <ul id="reading-list" className="book-index" role="list"></ul>
-    <script type="application/json" id="reading-catalog" dangerouslySetInnerHTML={{__html: JSON.stringify(catalog).replaceAll('<', '\\u003c')}} />
-  </Site>;
-}
-
 function AffiliateNote({ detail = false }) {
   return <p className="affiliate-note">{detail ? '書名と購入ボタンはAmazonへの紹介リンクです。購入により当サイトに紹介料が入ることがあります。' : 'Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。'}</p>;
 }
@@ -714,7 +685,7 @@ function BookCard({ entry }) {
       : <a className="post-book-main" href={href} aria-labelledby={titleId}>
         <img className="cover" src={`../../covers/${covers[key].file}`} alt="" loading="lazy" decoding="async" />{copy}
       </a>}
-    <div className="book-actions post-book-actions"><SaveBook id={key} /><BookLinks book={book} /></div>
+    <div className="book-actions post-book-actions"><BookLinks book={book} /></div>
   </article>;
 }
 
@@ -802,7 +773,7 @@ function Question({ q, group }) {
       },
     },
   } : { title: '選書を見直し中', retired: true };
-  return <Site root="../../" style="../../style.css" seo={seo} kind="question-post" scripts={selection ? ['../../reading-list.js'] : []}>
+  return <Site root="../../" style="../../style.css" seo={seo} kind="question-post">
     {selection ? <>
       <Breadcrumbs name={q.text} path={path} />
       <article aria-labelledby="question">
@@ -868,7 +839,7 @@ function BookSchema(id) {
 function BookDetail({ id }) {
   const book = books[id], related = rows.get(id), path = `books/${id}/`;
   const seo = { path, title: book.title, description: `${book.author}『${book.title}』の書影・書誌と、この本を選んだ${related.length}の問い。`, schema: BookSchema(id) };
-  return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail" scripts={['../../reading-list.js']}>
+  return <Site root="../../" style="../../style.css" seo={seo} kind="book-detail">
     <Breadcrumbs name={book.title} path={path} book />
     <AffiliateNote detail />
     <div className="hero book-detail-hero">
@@ -878,7 +849,7 @@ function BookDetail({ id }) {
         <h1><a className="book-title-amazon" href={amazonUrl(book)} target="_blank" rel="noopener sponsored"><span className="book-title-text">{book.title}</span><span className="sr">（Amazonで見る・別タブで開く）</span></a></h1>
         <p className="byline"><LinkedCredit id={id} /></p>
         <BookMetadata id={id} />
-        <div className="book-actions"><SaveBook id={id} /><BookLinks book={book} detail /></div>
+        <div className="book-actions"><BookLinks book={book} detail /></div>
         <TagLinks list={tags.books[id]} mode="books" />
       </div>
     </div>
@@ -965,7 +936,8 @@ for (const [oldName, target] of [
   pages.set(`authors/${authorId(oldName)}/index.html`, `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${BASE + target}"><meta http-equiv="refresh" content="0;url=../../${target}"><title>著者ページを移動しました</title></head><body><a href="../../${target}">新しいページへ</a></body></html>\n`);
 }
 
-add('books/reading-list/', <ReadingList />, false);
+// Retain the bookmarked URL without deleting visitors' browser storage.
+pages.set('books/reading-list/index.html', `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}books/"><meta http-equiv="refresh" content="0;url=../"><title>本の一覧へ移動します</title></head><body><a href="../">本の一覧へ</a></body></html>\n`);
 for (const group of groups) {
   for (const q of group.questions) add(`questions/${q.id}/`, <Question q={q} group={group} />, Boolean(selections[q.id]));
 }
