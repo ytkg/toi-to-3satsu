@@ -2786,5 +2786,19 @@
     "sha256": "cc3c2e4b9b7316c148af9fa356e44c0eed02b1254e9935a7dbf7e26d1f015a0b",
     "width": 186,
     "height": 300
+  },
+  "isbn-9784762826146": {
+    "credit": "佐藤浩一 編／越智啓太 編／下島裕美 編『自伝的記憶の心理学』（北大路書房刊）",
+    "publisher": "北大路書房",
+    "file": "9784762826146.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784762826146",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784762826146",
+    "image": "https://img.hanmoto.com/bd/img/9784762826146_600.jpg?lastupdated=2015-08-22T10%3A25%3A58%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "2cc8abf486fd2c60027fc9185502770cf0a336779cfd51caa2e8e4525a17d5ad",
+    "width": 600,
+    "height": 850
   }
 }

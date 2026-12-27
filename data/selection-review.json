@@ -3125,5 +3125,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
     "reason": "野菜の一生、畑の生態系、風景と暮らしの関係から新規選書。3冊とも書影利用可・連絡不要、新品購入ボタン確認済み。",
     "reviewed": "2026-12-27"
+  },
+  "066": {
+    "before": [
+      "e-proust",
+      "e-watermelon",
+      "e-forget"
+    ],
+    "after": [
+      "e-proust",
+      "e-watermelon",
+      "isbn-9784762826146"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762826146",
+    "reason": "自分自身が経験した出来事の記憶を、感情や発達、社会との関係から考える心理学の研究書。匂いが昔の出来事を呼び起こす体験を、単なる記憶の保存ではなく、そのときの感情や現在の自己との関係から理解する手がかりになる。",
+    "reviewed": "2026-12-27"
+  },
+  "098": {
+    "before": [
+      "being-read",
+      "e-watermelon",
+      "never"
+    ],
+    "after": [
+      "being-read",
+      "isbn-9784762826146",
+      "never"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762826146",
+    "reason": "過去の経験が語り直され、現在の自分を形づくり、未来の自分にもつながる過程を扱う。以前好きだったものへの印象が変わったとき、当時の自分の気持ちまで否定せず、今の自分から改めて意味づけられるのではないかと考えられる。",
+    "reviewed": "2026-12-27"
+  },
+  "friendship-old-referral": {
+    "before": [
+      "e-forget",
+      "e-proust",
+      "body"
+    ],
+    "after": [
+      "e-forget",
+      "isbn-9784762826146",
+      "body"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762826146",
+    "reason": "自分の経験をどのように覚え、語り、自己の物語をつくるかという研究を紹介する。昔の友達を説明するとき、自分自身の思い出の中にいる相手と、現在異なる経験を積んでいる相手を区別して考える助けになる。",
+    "reviewed": "2026-12-27"
   }
 }
