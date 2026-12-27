@@ -1164,14 +1164,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480441089/"
   },
-  "isbn-9784480077363": {
-    "credit": "室谷明津子『ルポ 支援という生き方 ─貧困問題の最前線』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480077363.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077363.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480077363/"
-  },
   "isbn-9784480077394": {
     "credit": "葛西リサ『単身高齢者のリアル ─老後ひとりの住宅問題』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1347,14 +1339,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684448.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684448/"
-  },
-  "isbn-9784480684400": {
-    "credit": "毛内拡『「気の持ちよう」の脳科学』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684400.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684400.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684400/"
   },
   "isbn-9784480441058": {
     "credit": "島村恭則『韓国の都市伝説 ─民俗学者の怪談ノート』（筑摩書房刊）",
@@ -2854,5 +2838,33 @@
     "sha256": "f19e66602d976384b6509941da6c7443dabd6a7675c617e957781ba33a660223",
     "width": 200,
     "height": 295
+  },
+  "isbn-9784750519319": {
+    "credit": "安達茉莉子『あなたを生かしてくれるもの』（亜紀書房刊）",
+    "publisher": "亜紀書房",
+    "file": "9784750519319.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784750519319",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784750519319",
+    "image": "https://img.hanmoto.com/bd/img/9784750519319_600.jpg?lastupdated=2026-11-18T12%3A46%3A31%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "626da62c09f6a6bdf0256944e78d68f9e06f58ca5fa602667f5e72372953d138",
+    "width": 600,
+    "height": 916
+  },
+  "isbn-9784911495001": {
+    "credit": "安達茉莉子 著・社会福祉法人南山城学園 取材協力『らせんの日々――作家、福祉に出会う』（ぼくみん出版会刊）",
+    "publisher": "ぼくみん出版会",
+    "file": "9784911495001.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911495001",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784911495001",
+    "image": "https://img.hanmoto.com/bd/img/9784911495001_600.jpg?lastupdated=2025-03-16T18%3A17%3A08%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "b07965788905591e1906a5d16e83cb192de0c29da7739d87e5936ff2571dfac1",
+    "width": 600,
+    "height": 984
   }
 }

@@ -2057,10 +2057,6 @@
       "travel",
       "place"
     ],
-    "isbn-9784480077363": [
-      "care",
-      "time"
-    ],
     "isbn-9784480077394": [
       "home",
       "care"
@@ -2152,10 +2148,6 @@
     "isbn-9784480684448": [
       "place",
       "reading"
-    ],
-    "isbn-9784480684400": [
-      "decision",
-      "rest"
     ],
     "isbn-9784480441058": [
       "place",
@@ -2764,6 +2756,16 @@
       "observe",
       "listening",
       "work-role"
+    ],
+    "isbn-9784750519319": [
+      "care",
+      "rest",
+      "work-role"
+    ],
+    "isbn-9784911495001": [
+      "care",
+      "work-role",
+      "observe"
     ]
   }
 }
