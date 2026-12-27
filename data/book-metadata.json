@@ -665,12 +665,6 @@
     "published": "2025-11-10",
     "pages": 176
   },
-  "isbn-9784480513328": {
-    "isbn": "978-4-480-51332-8",
-    "format": "ちくま学芸文庫",
-    "published": "2025-11-10",
-    "pages": 472
-  },
   "isbn-9784480513397": {
     "isbn": "978-4-480-51339-7",
     "format": "ちくま学芸文庫",
@@ -773,12 +767,6 @@
     "published": "2022-06-07",
     "pages": 224
   },
-  "isbn-9784480684370": {
-    "isbn": "978-4-480-68437-0",
-    "format": "ちくまプリマー新書",
-    "published": "2022-10-06",
-    "pages": 192
-  },
   "isbn-9784480684387": {
     "isbn": "978-4-480-68438-7",
     "format": "ちくまプリマー新書",
@@ -826,12 +814,6 @@
     "format": "ちくまプリマー新書",
     "published": "2023-11-07",
     "pages": 176
-  },
-  "isbn-9784480684677": {
-    "isbn": "978-4-480-68467-7",
-    "format": "ちくまプリマー新書",
-    "published": "2023-12-05",
-    "pages": 192
   },
   "isbn-9784480684912": {
     "isbn": "978-4-480-68491-2",
@@ -1822,5 +1804,26 @@
     "published": "2025-03-17",
     "pages": 224,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784911495001"
+  },
+  "isbn-9784910108117": {
+    "isbn": "9784910108117",
+    "format": "単行本",
+    "published": "2023-06-16",
+    "pages": 320,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784910108117"
+  },
+  "isbn-9784560091531": {
+    "isbn": "9784560091531",
+    "format": "単行本",
+    "published": "2025-01-06",
+    "pages": 240,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784560091531"
+  },
+  "isbn-9784865280418": {
+    "isbn": "9784865280418",
+    "format": "単行本",
+    "published": "2021-08-20",
+    "pages": 304,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784865280418"
   }
 }

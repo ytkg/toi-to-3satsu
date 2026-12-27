@@ -1028,14 +1028,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480513595/"
   },
-  "isbn-9784480684677": {
-    "credit": "西岡壱誠『東大生と学ぶ語彙力』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684677.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684677.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684677/"
-  },
   "isbn-9784480685261": {
     "credit": "石黒圭『読み手に届く 文章技術』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1572,14 +1564,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684387/"
   },
-  "isbn-9784480684370": {
-    "credit": "宇野仙『ＳＤＧｓは地理で学べ』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684370.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684370.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684370/"
-  },
   "isbn-9784480684189": {
     "credit": "伊勢武史『２０５０年の地球を予測する ─科学でわかる環境の未来』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1627,14 +1611,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480513496.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480513496/"
-  },
-  "isbn-9784480513328": {
-    "credit": "スティーヴン・グリーンブラット／河野純治 訳『一四一七年、その一冊がすべてを変えた』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480513328.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480513328.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480513328/"
   },
   "isbn-9784480512680": {
     "credit": "松浦友久『中国名詩集 ─美の歳月』（筑摩書房刊）",
@@ -2866,5 +2842,47 @@
     "sha256": "b07965788905591e1906a5d16e83cb192de0c29da7739d87e5936ff2571dfac1",
     "width": 600,
     "height": 984
+  },
+  "isbn-9784910108117": {
+    "credit": "管啓次郎『本と貝殻』（コトニ社刊）",
+    "publisher": "コトニ社",
+    "file": "9784910108117.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910108117",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910108117",
+    "image": "https://img.hanmoto.com/bd/img/9784910108117_600.jpg?lastupdated=2026-01-30T14%3A03%3A12%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "46740722ff1bb6c308356f0724402c487bb84c4aa986ed5f948bf470c7ff3c0a",
+    "width": 600,
+    "height": 979
+  },
+  "isbn-9784560091531": {
+    "credit": "管啓次郎 著／小島敬太 著『サーミランドの宮沢賢治』（白水社刊）",
+    "publisher": "白水社",
+    "file": "9784560091531.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784560091531",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784560091531",
+    "image": "https://img.hanmoto.com/bd/img/9784560091531_600.jpg?lastupdated=2025-02-10T17%3A18%3A07%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "28c32c09d63fc5acaec1be3921226aba6f0c72eb1382a7f30b9ceeb3d59ebc4a",
+    "width": 600,
+    "height": 866
+  },
+  "isbn-9784865280418": {
+    "credit": "片岡義男『言葉の人生』（左右社刊）",
+    "publisher": "左右社",
+    "file": "9784865280418.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784865280418",
+    "image": "https://img.hanmoto.com/bd/img/9784865280418_600.jpg?lastupdated=2021-10-16T15%3A03%3A58%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "1b360de7f7779b568c0e5c61c3f5030e851399bfec4c46afd149da43d3c4a53f",
+    "width": 600,
+    "height": 860
   }
 }

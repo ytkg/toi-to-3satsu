@@ -1983,10 +1983,6 @@
       "reading",
       "language"
     ],
-    "isbn-9784480684677": [
-      "language",
-      "learning"
-    ],
     "isbn-9784480685261": [
       "dialogue",
       "language",
@@ -2271,10 +2267,6 @@
       "decision",
       "learning"
     ],
-    "isbn-9784480684370": [
-      "map-landscape",
-      "observe"
-    ],
     "isbn-9784480684189": [
       "nature",
       "seasons"
@@ -2301,10 +2293,6 @@
     "isbn-9784480513496": [
       "language",
       "decision"
-    ],
-    "isbn-9784480513328": [
-      "reading",
-      "memory"
     ],
     "isbn-9784480512680": [
       "language",
@@ -2766,6 +2754,21 @@
       "care",
       "work-role",
       "observe"
+    ],
+    "isbn-9784910108117": [
+      "reading",
+      "reading-again",
+      "memory"
+    ],
+    "isbn-9784560091531": [
+      "travel",
+      "place",
+      "names-and-naming"
+    ],
+    "isbn-9784865280418": [
+      "language",
+      "writing-prose",
+      "language-study"
     ]
   }
 }
