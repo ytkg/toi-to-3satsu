@@ -167,12 +167,6 @@
     "published": "2013-04-10",
     "pages": 400
   },
-  "d-fishing": {
-    "isbn": "978-4-10-610612-5",
-    "format": "新潮新書",
-    "published": "2015-03-16",
-    "pages": 192
-  },
   "d-fishsushi": {
     "isbn": "978-4-480-43629-0",
     "format": "ちくま文庫",
@@ -340,12 +334,6 @@
     "format": "ちくま新書",
     "published": "2023-03-07",
     "pages": 224
-  },
-  "isbn-9784480075475": {
-    "isbn": "978-4-480-07547-5",
-    "format": "ちくま新書",
-    "published": "2023-04-05",
-    "pages": 256
   },
   "isbn-9784480075529": {
     "isbn": "978-4-480-07552-9",
@@ -766,12 +754,6 @@
     "format": "ちくまプリマー新書",
     "published": "2023-01-05",
     "pages": 192
-  },
-  "isbn-9784480684479": {
-    "isbn": "978-4-480-68447-9",
-    "format": "ちくまプリマー新書",
-    "published": "2023-03-07",
-    "pages": 208
   },
   "isbn-9784480684493": {
     "isbn": "978-4-480-68449-3",
@@ -1830,5 +1812,26 @@
     "published": "2016-05-17",
     "pages": 200,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784861871139"
+  },
+  "isbn-9784806716297": {
+    "isbn": "9784806716297",
+    "format": "単行本",
+    "published": "2022-01-07",
+    "pages": 328,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784806716297"
+  },
+  "isbn-9784875025795": {
+    "isbn": "9784875025795",
+    "format": "単行本",
+    "published": "2025-06-24",
+    "pages": 496,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784875025795"
+  },
+  "isbn-9784501636500": {
+    "isbn": "9784501636500",
+    "format": "単行本",
+    "published": "2026-10-05",
+    "pages": 288,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784501636500"
   }
 }

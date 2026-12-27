@@ -1576,11 +1576,6 @@
     "d-espresso": [
       "food"
     ],
-    "d-fishing": [
-      "food",
-      "nature",
-      "work-role"
-    ],
     "d-fishsushi": [
       "food",
       "seasons"
@@ -2242,11 +2237,6 @@
       "decision",
       "career-choices"
     ],
-    "isbn-9784480684479": [
-      "reading",
-      "language",
-      "myths-and-legends"
-    ],
     "isbn-9784480684387": [
       "decision",
       "learning"
@@ -2343,10 +2333,6 @@
     "isbn-9784480075529": [
       "place",
       "memory"
-    ],
-    "isbn-9784480075475": [
-      "play",
-      "creativity"
     ],
     "isbn-9784480075420": [
       "work-role",
@@ -2773,6 +2759,21 @@
       "family",
       "care",
       "work-role"
+    ],
+    "isbn-9784806716297": [
+      "food",
+      "nature",
+      "observe"
+    ],
+    "isbn-9784875025795": [
+      "reading",
+      "place",
+      "myths-and-legends"
+    ],
+    "isbn-9784501636500": [
+      "creativity",
+      "craft",
+      "teaching-and-handover"
     ]
   }
 }

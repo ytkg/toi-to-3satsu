@@ -223,14 +223,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480430496/"
   },
-  "d-fishing": {
-    "credit": "佐野雅昭『日本人が知らない漁業の大問題』（新潮新書刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784106106125.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610612/610612_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/610612/"
-  },
   "d-fishsushi": {
     "credit": "関谷文吉『魚味求真』（筑摩書房）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1516,14 +1508,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684493/"
   },
-  "isbn-9784480684479": {
-    "credit": "小山聡子『鬼と日本人の歴史』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684479.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684479.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684479/"
-  },
   "isbn-9784480684387": {
     "credit": "鳥羽和久『君は君の人生の主役になれ』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1707,14 +1691,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480075529.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480075529/"
-  },
-  "isbn-9784480075475": {
-    "credit": "山本浄邦『Ｋ－ＰＯＰ現代史 ─韓国大衆音楽の誕生からＢＴＳまで』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480075475.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075475.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480075475/"
   },
   "isbn-9784480075420": {
     "credit": "川村孝『職場のメンタルヘルス・マネジメント ─産業医が教える考え方と実践』（筑摩書房刊）",
@@ -2911,6 +2887,48 @@
     "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
     "checked": "2026-12-28",
     "sha256": "876ef7f69103c023ef4671f168e42a44c6dcf10b640535951417a5f55102b592",
+    "width": 200,
+    "height": 294
+  },
+  "isbn-9784806716297": {
+    "credit": "綿貫豊『海鳥と地球と人間 漁業・プラスチック・洋上風発・野ネコ問題と生態系』（築地書館刊）",
+    "publisher": "築地書館",
+    "file": "9784806716297.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784806716297",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784806716297",
+    "image": "https://img.hanmoto.com/bd/img/9784806716297_600.jpg?lastupdated=2021-12-14T10%3A05%3A46%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "059debb0a57c7e1f7ed59e9fa08ea09c4a8110e0aa93ea673dfc12ab45534dbb",
+    "width": 600,
+    "height": 900
+  },
+  "isbn-9784875025795": {
+    "credit": "工作舎 編『本朝妖怪年代紀 日本史の忘れもの。』（工作舎刊）",
+    "publisher": "工作舎",
+    "file": "9784875025795.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025795",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784875025795",
+    "image": "https://img.hanmoto.com/bd/img/9784875025795_600.jpg?lastupdated=2025-07-16T11%3A29%3A28%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "9868e8e8a31f9259ab5013f6e74366b076a63eb32d186b3dee27d3fea8e13ee7",
+    "width": 600,
+    "height": 779
+  },
+  "isbn-9784501636500": {
+    "credit": "伊勢史郎『創造原論 社会科学から導いたデザインのための五つの原理』（東京電機大学出版局刊）",
+    "publisher": "東京電機大学出版局",
+    "file": "9784501636500.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784501636500",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784501636500",
+    "image": "https://cover.openbd.jp/9784501636500.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "bdbde80ec0eefed5e662378d97ba5098789c56726c71fa33fb9c0e82af2a4c5d",
     "width": 200,
     "height": 294
   }
