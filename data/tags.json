@@ -1454,6 +1454,11 @@
       "food",
       "nature",
       "growing-plants"
+    ],
+    "bookshop-handwritten-recommendation": [
+      "reading",
+      "neighborhood-shops",
+      "decision"
     ]
   },
   "books": {

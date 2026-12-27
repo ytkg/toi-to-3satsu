@@ -1008,6 +1008,10 @@
       {
         "id": "plain-language-notice",
         "text": "大事なお知らせをやさしい言葉に書き換えるとき、何は削ってはいけない？"
+      },
+      {
+        "id": "bookshop-handwritten-recommendation",
+        "text": "本屋で、売上ランキングと店員の手書きのおすすめでは、何を頼りに本を選ぶ？"
       }
     ]
   },

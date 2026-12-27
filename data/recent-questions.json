@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "ids": [
+    "bookshop-handwritten-recommendation",
     "wildlife-behind-vegetables",
     "different-diaries-same-date",
     "time-in-a-burning-candle",
@@ -9,8 +10,7 @@
     "last-piece-on-the-plate",
     "cafe-between-songs",
     "library-next-shelf",
-    "map-without-reviews",
-    "seeds-try-again"
+    "map-without-reviews"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -108,11 +108,12 @@
     "plain-language-notice": "2026-12-24",
     "time-in-a-burning-candle": "2026-12-25",
     "different-diaries-same-date": "2026-12-26",
-    "wildlife-behind-vegetables": "2026-12-27"
+    "wildlife-behind-vegetables": "2026-12-27",
+    "bookshop-handwritten-recommendation": "2026-12-28"
   },
   "featured": {
-    "forQuestion": "wildlife-behind-vegetables",
-    "id": "what-failed-prototypes-record",
-    "teaser": "作り直した跡や、うまくいかなかった案。完成品だけでは見えない試行錯誤の意味を、発想・失敗・文章づくりから考える3冊です。"
+    "forQuestion": "bookshop-handwritten-recommendation",
+    "id": "about-last-time",
+    "teaser": "何気なく繰り返していた行事が、いつの間にか最後になる。記憶、季節、子どもの頃の風景から、過ぎていく日々の意味を考える3冊です。"
   }
 }
