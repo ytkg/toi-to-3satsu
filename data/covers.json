@@ -2828,5 +2828,19 @@
     "credit": "熊代亨『健康的で清潔で、道徳的な秩序ある社会の不自由さについて』（イースト・プレス刊）",
     "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の書籍紹介用途に限る利用条件に従い無加工・書名・著者・出版社を表示。",
     "checked": "2026-12-27"
+  },
+  "isbn-9784865281385": {
+    "credit": "レベッカ・ソルニット 著／東辻賢治郎 訳『ウォークス 歩くことの精神史』（左右社刊）",
+    "publisher": "左右社",
+    "file": "9784865281385.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784865281385",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784865281385",
+    "image": "https://cover.openbd.jp/9784865281385.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・訳者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "81ba6c6c5de68cfcc30fe568d93a05386fc7e9282218efdf2d0edd2c03a3e11b",
+    "width": 200,
+    "height": 292
   }
 }

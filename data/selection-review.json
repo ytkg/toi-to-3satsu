@@ -3260,5 +3260,50 @@
     "source": "https://www.eastpress.co.jp/goods/detail/9784781618883",
     "reason": "健康的で道徳的な振る舞いが社会から評価されると、その基準が本人の自由を狭めることもあるという論考。ほめられた選択を続けるとき、自分の希望と周囲から期待される正しさがどこで重なるかを見直せる。",
     "reviewed": "2026-12-27"
+  },
+  "last-bus-view": {
+    "before": [
+      "pa-fool-train",
+      "pc-comfortable-travel",
+      "d-travelpower"
+    ],
+    "after": [
+      "isbn-9784865281385",
+      "pc-comfortable-travel",
+      "d-travelpower"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865281385",
+    "reason": "移動手段としての歩行と、都市を自分の足で味わう散歩の違いを、歩くことの文化史から考える本。終バスまでの残り時間が決まると、地図に描かれた距離とは別の、歩いて回れる範囲が浮かび上がる。都市の広さを歩く人の身体と時間から捉え直せる。",
+    "reviewed": "2026-12-27"
+  },
+  "night-shift-clock": {
+    "before": [
+      "ub-evening-drink",
+      "pd-bright-night",
+      "pd-sleepless"
+    ],
+    "after": [
+      "ub-evening-drink",
+      "isbn-9784865281385",
+      "pd-sleepless"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865281385",
+    "reason": "夜の公共空間を誰がどのように歩けるのかという問題も扱う歩行の精神史。昼と夜で町が同じ場所のまま別の経験になるのは、時計の針だけでなく、人通りや歩き方、自由に行ける場所が変わるからだと考える手がかりになる。",
+    "reviewed": "2026-12-27"
+  },
+  "rule-you-choose-not-to-use": {
+    "before": [
+      "ub-classic-puzzles",
+      "b-mathplay",
+      "pa-fool-train"
+    ],
+    "after": [
+      "ub-classic-puzzles",
+      "b-mathplay",
+      "isbn-9784865281385"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865281385",
+    "reason": "巡礼や山歩き、散歩、芸術としての歩行をたどり、歩く行為には目的地への到着とは異なる価値があることを考える本。最短経路を知っていても遠回りを選ぶとき、道中の発見や考える時間そのものが遊びの目的になっているのかもしれない。",
+    "reviewed": "2026-12-27"
   }
 }
