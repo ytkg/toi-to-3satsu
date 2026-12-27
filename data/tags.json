@@ -2270,18 +2270,10 @@
       "learning",
       "decision"
     ],
-    "isbn-9784480684554": [
-      "care",
-      "observe"
-    ],
     "isbn-9784480684479": [
       "reading",
       "language",
       "myths-and-legends"
-    ],
-    "isbn-9784480684431": [
-      "care",
-      "friendship"
     ],
     "isbn-9784480684387": [
       "decision",
@@ -2762,6 +2754,16 @@
       "travel",
       "transit-wait",
       "after-dark"
+    ],
+    "isbn-9784006023720": [
+      "care",
+      "friendship",
+      "listening"
+    ],
+    "isbn-9784326654147": [
+      "observe",
+      "listening",
+      "work-role"
     ]
   }
 }
