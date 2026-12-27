@@ -1651,10 +1651,6 @@
       "family",
       "nature"
     ],
-    "f-cat-name": [
-      "nature",
-      "observe"
-    ],
     "forest-notes": [
       "nature",
       "observe",
@@ -2250,11 +2246,6 @@
       "place",
       "myths-and-legends"
     ],
-    "isbn-9784480513557": [
-      "reading",
-      "place",
-      "myths-and-legends"
-    ],
     "isbn-9784480511942": [
       "reading",
       "place",
@@ -2774,6 +2765,16 @@
       "creativity",
       "craft",
       "teaching-and-handover"
+    ],
+    "isbn-9784806716730": [
+      "nature",
+      "care",
+      "observe"
+    ],
+    "isbn-9784801308176": [
+      "place",
+      "myths-and-legends",
+      "map-landscape"
     ]
   }
 }

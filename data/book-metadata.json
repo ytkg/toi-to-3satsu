@@ -281,12 +281,6 @@
     "published": "1951-08-28",
     "pages": 176
   },
-  "f-cat-name": {
-    "isbn": "978-4-10-101001-4",
-    "format": "新潮文庫",
-    "published": "1961-09-07",
-    "pages": 624
-  },
   "forest-notes": {
     "isbn": "978-4-480-81537-8",
     "format": "A5判",
@@ -664,12 +658,6 @@
     "format": "ちくま学芸文庫",
     "published": "2026-03-10",
     "pages": 480
-  },
-  "isbn-9784480513557": {
-    "isbn": "978-4-480-51355-7",
-    "format": "ちくま学芸文庫",
-    "published": "2026-04-09",
-    "pages": 352
   },
   "isbn-9784480513571": {
     "isbn": "978-4-480-51357-1",
@@ -1833,5 +1821,19 @@
     "published": "2026-10-05",
     "pages": 288,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784501636500"
+  },
+  "isbn-9784806716730": {
+    "isbn": "9784806716730",
+    "format": "単行本",
+    "published": "2024-11-08",
+    "pages": 296,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784806716730"
+  },
+  "isbn-9784801308176": {
+    "isbn": "9784801308176",
+    "format": "彩図社文庫",
+    "published": "2026-03-17",
+    "pages": 224,
+    "pages_source": "https://www.saiz.co.jp/saizhtml/bookisbn.php?i=978-4-8013-0817-6"
   }
 }

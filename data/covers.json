@@ -375,14 +375,6 @@
     "publisher": "新潮文庫",
     "source": "https://www.shinchosha.co.jp/book/100505/"
   },
-  "f-cat-name": {
-    "credit": "夏目漱石『吾輩は猫である』（新潮文庫刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784101010014.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/101001/101001_xl.jpg",
-    "publisher": "新潮文庫",
-    "source": "https://www.shinchosha.co.jp/book/101001/"
-  },
   "forest-notes": {
     "credit": "酒井駒子",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1531,14 +1523,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684158.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684158/"
-  },
-  "isbn-9784480513557": {
-    "credit": "後藤明『増補 南島の神話』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480513557.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480513557.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480513557/"
   },
   "isbn-9784480511942": {
     "credit": "菅原邦城『概説 北欧神話』（筑摩書房刊）",
@@ -2931,5 +2915,33 @@
     "sha256": "bdbde80ec0eefed5e662378d97ba5098789c56726c71fa33fb9c0e82af2a4c5d",
     "width": 200,
     "height": 294
+  },
+  "isbn-9784806716730": {
+    "credit": "クレア・ベサント 著／三木直子 訳『ネコ学 あなたの猫と最高のコミュニケーションをとる方法』（築地書館刊）",
+    "publisher": "築地書館",
+    "file": "9784806716730.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784806716730",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784806716730",
+    "image": "https://img.hanmoto.com/bd/img/9784806716730_600.jpg?lastupdated=2024-10-30T05%3A01%3A05%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "c87db2124348ea161e0b62e2507aa1aff3e1f998450da00a0facd4bdce390c95",
+    "width": 600,
+    "height": 887
+  },
+  "isbn-9784801308176": {
+    "credit": "火田博文『地名から読み解く日本列島』（彩図社刊）",
+    "publisher": "彩図社",
+    "file": "9784801308176.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784801308176",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784801308176",
+    "image": "https://cover.openbd.jp/9784801308176.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "6af6a0b5dd114dcc492f17a0b874316d15f660861d5b11d2bb1475431bf63c58",
+    "width": 200,
+    "height": 282
   }
 }
