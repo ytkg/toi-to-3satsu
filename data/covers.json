@@ -2800,5 +2800,19 @@
     "sha256": "2cc8abf486fd2c60027fc9185502770cf0a336779cfd51caa2e8e4525a17d5ad",
     "width": 600,
     "height": 850
+  },
+  "isbn-9784582531770": {
+    "publisher": "平凡社",
+    "file": "9784582531770.jpg",
+    "source": "https://www.heibonsha.co.jp/book/b547335.html",
+    "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+    "image": "https://www.heibonsha.co.jp/images/book/547335.jpg",
+    "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+    "sha256": "725dacb5314929b7e6c40c3a7cd945c62ad03fc5c5721f25018721a10792a608",
+    "width": 188,
+    "height": 300,
+    "credit": "星野道夫『星野道夫 約束の川』（平凡社刊）",
+    "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の書籍紹介用途に限る利用条件に従い無加工・書名・著者・出版社を表示。",
+    "checked": "2026-12-27"
   }
 }

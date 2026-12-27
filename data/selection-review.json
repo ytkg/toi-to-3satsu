@@ -3170,5 +3170,50 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784762826146",
     "reason": "自分の経験をどのように覚え、語り、自己の物語をつくるかという研究を紹介する。昔の友達を説明するとき、自分自身の思い出の中にいる相手と、現在異なる経験を積んでいる相手を区別して考える助けになる。",
     "reviewed": "2026-12-27"
+  },
+  "080": {
+    "before": [
+      "forest-notes",
+      "stargazing",
+      "house"
+    ],
+    "after": [
+      "forest-notes",
+      "stargazing",
+      "isbn-9784582531770"
+    ],
+    "source": "https://www.heibonsha.co.jp/book/b547335.html",
+    "reason": "アラスカの自然や動物、人との出会いを記した写真家の文章を読むと、人がいない時間にも生きものの気配や自然の営みがあることが見えてくる。静かだと感じた場所で自分が聴き落としていた音を考え直したくなる。",
+    "reviewed": "2026-12-27"
+  },
+  "dark-sky-and-streetlights": {
+    "before": [
+      "stargazing",
+      "uc-mountainhut",
+      "forest-notes"
+    ],
+    "after": [
+      "stargazing",
+      "uc-mountainhut",
+      "isbn-9784582531770"
+    ],
+    "source": "https://www.heibonsha.co.jp/book/b547335.html",
+    "reason": "自然の中で動物の営みや人の暮らしに目を向け続けた星野道夫の随筆集。明るい街から離れたとき、灯りが照らすものだけでなく、それまで意識しなかった周囲の存在や夜の自然にも注意を向けられる。",
+    "reviewed": "2026-12-27"
+  },
+  "mountain-halfway-around": {
+    "before": [
+      "d-mountains",
+      "uc-mountainhut",
+      "d-swallow"
+    ],
+    "after": [
+      "d-mountains",
+      "isbn-9784582531770",
+      "d-swallow"
+    ],
+    "source": "https://www.heibonsha.co.jp/book/b547335.html",
+    "reason": "探検や撮影の途中で出会う動物、人、自然のささやかな変化を丁寧に記した随筆集。山行を距離や頂上への到達だけで測らず、途中で出会った景色や生きものを思い返すことで、次に訪ねる理由が見つかる。",
+    "reviewed": "2026-12-27"
   }
 }
