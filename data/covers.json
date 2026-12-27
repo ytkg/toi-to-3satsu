@@ -2814,5 +2814,19 @@
     "credit": "星野道夫『星野道夫 約束の川』（平凡社刊）",
     "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の書籍紹介用途に限る利用条件に従い無加工・書名・著者・出版社を表示。",
     "checked": "2026-12-27"
+  },
+  "isbn-9784781618883": {
+    "publisher": "イースト・プレス",
+    "file": "9784781618883.jpg",
+    "source": "https://www.eastpress.co.jp/goods/detail/9784781618883",
+    "evidence": "https://www.eastpress.co.jp/copyrights",
+    "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781618883.jpg",
+    "rights_url": "https://www.eastpress.co.jp/copyrights",
+    "sha256": "acdc8bec1282fc9cb4aac6140b9455ea309be5656ac945a0dab99aa15060aa90",
+    "width": 342,
+    "height": 500,
+    "credit": "熊代亨『健康的で清潔で、道徳的な秩序ある社会の不自由さについて』（イースト・プレス刊）",
+    "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の書籍紹介用途に限る利用条件に従い無加工・書名・著者・出版社を表示。",
+    "checked": "2026-12-27"
   }
 }
