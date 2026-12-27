@@ -1100,14 +1100,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684660/"
   },
-  "isbn-9784480684950": {
-    "credit": "後藤一成『最新のスポーツ科学で強くなる！』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684950.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684950.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684950/"
-  },
   "isbn-9784480684417": {
     "credit": "信原幸弘『「覚える」と「わかる」 ─知の仕組みとその可能性』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1267,14 +1259,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440051.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480440051/"
-  },
-  "isbn-9784480685643": {
-    "credit": "柿原正郎『ゲームで生きていく ─ｅスポーツが変える教育とキャリア』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480685643.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685643.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480685643/"
   },
   "isbn-9784480685582": {
     "credit": "吉岡乾『言語学に消えそうなことばを守れるのか』（筑摩書房刊）",
@@ -1539,14 +1523,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480684493.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684493/"
-  },
-  "isbn-9784480513465": {
-    "credit": "ロイ・ポーター／見市雅俊 訳『啓蒙主義』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480513465.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480513465.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480513465/"
   },
   "isbn-9784480684479": {
     "credit": "小山聡子『鬼と日本人の歴史』（筑摩書房刊）",
@@ -2884,5 +2860,47 @@
     "sha256": "1b360de7f7779b568c0e5c61c3f5030e851399bfec4c46afd149da43d3c4a53f",
     "width": 600,
     "height": 860
+  },
+  "isbn-9784845918010": {
+    "credit": "ミゲル・シカール 著／松永伸司 訳『プレイ・マターズ 遊び心の哲学』（フィルムアート社刊）",
+    "publisher": "フィルムアート社",
+    "file": "9784845918010.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784845918010",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784845918010",
+    "image": "https://cover.openbd.jp/9784845918010.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "7f528d939505ee11313a153988132675def9c7fc40a2b164651087ead01d2442",
+    "width": 200,
+    "height": 289
+  },
+  "isbn-9784762833168": {
+    "credit": "Ｋ．ヘンリクセン 編／Ｊ．ハンセン 編／Ｃ．Ｈ．ラーセン 編／井上和哉 監訳／栗林千聡 監訳『スポーツにおけるマインドフルネスとアクセプタンス プレッシャー下でパフォーマンスを発揮するために』（北大路書房刊）",
+    "publisher": "北大路書房",
+    "file": "9784762833168.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784762833168",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784762833168",
+    "image": "https://cover.openbd.jp/9784762833168.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "f646657cd94267289920c9e5a5eb59004ec4f5500a3d8f2233264305b13b8930",
+    "width": 200,
+    "height": 284
+  },
+  "isbn-9784004315964": {
+    "credit": "今井むつみ『学びとは何か ─〈探究人〉になるために』（岩波書店刊）",
+    "publisher": "岩波書店",
+    "file": "9784004315964.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784004315964",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784004315964",
+    "image": "https://img.hanmoto.com/bd/img/9784004315964_600.jpg?lastupdated=2024-01-24T00%3A39%3A29%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-27",
+    "sha256": "60d317b2cff1511c5d5bc72a913913edd68efb3f5a6b47ee4750f3934d14f7b0",
+    "width": 600,
+    "height": 970
   }
 }

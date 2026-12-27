@@ -2023,10 +2023,6 @@
       "play",
       "learning"
     ],
-    "isbn-9784480684950": [
-      "learning",
-      "observe"
-    ],
     "isbn-9784480684417": [
       "learning",
       "food"
@@ -2111,10 +2107,6 @@
       "place",
       "memory",
       "neighborhood-shops"
-    ],
-    "isbn-9784480685643": [
-      "play",
-      "learning"
     ],
     "isbn-9784480685582": [
       "language",
@@ -2253,10 +2245,6 @@
       "learning",
       "decision",
       "career-choices"
-    ],
-    "isbn-9784480513465": [
-      "learning",
-      "decision"
     ],
     "isbn-9784480684479": [
       "reading",
@@ -2769,6 +2757,21 @@
       "language",
       "writing-prose",
       "language-study"
+    ],
+    "isbn-9784845918010": [
+      "play",
+      "rules-and-games",
+      "creativity"
+    ],
+    "isbn-9784762833168": [
+      "learning",
+      "failure",
+      "teaching-and-handover"
+    ],
+    "isbn-9784004315964": [
+      "learning",
+      "career-choices",
+      "decision"
     ]
   }
 }
