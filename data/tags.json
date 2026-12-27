@@ -1979,10 +1979,6 @@
       "reading",
       "letting-go"
     ],
-    "isbn-9784480513595": [
-      "reading",
-      "language"
-    ],
     "isbn-9784480685261": [
       "dialogue",
       "language",
@@ -2355,11 +2351,6 @@
     "isbn-9784480075420": [
       "work-role",
       "care"
-    ],
-    "isbn-9784022950208": [
-      "family",
-      "decision",
-      "solo-time"
     ],
     "isbn-9784865285420": [
       "reading",
@@ -2772,6 +2763,16 @@
       "learning",
       "career-choices",
       "decision"
+    ],
+    "isbn-9784622098805": [
+      "reading",
+      "reading-again",
+      "language"
+    ],
+    "isbn-9784861871139": [
+      "family",
+      "care",
+      "work-role"
     ]
   }
 }

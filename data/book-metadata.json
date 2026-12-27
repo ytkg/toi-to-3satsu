@@ -317,12 +317,6 @@
     "published": "2004-01-30",
     "pages": 160
   },
-  "isbn-9784022950208": {
-    "isbn": "9784022950208",
-    "format": "朝日新書",
-    "published": "2019-05-14",
-    "pages": 200
-  },
   "isbn-9784101058375": {
     "isbn": "978-4-10-105837-5",
     "format": "新潮文庫",
@@ -694,12 +688,6 @@
     "format": "ちくま学芸文庫",
     "published": "2026-06-10",
     "pages": 448
-  },
-  "isbn-9784480513595": {
-    "isbn": "978-4-480-51359-5",
-    "format": "ちくま学芸文庫",
-    "published": "2026-05-08",
-    "pages": 336
   },
   "isbn-9784480513779": {
     "isbn": "978-4-480-51377-9",
@@ -1828,5 +1816,19 @@
     "published": "2016-03-18",
     "pages": 256,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784004315964"
+  },
+  "isbn-9784622098805": {
+    "isbn": "9784622098805",
+    "format": "単行本",
+    "published": "2026-10-20",
+    "pages": 512,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784622098805"
+  },
+  "isbn-9784861871139": {
+    "isbn": "9784861871139",
+    "format": "単行本",
+    "published": "2016-05-17",
+    "pages": 200,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784861871139"
   }
 }

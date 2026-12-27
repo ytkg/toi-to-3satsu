@@ -1020,14 +1020,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480440891/"
   },
-  "isbn-9784480513595": {
-    "credit": "鈴木健一『古典注釈入門 ─歴史と技法』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480513595.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480513595.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480513595/"
-  },
   "isbn-9784480685261": {
     "credit": "石黒圭『読み手に届く 文章技術』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1731,15 +1723,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480075420.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480075420/"
-  },
-  "isbn-9784022950208": {
-    "credit": "山田昌弘『結婚不要社会』（朝日新聞出版刊）",
-    "publisher": "朝日新聞出版",
-    "googleBooks": {
-      "image": "https://books.google.com/books/content?id=PjHZxQEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "url": "https://books.google.com/books?id=PjHZxQEACAAJ&source=gbs_ViewAPI"
-    },
-    "evidence": "https://developers.google.com/books/docs/dynamic-links"
   },
   "isbn-9784865285420": {
     "credit": "永江朗『隠居して好きな本だけ読んでたい』（左右社刊）",
@@ -2902,5 +2885,33 @@
     "sha256": "60d317b2cff1511c5d5bc72a913913edd68efb3f5a6b47ee4750f3934d14f7b0",
     "width": 600,
     "height": 970
+  },
+  "isbn-9784622098805": {
+    "credit": "頭木弘樹『カフカの『変身』をすごくゆっくり読む』（みすず書房刊）",
+    "publisher": "みすず書房",
+    "file": "9784622098805.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784622098805",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784622098805",
+    "image": "https://img.hanmoto.com/bd/img/9784622098805_600.jpg?lastupdated=2026-10-08T17%3A16%3A21%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "0721e89f6fb5ee655846fff284ebf5f5b2998ead225760b68e1a102bebf49e05",
+    "width": 600,
+    "height": 848
+  },
+  "isbn-9784861871139": {
+    "credit": "海妻径子『ゆらぐ親密圏とフェミニズム グローバル時代のケア・労働・アイデンティティ』（コモンズ刊）",
+    "publisher": "コモンズ",
+    "file": "9784861871139.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784861871139",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784861871139",
+    "image": "https://cover.openbd.jp/9784861871139.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "876ef7f69103c023ef4671f168e42a44c6dcf10b640535951417a5f55102b592",
+    "width": 200,
+    "height": 294
   }
 }
