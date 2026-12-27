@@ -4010,5 +4010,95 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784801308176",
     "reason": "信仰、戦乱、慣習や制度など、現在の地形からだけでは説明できない地名の由来も探る。行政上の線が動いても、地名の呼び分けに残る地域の歴史や暮らし方から旧境界の手がかりを見つけたい。",
     "reviewed": "2026-12-28"
+  },
+  "many-versions-of-one-character": {
+    "before": [
+      "isbn-9784480440815",
+      "ub-how-i-write",
+      "pd-bright-night"
+    ],
+    "after": [
+      "isbn-9784774407715",
+      "ub-how-i-write",
+      "pd-bright-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "reason": "絵本の文章を作る著者が『ともだちや』や『はくちょう』など、画家との制作経験や言葉の働きを振り返る。絵に任せる部分が変わっても、台詞や人物が求めるものが残れば、読み手は同じ登場人物を見つけられるのではないか。",
+    "reviewed": "2026-12-28"
+  },
+  "sounds-before-meanings": {
+    "before": [
+      "isbn-9784480513458",
+      "isbn-9784480512680",
+      "isbn-9784480440815"
+    ],
+    "after": [
+      "isbn-9784480513458",
+      "isbn-9784480512680",
+      "isbn-9784774407715"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "reason": "詩や絵本を手がける著者が、言葉から物語と詩が生まれることや、詩で遊ぶことを語る。知らない言葉でも音の繰り返しや息を継ぐ場所が耳に残るなら、訳を読む前から作品に近づいているのかもしれない。",
+    "reviewed": "2026-12-28"
+  },
+  "stories-kids-dont-remember": {
+    "before": [
+      "ub-charm",
+      "isbn-9784480440099",
+      "isbn-9784480440815"
+    ],
+    "after": [
+      "ub-charm",
+      "isbn-9784480440099",
+      "isbn-9784774407715"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "reason": "父の童謡詩、故郷の街頭紙芝居、絵本の制作を振り返るエッセイ集。話の筋を説明できなくても、幼いころに聞いた声や言葉の調子が、のちに自分が物語を選ぶときの感覚に残っていることを考えたい。",
+    "reviewed": "2026-12-28"
+  },
+  "rent-the-fix": {
+    "before": [
+      "ue-liquid",
+      "ua-utensils",
+      "ua-do-not-pay"
+    ],
+    "after": [
+      "ue-liquid",
+      "isbn-9784844137948",
+      "ua-do-not-pay"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137948",
+    "reason": "ハサミやホチキスなど、身近な道具が機能する理由を物理の視点から解きほぐす。自分のものなら構造を調べたり手入れの方法を試したりできる一方、借りものではどこまで触れていいか迷う。所有の違いが仕組みへの関心を変えるか考えたい。",
+    "reviewed": "2026-12-28"
+  },
+  "mountain-hut-limits": {
+    "before": [
+      "uc-mountainhut",
+      "d-mountains",
+      "ua-utensils"
+    ],
+    "after": [
+      "uc-mountainhut",
+      "d-mountains",
+      "isbn-9784844137948"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137948",
+    "reason": "水を流す、荷物を運ぶ、温度を保つなど生活道具の基本的な働きを25の例から読む。山小屋の限られた設備では、その働きのうち何が欠かせないかを一つずつ考え、日常では見えにくい道具の工夫に目を向けたい。",
+    "reviewed": "2026-12-28"
+  },
+  "customer-uses-it-differently": {
+    "before": [
+      "ua-craft-object",
+      "pc-nameless-sign",
+      "ub-toyota-shopfloor"
+    ],
+    "after": [
+      "ua-craft-object",
+      "pc-nameless-sign",
+      "isbn-9784844137948"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137948",
+    "reason": "ざるを切る道具として捉える例など、物を普段の呼び名とは別の角度から見て、働く原理を説明する。作り手が付けた用途にこだわらず、利用者がどんな力や形を生かしているか観察すると、使い方の違いから新しい価値を見つけられる。",
+    "reviewed": "2026-12-28"
   }
 }

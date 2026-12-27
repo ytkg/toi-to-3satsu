@@ -545,12 +545,6 @@
     "published": "2025-12-10",
     "pages": 384
   },
-  "isbn-9784480440815": {
-    "isbn": "978-4-480-44081-5",
-    "format": "ちくま文庫",
-    "published": "2026-02-09",
-    "pages": 272
-  },
   "isbn-9784480440853": {
     "isbn": "978-4-480-44085-3",
     "format": "ちくま文庫",
@@ -1835,5 +1829,19 @@
     "published": "2026-03-17",
     "pages": 224,
     "pages_source": "https://www.saiz.co.jp/saizhtml/bookisbn.php?i=978-4-8013-0817-6"
+  },
+  "isbn-9784774407715": {
+    "isbn": "9784774407715",
+    "format": "単行本",
+    "published": "2022-09-02",
+    "pages": 256,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784774407715"
+  },
+  "isbn-9784844137948": {
+    "isbn": "9784844137948",
+    "format": "単行本",
+    "published": "2023-08-03",
+    "pages": 272,
+    "pages_source": "https://www.raichosha.co.jp/book/235"
   }
 }

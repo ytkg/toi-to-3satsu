@@ -1300,14 +1300,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480441058/"
   },
-  "isbn-9784480440815": {
-    "credit": "冨原眞弓『ムーミン谷のひみつの言葉』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480440815.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480440815.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480440815/"
-  },
   "isbn-9784480440679": {
     "credit": "草森紳一／平山周吉 編『本に狂う ─草森紳一ベスト・エッセイ』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -2943,5 +2935,33 @@
     "sha256": "6af6a0b5dd114dcc492f17a0b874316d15f660861d5b11d2bb1475431bf63c58",
     "width": 200,
     "height": 282
+  },
+  "isbn-9784774407715": {
+    "credit": "内田麟太郎『絵本のことば 詩のことば』（皓星社刊）",
+    "publisher": "皓星社",
+    "file": "9784774407715.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "image": "https://cover.openbd.jp/9784774407715.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "94feb9d8636a49e0fc672d3cd58a53dbb30b11c821927c16a57c46eb3891eff3",
+    "width": 200,
+    "height": 297
+  },
+  "isbn-9784844137948": {
+    "credit": "田中幸 著／結城千代子 著／大塚文香 絵『道具のブツリ』（雷鳥社刊）",
+    "publisher": "雷鳥社",
+    "file": "9784844137948.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784844137948",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784844137948",
+    "image": "https://cover.openbd.jp/9784844137948.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "5554059415556491d5d1b6b82900af8ca092c7b8ed815740a5c996740c7e1184",
+    "width": 200,
+    "height": 400
   }
 }

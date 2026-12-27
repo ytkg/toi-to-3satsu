@@ -2128,10 +2128,6 @@
       "place",
       "observe"
     ],
-    "isbn-9784480440815": [
-      "reading",
-      "creativity"
-    ],
     "isbn-9784480440679": [
       "reading",
       "observe"
@@ -2775,6 +2771,16 @@
       "place",
       "myths-and-legends",
       "map-landscape"
+    ],
+    "isbn-9784774407715": [
+      "language",
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784844137948": [
+      "tools",
+      "observe",
+      "craft"
     ]
   }
 }
