@@ -3052,5 +3052,47 @@
     "sha256": "dcd454ce61fbd7dd1f33dc503aeeaa9fae921dc450d61991816575b60305e8d2",
     "width": 200,
     "height": 294
+  },
+  "isbn-9784005010158": {
+    "credit": "西岡文彦『アートがわかる！ 自分を知るための美術入門』（岩波書店刊）",
+    "publisher": "岩波書店",
+    "file": "9784005010158.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010158",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784005010158",
+    "image": "https://img.hanmoto.com/bd/img/9784005010158_600.jpg?lastupdated=2026-08-08T11%3A11%3A40%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "3cadf26a5876075859526788ec9d43884cc57a89a14e3acdf8b44667367477b1",
+    "width": 600,
+    "height": 938
+  },
+  "isbn-9784101056418": {
+    "credit": "岸本佐知子『死ぬまでに行きたい海』（新潮文庫刊）",
+    "publisher": "新潮社",
+    "file": "9784101056418.jpg",
+    "source": "https://www.shinchosha.co.jp/book/105641/",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105641/105641_xl.jpg",
+    "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+    "conditions": "公式書影無加工、書名・著者・新潮文庫刊の出典を表示する書籍紹介。",
+    "checked": "2026-12-28",
+    "sha256": "966748fc59ab631ab97ee7a146419de17ca7b13ad4fcf4075e44bdec714719cc",
+    "width": 422,
+    "height": 600
+  },
+  "isbn-9784251045003": {
+    "credit": "中川洋典『うちの食卓』（あかね書房刊）",
+    "publisher": "あかね書房",
+    "file": "9784251045003.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "image": "https://img.hanmoto.com/bd/img/9784251045003_600.jpg?lastupdated=2026-10-10T11%3A12%3A55%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "d367a4a8a1ec844d251495c0ea1aed43398fe00bb2498280a51ba81c2fe19fca",
+    "width": 600,
+    "height": 808
   }
 }

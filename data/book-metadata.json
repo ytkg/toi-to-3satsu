@@ -1853,5 +1853,26 @@
     "published": "2025-06-26",
     "pages": 360,
     "pages_source": "https://www.filmart.co.jp/books/978-4-8459-2145-4/"
+  },
+  "isbn-9784005010158": {
+    "isbn": "9784005010158",
+    "format": "岩波ジュニア新書",
+    "published": "2026-08-24",
+    "pages": 194,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784005010158"
+  },
+  "isbn-9784101056418": {
+    "isbn": "9784101056418",
+    "format": "新潮文庫",
+    "published": "2025-01-29",
+    "pages": 224,
+    "pages_source": "https://www.shinchosha.co.jp/book/105641/"
+  },
+  "isbn-9784251045003": {
+    "isbn": "9784251045003",
+    "format": "単行本",
+    "published": "2026-10-27",
+    "pages": 159,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784251045003"
   }
 }

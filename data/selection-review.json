@@ -113,5 +113,237 @@
     ],
     "reason": "靴下繕いを出発点に修復とケアを考える寄稿を収めた『エトセトラ』、文字が消えた看板を観察する楠見清の美術評論、使われる器や布の美を読む柳宗悦の論考を組み合わせる。修理跡と使ってきた時間・見る側の価値判断を、手仕事・街の観察・民藝でそれぞれ考えられる。『七人の女性伝統工芸士』は手わざの伝承への比重が大きく、跡そのものを読む現在の組み合わせを維持。",
     "reviewed": "2026-12-28"
+  },
+  "move-in-museum": {
+    "before": [
+      "museum",
+      "isbn-9784907542320",
+      "ub-unusual-paintings"
+    ],
+    "after": [
+      "isbn-9784005010158",
+      "isbn-9784907542320",
+      "ub-unusual-paintings"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010158",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784005010158",
+      "https://www.hanmoto.com/bd/isbn/9784907542320",
+      "https://www.shinchosha.co.jp/book/355582/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480076977/",
+      "https://www.hanmoto.com/bd/isbn/9784867660706"
+    ],
+    "reason": "旧・美術館案内の一般論より、西岡の本は近くに寄って見るという鑑賞法を明示する。細部を探すロクリン社の絵本と、珍しい日本洋画を紹介する本は、異なる作品・見方の手がかりとして残す。",
+    "reviewed": "2026-12-28"
+  },
+  "picture-before-caption": {
+    "before": [
+      "museum",
+      "ub-unusual-paintings",
+      "isbn-9784907542320"
+    ],
+    "after": [
+      "isbn-9784005010158",
+      "ub-unusual-paintings",
+      "isbn-9784907542320"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010158",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784005010158",
+      "https://www.shinchosha.co.jp/book/355582/",
+      "https://www.hanmoto.com/bd/isbn/9784907542320"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480076977/",
+      "https://www.hanmoto.com/bd/isbn/9784867660706"
+    ],
+    "reason": "西岡の「画家の名前を見ない」などの鑑賞法は、説明の前に自分で見る問いに直接合う。「お静かに！」の文化史は鑑賞時の沈黙と対話を扱う点で面白いが、ここでは作者名・鑑賞の順序を扱う西岡を優先。日本洋画の再発見と歴史・物語を知る本は、解説から得られる発見を考えるため残す。",
+    "reviewed": "2026-12-28"
+  },
+  "041": {
+    "before": [
+      "someday",
+      "isbn-9784594095451",
+      "d-travelpower"
+    ],
+    "after": [
+      "someday",
+      "isbn-9784594095451",
+      "isbn-9784101056418"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105641/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440969/",
+      "https://www.hanmoto.com/bd/isbn/9784594095451",
+      "https://www.shinchosha.co.jp/book/105641/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/123518/"
+    ],
+    "reason": "旅の成り立ちを語る沢木耕太郎より、まだ行かなかった場所へ実際に出かける岸本の随筆が、想像と現地の差を読む問いに具体的。予定を温めておくヨシタケの絵と言葉、実際の一人旅の計画を扱う本との三方向を維持。",
+    "reviewed": "2026-12-28"
+  },
+  "town-from-window": {
+    "before": [
+      "pa-fool-train",
+      "isbn-9784787726070",
+      "e-map"
+    ],
+    "after": [
+      "pa-fool-train",
+      "isbn-9784787726070",
+      "isbn-9784101056418"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105641/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/135633/",
+      "https://www.hanmoto.com/bd/isbn/9784787726070",
+      "https://www.shinchosha.co.jp/book/105641/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075178/"
+    ],
+    "reason": "東京の地形・発展史は対象地域が限定される。岸本の旅では、まだ行ったことのない場所と訪問後の経験の違いを直接考えられる。列車に乗ること自体の楽しみを描く内田百閒、島根の村の暮らしを記した記録を残し、通過・訪問・生活の違いを読む。",
+    "reviewed": "2026-12-28"
+  },
+  "036": {
+    "before": [
+      "excursion",
+      "isbn-9784863114616",
+      "museum"
+    ],
+    "after": [
+      "excursion",
+      "isbn-9784863114616",
+      "isbn-9784101056418"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105641/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480026842/",
+      "https://www.hanmoto.com/bd/isbn/9784863114616",
+      "https://www.shinchosha.co.jp/book/105641/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480076977/"
+    ],
+    "reason": "旧選書は美術館の鑑賞方法を街歩きへ比喩的に読み替えていた。岸本の随筆は実際の場所と記憶の関係を扱い、問いへ直接つながる。『遊覧日記』の街の観察、『駅から徒歩138億年』の長い徒歩旅行と比較しながら、思い出が場に結びつく角度を追加する。",
+    "reviewed": "2026-12-28"
+  },
+  "010": {
+    "before": [
+      "a-eat-together",
+      "isbn-9784594099848",
+      "ua-delicious-life"
+    ],
+    "after": [
+      "isbn-9784251045003",
+      "isbn-9784594099848",
+      "ua-delicious-life"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784251045003",
+      "https://www.hanmoto.com/bd/isbn/9784594099848",
+      "https://www.shinchosha.co.jp/book/131651/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/131134/"
+    ],
+    "reason": "旧『もういちど、あなたと食べたい』は先のレビューで直販新品が未確認だった。中川の児童文学は、自分以外の人に作る食事を家族や将来と結び付けて描く。孤独のグルメをめぐる随筆の一人の食事、平松洋子の食生活の文化と対照になる。",
+    "reviewed": "2026-12-28"
+  },
+  "012": {
+    "before": [
+      "c-own-work",
+      "isbn-9784865285420",
+      "isbn-9784480440419"
+    ],
+    "after": [
+      "isbn-9784251045003",
+      "isbn-9784865285420",
+      "isbn-9784480440419"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784251045003",
+      "https://www.hanmoto.com/bd/isbn/9784865285420",
+      "https://www.chikumashobo.co.jp/product/9784480440419/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480425577/"
+    ],
+    "reason": "旧『自分の仕事をつくる』は仕事の価値・あり方を広く扱うが、中川の物語は家の料理を担う子どもと好きな分野で将来を考える友だちを描き、趣味・役割・仕事を選ぶ問いに具体性がある。趣味を楽しむ隠居の随筆、好きなことを生き方にする鴨居羊子も残す。",
+    "reviewed": "2026-12-28"
+  },
+  "whose-housework-standard": {
+    "before": [
+      "isbn-9784787235022",
+      "c-carers",
+      "pa-housework"
+    ],
+    "after": [
+      "isbn-9784787235022",
+      "c-carers",
+      "isbn-9784251045003"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784787235022",
+      "https://www.chikumashobo.co.jp/product/9784480684240/",
+      "https://www.hanmoto.com/bd/isbn/9784251045003"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/313872/"
+    ],
+    "reason": "既存の家事の随筆よりも、子どもが夕食を担う具体的な物語を加える。家族のケアを国際比較する研究、ヤングケアラーの解説と並べると、家事の到達基準を誰が決め、その作業を誰が継続しているかという問いを個人と制度の両面から読める。",
+    "reviewed": "2026-12-28"
+  },
+  "real-work-over-small-help": {
+    "before": [
+      "isbn-9784480439949",
+      "isbn-9784480075970",
+      "isbn-9784480075420"
+    ],
+    "after": [
+      "isbn-9784480439949",
+      "isbn-9784251045003",
+      "isbn-9784480075420"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784251045003",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480439949/",
+      "https://www.hanmoto.com/bd/isbn/9784251045003",
+      "https://www.chikumashobo.co.jp/product/9784480075420/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075970/"
+    ],
+    "reason": "江戸時代の職業史を現代の家事・見えない役割へ比喩的に結びつける旧選書より、子どもが夕食を担当する中川の物語が今回の問いに直接つながる。見えなくされる人の語り、職場の負担についての産業医の解説を残し、家庭と職場の視点を組み合わせる。",
+    "reviewed": "2026-12-28"
+  },
+  "first-picture-in-the-museum": {
+    "before": [
+      "museum",
+      "isbn-9784907542320",
+      "isbn-9784005010196"
+    ],
+    "after": [
+      "museum",
+      "isbn-9784907542320",
+      "isbn-9784005010196"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480076977/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480076977/",
+      "https://www.hanmoto.com/bd/isbn/9784907542320",
+      "https://www.hanmoto.com/bd/isbn/9784005010196"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784005010158"
+    ],
+    "reason": "西岡文彦の『アートがわかる！』は好きな順に見ることを扱い具体性があるため鑑賞距離・解説前の二問に採用した。一方この問いは、初めて美術館の中を選び歩く学芸員の案内、絵の中の小さなものを探す絵本、ターナーの色や光を読み解く美術史の違いを残す方が、一枚に目が止まる理由を考える三つの角度になると判断した。",
+    "reviewed": "2026-12-28"
   }
 }
