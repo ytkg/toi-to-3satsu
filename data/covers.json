@@ -471,14 +471,6 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/313872/"
   },
-  "pa-jam": {
-    "credit": "平松洋子『夜中にジャムを煮る』（新潮文庫刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784101316550.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131655/131655_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/131655/"
-  },
   "pa-localtaste": {
     "credit": "平松洋子『日本のすごい味―土地の記憶を食べる―』（新潮社刊）",
     "evidence": "https://www.shinchosha.co.jp/help/ask.html",
@@ -642,7 +634,8 @@
   "today": {
     "file": "9784903908946.jpg",
     "publisher": "ミシマ社",
-    "source": "https://www.hanmoto.com/bd/isbn/978-4-903908-94-6"
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-903908-94-6",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784903908946"
   },
   "train": {
     "credit": "岸政彦／編集",
@@ -3039,5 +3032,19 @@
     "sha256": "92cc55b13882aec85d56f19efc3b5d1f6c368c901a90465b519b2391e7d2433a",
     "width": 200,
     "height": 288
+  },
+  "isbn-9784909394941": {
+    "credit": "土井善晴『味つけはせんでええんです』（ミシマ社刊）",
+    "publisher": "ミシマ社",
+    "file": "9784909394941.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909394941",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784909394941",
+    "image": "https://cover.openbd.jp/9784909394941.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "91d671cf08ce67afb5eee5fe5e83cd619b617c96311c7d208c830edbdaff3486",
+    "width": 200,
+    "height": 280
   }
 }

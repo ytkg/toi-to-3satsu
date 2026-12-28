@@ -797,12 +797,6 @@
     "published": "2012-12-21",
     "pages": 128
   },
-  "pa-jam": {
-    "isbn": "978-4-10-131655-0",
-    "format": "新潮文庫",
-    "published": "2011-11-29",
-    "pages": 288
-  },
   "pa-localtaste": {
     "isbn": "978-4-10-306474-9",
     "format": "A5判",
@@ -1851,5 +1845,12 @@
     "published": "2026-02-20",
     "pages": 256,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784762833144"
+  },
+  "isbn-9784909394941": {
+    "isbn": "9784909394941",
+    "format": "単行本",
+    "published": "2023-10-20",
+    "pages": 208,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784909394941"
   }
 }

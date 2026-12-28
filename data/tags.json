@@ -1885,11 +1885,6 @@
       "place",
       "food-memories"
     ],
-    "pa-jam": [
-      "food",
-      "kitchen-improv",
-      "after-dark"
-    ],
     "pc-strange-placenames": [
       "map-landscape",
       "place",
@@ -2792,6 +2787,10 @@
       "learning",
       "teaching-and-handover",
       "failure"
+    ],
+    "isbn-9784909394941": [
+      "food",
+      "kitchen-improv"
     ]
   }
 }
