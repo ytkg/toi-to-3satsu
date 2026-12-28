@@ -782,5 +782,189 @@
     ],
     "reason": "モモの時間を奪う物語とも比較したが、眠れない夜の経験、報酬を期待する仕組み、労働と休息の歴史は、寝る前の連絡を切ることと心の緊張を解くことの違いに直接つながる。",
     "reviewed": "2026-12-29"
+  },
+  "100": {
+    "before": [
+      "chat",
+      "isbn-9784910024004",
+      "ud-reflection"
+    ],
+    "after": [
+      "isbn-9784000245395",
+      "isbn-9784910024004",
+      "ud-reflection"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245395",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784000245395",
+      "https://www.hanmoto.com/bd/isbn/9784910024004",
+      "https://www.chikumashobo.co.jp/product/9784480077172/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075093/"
+    ],
+    "reason": "聞く技術は話を受け取る側を考える本だが、意見が変化すること自体には河野の対話と思考の哲学が直接的。哲学対話の実践手引きと自省の随筆を残し、理論・実践・自己への問いを分ける。",
+    "reviewed": "2026-12-29"
+  },
+  "029": {
+    "before": [
+      "c-listen",
+      "isbn-9784101058375",
+      "isbn-9784326299430"
+    ],
+    "after": [
+      "isbn-9784000245395",
+      "isbn-9784101058375",
+      "isbn-9784326299430"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245395",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784000245395",
+      "https://www.shinchosha.co.jp/book/105837/",
+      "https://www.hanmoto.com/bd/isbn/9784326299430"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480096685/"
+    ],
+    "reason": "鷲田の傾聴の哲学も有効だが、この問いは必ずしも苦しみを聴く場面ではない。会話の途中で考えることと話し続けることを区別する河野が直接的。酒の席の随筆と結論を急がない集まりの研究を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "014": {
+    "before": [
+      "isbn-9784910024004",
+      "c-listen",
+      "isbn-9784480440778"
+    ],
+    "after": [
+      "isbn-9784910024004",
+      "c-listen",
+      "isbn-9784759221770"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784759221770",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784910024004",
+      "https://www.chikumashobo.co.jp/product/9784480096685/",
+      "https://www.hanmoto.com/bd/isbn/9784759221770"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440778/"
+    ],
+    "reason": "黒柳の対談術は一対一の聞き方の参考になるが、複数人の中で発言の難しさが生じる問いでは、教室で声を聴く実践の方がより近い。哲学カフェの進行方法と沈黙を待つ聴くことの力を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "make-space-before-answer": {
+    "before": [
+      "isbn-9784480685001",
+      "isbn-9784006023720",
+      "isbn-9784480513496"
+    ],
+    "after": [
+      "isbn-9784480685001",
+      "isbn-9784006023720",
+      "isbn-9784759221770"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784759221770",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480685001/",
+      "https://www.hanmoto.com/bd/isbn/9784006023720",
+      "https://www.hanmoto.com/bd/isbn/9784759221770"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480513496/"
+    ],
+    "reason": "ウィトゲンシュタインの言語哲学も背景にはなるが、聞き返す言葉を実際に選ぶ視点は山中の問いかけの工夫がより直接的。やさしい日本語、聞く側と聞かれる側の関係の二冊を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "asking-better-question-at-site": {
+    "before": [
+      "isbn-9784480440778",
+      "isbn-9784326654147",
+      "isbn-9784480684974"
+    ],
+    "after": [
+      "isbn-9784480440778",
+      "isbn-9784326654147",
+      "isbn-9784480684974"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440778/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440778/",
+      "https://www.hanmoto.com/bd/isbn/9784326654147",
+      "https://www.chikumashobo.co.jp/product/9784480684974/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784759221770"
+    ],
+    "reason": "山中の問いかけの事例も候補だが、現場を初めて知る人には、黒柳の予期せぬ応答を拾う対談、個人経験から社会を読む生活史、問い手自身の前提を点検するフィールドワークの三方向が適切。",
+    "reviewed": "2026-12-29"
+  },
+  "words-after-hurt": {
+    "before": [
+      "isbn-9784480441126",
+      "isbn-9784910693019",
+      "isbn-9784480440327"
+    ],
+    "after": [
+      "isbn-9784480441126",
+      "isbn-9784910693019",
+      "isbn-9784480440327"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480441126/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480441126/",
+      "https://www.hanmoto.com/bd/isbn/9784910693019",
+      "https://www.chikumashobo.co.jp/product/9784480440327/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784759221770"
+    ],
+    "reason": "山中の尊厳を守る対話は参考になるが、既存の短篇による親密さの複雑さ、経験を聴き合うレゾナント・コミュニケーション、傷を包帯で見えるようにする物語の方が、謝罪と傷の理解を区別する問いに直接的。",
+    "reviewed": "2026-12-29"
+  },
+  "025": {
+    "before": [
+      "isbn-9784480441126",
+      "isbn-9784842918815",
+      "body"
+    ],
+    "after": [
+      "isbn-9784480441126",
+      "isbn-9784842918815",
+      "body"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480441126/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480441126/",
+      "https://www.hanmoto.com/bd/isbn/9784842918815",
+      "https://www.shinchosha.co.jp/book/352681/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784000245395"
+    ],
+    "reason": "河野の対話と思考は一般的な対話には有効だが、言葉にすると関係が変わる親密さの具体的な問いには、田辺聖子の恋の短篇、自己評価と他者の印象を扱う社会心理学、学校と家庭で異なる世界を生きる息子と母の随筆を残した。",
+    "reviewed": "2026-12-29"
+  },
+  "043": {
+    "before": [
+      "friend",
+      "isbn-9784842918815",
+      "b-not-angry"
+    ],
+    "after": [
+      "friend",
+      "isbn-9784842918815",
+      "b-not-angry"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480687807/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480687807/",
+      "https://www.hanmoto.com/bd/isbn/9784842918815",
+      "https://www.chikumashobo.co.jp/product/9784480440785/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784000245395"
+    ],
+    "reason": "河野の対話哲学も候補だが、呼び名が示す相手との距離・社会心理的な他者理解・口にした言葉と態度のずれをそれぞれ読む既存三冊のほうが問いに沿う。",
+    "reviewed": "2026-12-29"
   }
 }

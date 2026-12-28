@@ -3150,5 +3150,33 @@
     "sha256": "c05d45d23cf8cf8d00d871f263251b0079a87ab399822b54e109b954e215c146",
     "width": 600,
     "height": 872
+  },
+  "isbn-9784000245395": {
+    "credit": "河野哲也 著『人は語り続けるとき、考えていない 対話と思考の哲学』（岩波書店刊）",
+    "publisher": "岩波書店",
+    "file": "9784000245395.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245395",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784000245395",
+    "image": "https://img.hanmoto.com/bd/img/9784000245395_600.jpg?lastupdated=2026-03-14T11%3A11%3A12%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。公式原画像を加工せず、書名・著者・出版社を明記して本紹介に使用。",
+    "checked": "2026-12-29",
+    "sha256": "fd4ad43fec7704316799762bf7634d474940600f522dbdd54fe987877eb9ad40",
+    "width": 200,
+    "height": 290
+  },
+  "isbn-9784759221770": {
+    "credit": "山中信幸 著『対話が開く人権教育 子どもの尊厳を守る教室のつくりかた』（解放出版社刊）",
+    "publisher": "解放出版社",
+    "file": "9784759221770.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784759221770",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784759221770",
+    "image": "https://cover.openbd.jp/9784759221770.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。公式原画像を加工せず、書名・著者・出版社を明記して本紹介に使用。",
+    "checked": "2026-12-29",
+    "sha256": "74f94543659241ee02966475306c6b9ec290a6ba126bc26d1c8ab0d873c8ecaf",
+    "width": 200,
+    "height": 289
   }
 }
