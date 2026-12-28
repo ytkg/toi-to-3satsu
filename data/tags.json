@@ -1786,11 +1786,6 @@
       "memory",
       "photo-memory"
     ],
-    "ua-rice": [
-      "food",
-      "habit",
-      "kitchen-improv"
-    ],
     "uc-shops": [
       "place",
       "work-role",
@@ -1935,11 +1930,6 @@
     "pb50-errors-new": [
       "failure"
     ],
-    "pb50-permanent-collection": [
-      "observe",
-      "creativity",
-      "museum-looking"
-    ],
     "pb50-many-reading": [
       "reading"
     ],
@@ -2007,10 +1997,6 @@
     "isbn-9784480684660": [
       "play",
       "learning"
-    ],
-    "isbn-9784480684417": [
-      "learning",
-      "food"
     ],
     "isbn-9784480684318": [
       "learning",
@@ -2790,6 +2776,21 @@
       "seasons",
       "food",
       "kitchen-improv"
+    ],
+    "isbn-9784594102876": [
+      "food",
+      "kitchen-improv",
+      "teaching-and-handover"
+    ],
+    "isbn-9784910686066": [
+      "food",
+      "kitchen-improv",
+      "housework-rhythm"
+    ],
+    "isbn-9784005010196": [
+      "observe",
+      "creativity",
+      "museum-looking"
     ]
   }
 }

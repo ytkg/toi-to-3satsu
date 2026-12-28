@@ -535,14 +535,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480688071/"
   },
-  "pb50-permanent-collection": {
-    "credit": "原田マハ『常設展示室―Permanent Collection―』（新潮文庫刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784101259642.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125964/125964_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/125964/"
-  },
   "pc-comfortable-travel": {
     "credit": "松浦弥太郎『居ごこちのよい旅』（筑摩書房）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -723,14 +715,6 @@
     "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610259/610259_xl.jpg",
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/610259/"
-  },
-  "ua-rice": {
-    "credit": "土井善晴『一汁一菜でよいという提案』（新潮文庫刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784101033815.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/103381/103381_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/103381/"
   },
   "ua-utensils": {
     "credit": "平松洋子『決定版　一生ものの台所道具』（新潮社刊）",
@@ -1059,14 +1043,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684660.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684660/"
-  },
-  "isbn-9784480684417": {
-    "credit": "信原幸弘『「覚える」と「わかる」 ─知の仕組みとその可能性』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684417.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684417.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684417/"
   },
   "isbn-9784480684318": {
     "credit": "鈴木宏昭『私たちはどう学んでいるのか ─創発から見る認知の変化』（筑摩書房刊）",
@@ -2981,5 +2957,47 @@
     "sha256": "373322889b33b1af8428b7cb46f9125df37f0275419bc1f0159658e833dc27e6",
     "width": 600,
     "height": 847
+  },
+  "isbn-9784594102876": {
+    "credit": "池田暁子『料理上手の頭ん中のぞいてみました！』（扶桑社刊）",
+    "publisher": "扶桑社",
+    "file": "9784594102876.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784594102876",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784594102876",
+    "image": "https://img.hanmoto.com/bd/img/9784594102876_600.jpg?lastupdated=2026-04-14T17%3A16%3A58%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "3691df92ce8e62e6288301ee5b94a7ec58b1d63f8dc7f1295751f3d66a9b105b",
+    "width": 600,
+    "height": 852
+  },
+  "isbn-9784910686066": {
+    "credit": "サカイ優佳子／田平恵美（DRY and PEACE）『キッチンからはじめるSDGs』（実生社刊）",
+    "publisher": "実生社",
+    "file": "9784910686066.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910686066",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910686066",
+    "image": "https://cover.openbd.jp/9784910686066.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "9df4c730943916db82a64eda4cd7f1eec37238168b794fe2360d3f7afa6db283",
+    "width": 200,
+    "height": 304
+  },
+  "isbn-9784005010196": {
+    "credit": "富岡進一『この不確かな世界をどう見るか ターナーの描いた「風景」』（岩波書店刊）",
+    "publisher": "岩波書店",
+    "file": "9784005010196.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010196",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784005010196",
+    "image": "https://img.hanmoto.com/bd/img/9784005010196_600.jpg?lastupdated=2026-10-10T11%3A13%3A40%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "10f49e695d301e60e65ed65616196757f0f7872e57988f43b855c191690e6d16",
+    "width": 600,
+    "height": 938
   }
 }

@@ -27,6 +27,8 @@
   <url><loc>https://toi.3satsu.com/authors/4be549af20/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/cfa6fe621f/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/09b5fffd7d/</loc></url>
+  <url><loc>https://toi.3satsu.com/authors/216f47d661/</loc></url>
+  <url><loc>https://toi.3satsu.com/authors/0883e72209/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/bf2d42b5b2/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/8695d19784/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/5dd166a5fb/</loc></url>
@@ -38,7 +40,7 @@
   <url><loc>https://toi.3satsu.com/authors/d30ef56578/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/c90c7acc5f/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/f5d1556a5c/</loc></url>
-  <url><loc>https://toi.3satsu.com/authors/58af429463/</loc></url>
+  <url><loc>https://toi.3satsu.com/authors/ff8c4b3750/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/03346bf9a0/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/d4f842ae55/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/2743b848fe/</loc></url>
@@ -322,7 +324,7 @@
   <url><loc>https://toi.3satsu.com/authors/f6f4cc8ffc/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/5ffb3fb14d/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/855a813e18/</loc></url>
-  <url><loc>https://toi.3satsu.com/authors/98e5469451/</loc></url>
+  <url><loc>https://toi.3satsu.com/authors/093aca9f5e/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/b5277618a4/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/2f5b98df23/</loc></url>
   <url><loc>https://toi.3satsu.com/authors/b6f4932f05/</loc></url>
@@ -719,6 +721,7 @@
   <url><loc>https://toi.3satsu.com/books/isbn-9784004315964/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784004317951/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784005010110/</loc></url>
+  <url><loc>https://toi.3satsu.com/books/isbn-9784005010196/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784006023720/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784101058375/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784101267715/</loc></url>
@@ -793,7 +796,6 @@
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684288/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684318/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684387/</loc></url>
-  <url><loc>https://toi.3satsu.com/books/isbn-9784480684417/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684448/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684493/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784480684561/</loc></url>
@@ -818,6 +820,7 @@
   <url><loc>https://toi.3satsu.com/books/isbn-9784582531770/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784594095451/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784594099848/</loc></url>
+  <url><loc>https://toi.3satsu.com/books/isbn-9784594102876/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784622088387/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784622096955/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784622098805/</loc></url>
@@ -885,6 +888,7 @@
   <url><loc>https://toi.3satsu.com/books/isbn-9784910108285/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784910413198/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784910512266/</loc></url>
+  <url><loc>https://toi.3satsu.com/books/isbn-9784910686066/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784910693019/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784910947037/</loc></url>
   <url><loc>https://toi.3satsu.com/books/isbn-9784911191019/</loc></url>
@@ -908,7 +912,6 @@
   <url><loc>https://toi.3satsu.com/books/pb50-errors-new/</loc></url>
   <url><loc>https://toi.3satsu.com/books/pb50-factory/</loc></url>
   <url><loc>https://toi.3satsu.com/books/pb50-many-reading/</loc></url>
-  <url><loc>https://toi.3satsu.com/books/pb50-permanent-collection/</loc></url>
   <url><loc>https://toi.3satsu.com/books/pc-comfortable-travel/</loc></url>
   <url><loc>https://toi.3satsu.com/books/pc-galaxytrain/</loc></url>
   <url><loc>https://toi.3satsu.com/books/pc-nameless-sign/</loc></url>
@@ -932,7 +935,6 @@
   <url><loc>https://toi.3satsu.com/books/ua-happy-price/</loc></url>
   <url><loc>https://toi.3satsu.com/books/ua-money-traps/</loc></url>
   <url><loc>https://toi.3satsu.com/books/ua-mukoda-tokyo/</loc></url>
-  <url><loc>https://toi.3satsu.com/books/ua-rice/</loc></url>
   <url><loc>https://toi.3satsu.com/books/ua-utensils/</loc></url>
   <url><loc>https://toi.3satsu.com/books/ua-wallet/</loc></url>
   <url><loc>https://toi.3satsu.com/books/ub-charm/</loc></url>

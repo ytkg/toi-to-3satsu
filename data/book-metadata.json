@@ -719,12 +719,6 @@
     "published": "2022-10-06",
     "pages": 256
   },
-  "isbn-9784480684417": {
-    "isbn": "978-4-480-68441-7",
-    "format": "ちくまプリマー新書",
-    "published": "2022-12-06",
-    "pages": 192
-  },
   "isbn-9784480684448": {
     "isbn": "978-4-480-68444-8",
     "format": "ちくまプリマー新書",
@@ -899,12 +893,6 @@
     "published": "2009-04-06",
     "pages": 208
   },
-  "pb50-permanent-collection": {
-    "isbn": "978-4-10-125964-2",
-    "format": "新潮文庫",
-    "published": "2021-10-28",
-    "pages": 240
-  },
   "pc-comfortable-travel": {
     "isbn": "978-4-480-43345-9",
     "format": "ちくま文庫",
@@ -1042,12 +1030,6 @@
     "format": "新潮新書",
     "published": "2008-04-16",
     "pages": 208
-  },
-  "ua-rice": {
-    "isbn": "978-4-10-103381-5",
-    "format": "新潮文庫",
-    "published": "2021-10-28",
-    "pages": 240
   },
   "ua-utensils": {
     "isbn": "978-4-10-602197-8",
@@ -1846,5 +1828,26 @@
     "published": "2024-01-25",
     "pages": 144,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784766002386"
+  },
+  "isbn-9784594102876": {
+    "isbn": "9784594102876",
+    "format": "単行本",
+    "published": "2026-05-27",
+    "pages": 128,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784594102876"
+  },
+  "isbn-9784910686066": {
+    "isbn": "9784910686066",
+    "format": "単行本",
+    "published": "2023-04-19",
+    "pages": 144,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784910686066"
+  },
+  "isbn-9784005010196": {
+    "isbn": "9784005010196",
+    "format": "岩波ジュニア新書",
+    "published": "2026-10-22",
+    "pages": 222,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784005010196"
   }
 }
