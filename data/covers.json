@@ -1052,14 +1052,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684318/"
   },
-  "isbn-9784103354116": {
-    "credit": "江弘毅『有次と庖丁』（新潮社刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
-    "file": "9784103354116.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/335411/335411_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/335411/"
-  },
   "isbn-9784480512529": {
     "credit": "ジョージ・スタイナー／高田康成 訳『師弟のまじわり』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1075,14 +1067,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480513397.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480513397/"
-  },
-  "isbn-9784480441089": {
-    "credit": "荒内佑『小鳥たちの計画』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480441089.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441089.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480441089/"
   },
   "isbn-9784480077394": {
     "credit": "葛西リサ『単身高齢者のリアル ─老後ひとりの住宅問題』（筑摩書房刊）",
@@ -1579,14 +1563,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075758.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480075758/"
-  },
-  "isbn-9784480075666": {
-    "credit": "キャサリン・Ａ・クラフト／里中哲彦 編訳『そのまま仕事で使える英語表現１８９』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480075666.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075666.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480075666/"
   },
   "isbn-9784480075628": {
     "credit": "永井隆『日本のビールは世界一うまい！ ─酒場で語れる麦酒の話』（筑摩書房刊）",
@@ -2999,5 +2975,47 @@
     "sha256": "10f49e695d301e60e65ed65616196757f0f7872e57988f43b855c191690e6d16",
     "width": 600,
     "height": 938
+  },
+  "isbn-9784540212314": {
+    "credit": "農文協 編『昔の道具で郷土ごはん』（農山漁村文化協会刊）",
+    "publisher": "農山漁村文化協会",
+    "file": "9784540212314.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540212314",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784540212314",
+    "image": "https://img.hanmoto.com/bd/img/9784540212314_600.jpg?lastupdated=2024-06-01T05%3A01%3A05%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "9dba84242067661e7a0f83e06bbe1f727f64146ce15812ed384e751cc47af11c",
+    "width": 600,
+    "height": 771
+  },
+  "isbn-9784534058553": {
+    "credit": "大橋高広『リーダーシップがなくてもできる「職場の問題」30の解決法 ─上司と部下の信頼関係を築く「聞き出し、共有して、改善する」3ステップ』（日本実業出版社刊）",
+    "publisher": "日本実業出版社",
+    "file": "9784534058553.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784534058553",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784534058553",
+    "image": "https://img.hanmoto.com/bd/img/9784534058553_600.jpg?lastupdated=2024-06-25T10%3A08%3A54%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "09d77a58c87d70f4f529c7d639874324c8db3bd851f973b5807bc445f86d6312",
+    "width": 600,
+    "height": 867
+  },
+  "isbn-9784911326008": {
+    "credit": "セサミスペース M『Hong Kong旅歩き』（Right, there is nothing.刊）",
+    "publisher": "Right, there is nothing.",
+    "file": "9784911326008.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911326008",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784911326008",
+    "image": "https://cover.openbd.jp/9784911326008.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "dc0f6391246afdeb5a36ac52c2d825a6f2d74dafd874e2d4e9963642ec10b45c",
+    "width": 200,
+    "height": 304
   }
 }

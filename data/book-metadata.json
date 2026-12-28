@@ -317,12 +317,6 @@
     "published": "2015-06-26",
     "pages": 368
   },
-  "isbn-9784103354116": {
-    "isbn": "978-4-10-335411-6",
-    "format": "四六判",
-    "published": "2014-03-18",
-    "pages": 208
-  },
   "isbn-9784480075420": {
     "isbn": "978-4-480-07542-0",
     "format": "ちくま新書",
@@ -358,12 +352,6 @@
     "format": "ちくま新書",
     "published": "2023-10-04",
     "pages": 368
-  },
-  "isbn-9784480075666": {
-    "isbn": "978-4-480-07566-6",
-    "format": "ちくま新書",
-    "published": "2023-07-04",
-    "pages": 240
   },
   "isbn-9784480075734": {
     "isbn": "978-4-480-07573-4",
@@ -574,12 +562,6 @@
     "format": "ちくま文庫",
     "published": "2026-06-10",
     "pages": 288
-  },
-  "isbn-9784480441089": {
-    "isbn": "978-4-480-44108-9",
-    "format": "ちくま文庫",
-    "published": "2026-07-09",
-    "pages": 240
   },
   "isbn-9784480441126": {
     "isbn": "978-4-480-44112-6",
@@ -1849,5 +1831,26 @@
     "published": "2026-10-22",
     "pages": 222,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784005010196"
+  },
+  "isbn-9784540212314": {
+    "isbn": "9784540212314",
+    "format": "大型本",
+    "published": "2022-03-09",
+    "pages": 64,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784540212314"
+  },
+  "isbn-9784534058553": {
+    "isbn": "9784534058553",
+    "format": "単行本",
+    "published": "2021-05-27",
+    "pages": 236,
+    "pages_source": "https://note.com/njg_note/n/ne8616750b4b0"
+  },
+  "isbn-9784911326008": {
+    "isbn": "9784911326008",
+    "format": "単行本",
+    "published": "2024-06-24",
+    "pages": 200,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784911326008"
   }
 }

@@ -2002,11 +2002,6 @@
       "learning",
       "failure"
     ],
-    "isbn-9784103354116": [
-      "tools",
-      "craft",
-      "repair-and-reuse"
-    ],
     "isbn-9784480512529": [
       "craft",
       "learning",
@@ -2015,10 +2010,6 @@
     "isbn-9784480513397": [
       "tools",
       "observe"
-    ],
-    "isbn-9784480441089": [
-      "travel",
-      "place"
     ],
     "isbn-9784480077394": [
       "home",
@@ -2279,11 +2270,6 @@
     "isbn-9784480075758": [
       "creativity",
       "craft"
-    ],
-    "isbn-9784480075666": [
-      "work-role",
-      "language",
-      "language-study"
     ],
     "isbn-9784480075628": [
       "food",
@@ -2791,6 +2777,21 @@
       "observe",
       "creativity",
       "museum-looking"
+    ],
+    "isbn-9784540212314": [
+      "tools",
+      "kitchen-improv",
+      "repair-and-reuse"
+    ],
+    "isbn-9784534058553": [
+      "work-role",
+      "dialogue",
+      "teaching-and-handover"
+    ],
+    "isbn-9784911326008": [
+      "travel",
+      "place",
+      "transit-wait"
     ]
   }
 }
