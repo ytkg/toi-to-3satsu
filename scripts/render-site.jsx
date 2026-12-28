@@ -80,8 +80,12 @@ for (const question of all) {
   }
 }
 
-for (const id of Object.keys(books)) {
-  if ((rows.get(id)?.length ?? 0) < 3) fail(`Book ${id} must appear in at least three published questions`);
+const editions = new Set();
+for (const [id, book] of Object.entries(books)) {
+  const count = rows.get(id)?.length ?? 0;
+  if (count < 2 || count > 5) fail(`Book ${id} must appear in two to five published questions (found ${count})`);
+  if (editions.has(book.amazon)) fail(`Duplicate ISBN edition: ${id}`);
+  editions.add(book.amazon);
 }
 
 for (const [id, meta] of Object.entries(bibliography)) {

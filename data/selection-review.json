@@ -767,17 +767,17 @@
   "031": {
     "before": [
       "a-eat-together",
-      "friend",
+      "isbn-9784910947037",
       "b-my-father"
     ],
     "after": [
       "a-eat-together",
       "isbn-9784910947037",
-      "b-my-father"
+      "friend"
     ],
-    "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
-    "reason": "写真家が二十数年ぶりに伯母と再会し、その後の十年を写真と日記で記録した本。過去を詳しく共有していなかった二人がその時々の関係を持ち続ける姿から、一緒に暮らすことだけが共有の条件ではないと考えられる。",
-    "reviewed": "2026-12-26"
+    "source": "https://www.chikumashobo.co.jp/product/9784480687807/",
+    "reason": "菅野仁は、友だち同士なら何でも同じように感じるべきだという思い込みを見直し、適切な距離で関係を続けることを考える。別の環境に移った二人が、同じ日常を持たなくても共有できる思い出や感覚とは何かを考えてみたい。",
+    "reviewed": "2026-12-28"
   },
   "family-photo-absent": {
     "before": [
@@ -1876,18 +1876,18 @@
   },
   "family-unknown-chapter": {
     "before": [
-      "ud-letters-family",
+      "isbn-9784991417306",
       "ud-shadow",
       "b-my-father"
     ],
     "after": [
       "isbn-9784991417306",
       "ud-shadow",
-      "b-my-father"
+      "isbn-9784480440303"
     ],
-    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
-    "reason": "祖母の体験談を録音し、その記憶を聞く人たちの文章と合わせた日記集。家族の昔話に初めて知る出来事が出てきたとき、本人に話を聞いておくことにどんな意味があるか考えられる。",
-    "reviewed": "2026-12-26"
+    "source": "https://www.chikumashobo.co.jp/product/9784480440303/",
+    "reason": "太田治子が描く両親の関係と、母の太田静子が疎開中に綴った日記を並べて読める本。家族にとっての父や母という呼び方だけでなく、その人が別の時代にどんな関係を結んでいたのかを知ることの意味が見えてくる。",
+    "reviewed": "2026-12-28"
   },
   "079": {
     "before": [
@@ -2472,18 +2472,18 @@
   },
   "deliberately-leave-a-trace": {
     "before": [
-      "ua-craft-object",
+      "isbn-9784909910370",
       "pc-nameless-sign",
       "pa-housework"
     ],
     "after": [
       "isbn-9784909910370",
       "pc-nameless-sign",
-      "pa-housework"
+      "ua-craft-object"
     ],
-    "source": "https://www.hanmoto.com/bd/isbn/9784909910370",
-    "reason": "靴下の繕いを出発点に修復を考える文章など、手仕事とケアを取り上げる雑誌の一号。修理跡を消さずに残すことで、物に費やされた手間や使い続けた時間が、見える形で残ることを考えられる。",
-    "reviewed": "2026-12-26"
+    "source": "https://www.chikumashobo.co.jp/product/9784480093325/",
+    "reason": "柳宗悦が生活雑器や古い陶器、染織品について語った論考を集めた本。道具の美しさを新しさだけで判断せず、暮らしの中で使ってきた時間にも目を向けると、修理した跡は欠点なのか、それとも使い続けていることの表れなのか考えられる。",
+    "reviewed": "2026-12-28"
   },
   "058": {
     "before": [
@@ -2983,17 +2983,17 @@
   "016": {
     "before": [
       "errors",
-      "chat",
+      "isbn-9784910693019",
       "isbn-9784480441065"
     ],
     "after": [
       "errors",
-      "isbn-9784910693019",
+      "isbn-9784534058553",
       "isbn-9784480441065"
     ],
-    "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
-    "reason": "非暴力コミュニケーションの実践をもとに、自分の内面を確かめながら相手の気持ちや望みに耳を傾ける方法を説く本。失敗の報告を受けたとき、すぐに責任や対策を求める前に何が起きて何に困っているのかを聴く習慣が、報告しやすい環境につながる。",
-    "reviewed": "2026-12-27"
+    "source": "https://www.hanmoto.com/bd/isbn/9784534058553",
+    "reason": "職場の問題を当事者から聞き出し、情報を共有して改善する手順を扱う本。失敗を個人の責任だけにせず、現場で何が起きたのかを共有して次の仕事に生かすところに、間違いを隠さず話せる関係のつくり方が見えてくる。",
+    "reviewed": "2026-12-28"
   },
   "friendship-good-news-first": {
     "before": [
@@ -3818,17 +3818,17 @@
   },
   "tide-lookout": {
     "before": [
-      "d-fishing",
+      "isbn-9784806716297",
       "e-map",
       "uc-rain-people"
     ],
     "after": [
       "isbn-9784806716297",
-      "e-map",
+      "isbn-9784480684196",
       "uc-rain-people"
     ],
-    "source": "https://www.hanmoto.com/bd/isbn/9784806716297",
-    "reason": "海鳥が採食する海域や繁殖地、人間の漁業や海岸での活動から受ける影響を考える。海が広く見えるかだけではなく、関心のある海鳥がどんな水域を利用しているか、立ち入りや観察で負担をかけないかも行き先を決める手がかりになる。",
+    "source": "https://www.chikumashobo.co.jp/product/9784480684196/",
+    "reason": "地図にどんな情報が選ばれて載るのか、記号をどう読み取るかを学べる入門書。海に近いという表示だけでなく、高低差や海までの道、地図に描かれていないものを現地で確かめる視点を持つと、海を見渡せる場所を探しやすくなる。",
     "reviewed": "2026-12-28"
   },
   "same-book-other-storyteller": {
