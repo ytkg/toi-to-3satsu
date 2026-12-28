@@ -1769,10 +1769,6 @@
       "friendship",
       "care"
     ],
-    "uc-cat-morishita": [
-      "nature",
-      "care"
-    ],
     "uc-entomologist": [
       "observe",
       "nature"
@@ -2111,10 +2107,6 @@
       "reading",
       "decision"
     ],
-    "isbn-9784480684288": [
-      "learning",
-      "work-role"
-    ],
     "isbn-9784480684271": [
       "reading",
       "creativity"
@@ -2241,10 +2233,6 @@
     "isbn-9784480076090": [
       "dialogue",
       "decision"
-    ],
-    "isbn-9784480076069": [
-      "money",
-      "work-role"
     ],
     "isbn-9784480076083": [
       "place",
@@ -2792,6 +2780,21 @@
       "travel",
       "place",
       "transit-wait"
+    ],
+    "isbn-9784910899145": [
+      "prices-and-value",
+      "work-role",
+      "food"
+    ],
+    "isbn-9784761930332": [
+      "learning",
+      "teaching-and-handover",
+      "work-role"
+    ],
+    "isbn-9784877233396": [
+      "care",
+      "nature",
+      "friendship"
     ]
   }
 }

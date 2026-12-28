@@ -796,14 +796,6 @@
     "publisher": "新潮社",
     "source": "https://www.shinchosha.co.jp/book/355582/"
   },
-  "uc-cat-morishita": {
-    "credit": "森下典子『猫といっしょにいるだけで』（新潮文庫刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
-    "file": "9784101363523.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136352/136352_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/136352/"
-  },
   "uc-drains": {
     "credit": "本田創・高山英男・吉村生・三土たつお『はじめての暗渠散歩』（筑摩書房）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1260,14 +1252,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480439291/"
   },
-  "isbn-9784480684288": {
-    "credit": "広田照幸『学校はなぜ退屈でなぜ大切なのか』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684288.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684288.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684288/"
-  },
   "isbn-9784480684271": {
     "credit": "吉田篤弘『物語のあるところ ─月舟町ダイアローグ』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1507,14 +1491,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076090.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480076090/"
-  },
-  "isbn-9784480076069": {
-    "credit": "野口智雄『日本の物流問題 ─流通の危機と進化を読みとく』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480076069.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076069.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480076069/"
   },
   "isbn-9784480076083": {
     "credit": "広井良典『商店街の復権 ─歩いて楽しめるコミュニティ空間』（筑摩書房刊）",
@@ -3017,5 +2993,47 @@
     "sha256": "dc0f6391246afdeb5a36ac52c2d825a6f2d74dafd874e2d4e9963642ec10b45c",
     "width": 200,
     "height": 304
+  },
+  "isbn-9784910899145": {
+    "credit": "田中秀忠 著／伊藤浩 監修『基本から始める物流「2024年問題」課題と対応 ―物流革新元年とするために―』（恒春閣刊）",
+    "publisher": "恒春閣",
+    "file": "9784910899145.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910899145",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910899145",
+    "image": "https://cover.openbd.jp/9784910899145.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "9d6b133722bfa2492b8ef1e8765cafff18929ae972cd3ed8c4179e444848eda1",
+    "width": 200,
+    "height": 282
+  },
+  "isbn-9784761930332": {
+    "credit": "妹尾昌俊『新装版 学校をおもしろくする思考法 ─卓越した企業の失敗と成功に学ぶ』（学事出版刊）",
+    "publisher": "学事出版",
+    "file": "9784761930332.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784761930332",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784761930332",
+    "image": "https://img.hanmoto.com/bd/img/9784761930332_600.jpg?lastupdated=2024-09-19T10%3A08%3A34%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "a8aa0ca18a08c981b2c36784a60e56feb5b5d40c0051235d92883021ed7ce86c",
+    "width": 600,
+    "height": 853
+  },
+  "isbn-9784877233396": {
+    "credit": "田村セツコ『おばあさんと猫 ─87歳で、猫と楽しく暮らす47の方法』（興陽館刊）",
+    "publisher": "興陽館",
+    "file": "9784877233396.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784877233396",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784877233396",
+    "image": "https://cover.openbd.jp/9784877233396.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "0cbf8b3085022da54398b61928944676a4e13a878e99ecc4645456b3d1472d26",
+    "width": 200,
+    "height": 291
   }
 }
