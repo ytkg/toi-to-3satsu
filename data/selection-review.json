@@ -345,5 +345,189 @@
     ],
     "reason": "西岡文彦の『アートがわかる！』は好きな順に見ることを扱い具体性があるため鑑賞距離・解説前の二問に採用した。一方この問いは、初めて美術館の中を選び歩く学芸員の案内、絵の中の小さなものを探す絵本、ターナーの色や光を読み解く美術史の違いを残す方が、一枚に目が止まる理由を考える三つの角度になると判断した。",
     "reviewed": "2026-12-28"
+  },
+  "044": {
+    "before": [
+      "isbn-9784909242105",
+      "excursion",
+      "isbn-9784480077301"
+    ],
+    "after": [
+      "isbn-9784560072479",
+      "excursion",
+      "isbn-9784480077301"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "https://www.chikumashobo.co.jp/product/9784480026842/",
+      "https://www.chikumashobo.co.jp/product/9784480077301/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784909242105"
+    ],
+    "reason": "阿久津隆の日記は問いに近いが、この回で同版のAmazon直販新品を確認できなかった。デイヴィスの短編集は実生活の記録に発する作品が多く、日記に近い観察の角度を加えられる。武田百合子の旅先の日常、読書メモから考えを組み立てる技法の本を残し、記録・観察・思考を分けて読める組み合わせにした。",
+    "reviewed": "2026-12-29"
+  },
+  "diary-start-small": {
+    "before": [
+      "ub-how-i-write",
+      "isbn-9784781417370",
+      "isbn-9784480512635"
+    ],
+    "after": [
+      "ub-how-i-write",
+      "isbn-9784781417370",
+      "isbn-9784560072479"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/115935/",
+      "https://www.hanmoto.com/bd/isbn/9784781417370",
+      "https://www.hanmoto.com/bd/isbn/9784560072479"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480512635/"
+    ],
+    "reason": "読者に伝わる実用文の技法よりも、デイヴィスの実生活の細部をとどめる短い作品は日記の書き出しに近い。作家群ようこの題材探し、山口昭男の日々の俳句と短文という具体的な書き方を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "save-unsent-message": {
+    "before": [
+      "pa-cold-night",
+      "isbn-9784480077301",
+      "isbn-9784480440204"
+    ],
+    "after": [
+      "pa-cold-night",
+      "isbn-9784560072479",
+      "isbn-9784480440204"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/133913/",
+      "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "https://www.chikumashobo.co.jp/product/9784480440204/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480077301/"
+    ],
+    "reason": "外部への発信を目指す読書思考トレーニングに対し、個人の観察に発するデイヴィスの作品は、送らずに自分のために書く行為へ視点を移せる。江國香織の出会いと別れを描く短篇、山川方夫の文学と生き方を考える随筆を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "same-book-other-storyteller": {
+    "before": [
+      "pb50-creative-reread",
+      "isbn-9784875025795",
+      "isbn-9784845920334"
+    ],
+    "after": [
+      "pb50-creative-reread",
+      "isbn-9784101175041",
+      "isbn-9784845920334"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/117504/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/",
+      "https://www.shinchosha.co.jp/book/117504/",
+      "https://www.hanmoto.com/bd/isbn/9784845920334"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784875025795"
+    ],
+    "reason": "怪異の史料を年表で比較する本も語りの変化を見る手がかりだが、田辺聖子が好きな古典を紹介する実践例なら、語り手が違うことで同じ作品が魅力的になる問いに直接合う。再読論と、創作上の声や視点の技法は残す。",
+    "reviewed": "2026-12-29"
+  },
+  "tell-someone-why-book": {
+    "before": [
+      "ub-charm",
+      "pb50-many-reading",
+      "isbn-9784861827877"
+    ],
+    "after": [
+      "isbn-9784101175041",
+      "pb50-many-reading",
+      "isbn-9784861827877"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/117504/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/117504/",
+      "https://www.chikumashobo.co.jp/product/9784480688071/",
+      "https://www.hanmoto.com/bd/isbn/9784861827877"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480437372/"
+    ],
+    "reason": "言葉に支えられる人を描く短編集よりも、田辺聖子が愛読書を人に紹介する文章そのものを読む方が問いに直接合う。読書論と池澤夏樹の書評集は、自分の感想と読者の余地のバランスを考える別の角度として残す。",
+    "reviewed": "2026-12-29"
+  },
+  "familiar-words": {
+    "before": [
+      "isbn-9784480685582",
+      "ud-single-child",
+      "isbn-9784750323978"
+    ],
+    "after": [
+      "isbn-9784480685582",
+      "isbn-9784788516113",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480685582/",
+      "https://www.hanmoto.com/bd/isbn/9784788516113",
+      "https://www.hanmoto.com/bd/isbn/9784750323978"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/134936/"
+    ],
+    "reason": "家族ごとの生活を扱う小説よりも、日本語作家が家庭・出自・母国語の関わりを考える温又柔の本は、家の内外のことばへの視点を直接もたらす。言語の継承についての研究と、言葉の省略や共通認識を扱う言語論を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "047": {
+    "before": [
+      "b-creative-gene",
+      "isbn-9784845923151",
+      "isbn-9784480513458"
+    ],
+    "after": [
+      "b-creative-gene",
+      "isbn-9784845923151",
+      "isbn-9784788516113"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/101641/",
+      "https://www.hanmoto.com/bd/isbn/9784845923151",
+      "https://www.hanmoto.com/bd/isbn/9784788516113"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480513458/"
+    ],
+    "reason": "英語が他の言語から影響を受けて形成される歴史も面白いが、温又柔の作家自身の言語体験なら、受け取った言葉を自分の声にする問いへ直接つながる。小島秀夫の影響を受けた作品の話と、他作品を読み創作に生かす読書術を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "no-favorite-book": {
+    "before": [
+      "pb50-many-reading",
+      "isbn-9784861827877",
+      "isbn-9784907461515"
+    ],
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784861827877",
+      "isbn-9784907461515"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480688071/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480688071/",
+      "https://www.hanmoto.com/bd/isbn/9784861827877",
+      "https://www.hanmoto.com/bd/isbn/9784907461515"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/117504/"
+    ],
+    "reason": "田辺聖子の『文車日記』は愛読の古典をすすめる実践として、別の二問に採用した。この問いでは、松岡正剛が複数の書物をつなぐ読書を考える本、池澤夏樹が444冊を紹介する読書日記、作品への心の動きを親子で語る対話読書の三冊により、一冊に絞ることと説明のしやすさ、本当に心を動かされたものの違いを考えられるため維持した。",
+    "reviewed": "2026-12-29"
   }
 }

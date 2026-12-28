@@ -1874,5 +1874,26 @@
     "published": "2026-10-27",
     "pages": 159,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784251045003"
+  },
+  "isbn-9784560072479": {
+    "isbn": "9784560072479",
+    "format": "新書判",
+    "published": "2023-02-27",
+    "pages": 266,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072479"
+  },
+  "isbn-9784101175041": {
+    "isbn": "9784101175041",
+    "format": "新潮文庫",
+    "published": "1978-07-27",
+    "pages": 368,
+    "pages_source": "https://www.shinchosha.co.jp/book/117504/"
+  },
+  "isbn-9784788516113": {
+    "isbn": "9784788516113",
+    "format": "四六判",
+    "published": "2019-05-15",
+    "pages": 272,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784788516113"
   }
 }

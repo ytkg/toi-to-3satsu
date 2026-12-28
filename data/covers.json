@@ -3094,5 +3094,47 @@
     "sha256": "d367a4a8a1ec844d251495c0ea1aed43398fe00bb2498280a51ba81c2fe19fca",
     "width": 600,
     "height": 808
+  },
+  "isbn-9784560072479": {
+    "credit": "リディア・デイヴィス 著／岸本佐知子 訳『サミュエル・ジョンソンが怒っている』（白水社刊）",
+    "publisher": "白水社",
+    "file": "9784560072479.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "image": "https://img.hanmoto.com/bd/img/9784560072479_600.jpg?lastupdated=2023-03-09T10%3A09%3A19%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-29",
+    "sha256": "acf862b89d0893405ad62c2f83f1a623c5dc20ec422fc70bc69249d6cd821dd9",
+    "width": 600,
+    "height": 950
+  },
+  "isbn-9784101175041": {
+    "credit": "田辺聖子『文車日記』（新潮文庫刊）",
+    "publisher": "新潮社",
+    "file": "9784101175041.jpg",
+    "source": "https://www.shinchosha.co.jp/book/117504/",
+    "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/117504/117504_xl.jpg",
+    "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+    "conditions": "公式書影無加工、書名・著者・新潮文庫刊の出典を表示する書籍紹介。",
+    "checked": "2026-12-29",
+    "sha256": "0c7a782338e11701ea45c6d86ef2508b168ed00c315dea2c7c19524f49b66fc5",
+    "width": 422,
+    "height": 600
+  },
+  "isbn-9784788516113": {
+    "credit": "温又柔 著『「国語」から旅立って』（新曜社刊）",
+    "publisher": "新曜社",
+    "file": "9784788516113.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784788516113",
+    "image": "https://cover.openbd.jp/9784788516113.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-29",
+    "sha256": "ab8bbb37c6349b71de3eeebd657742196fd68bb06f76284f82559f298e24ad41",
+    "width": 200,
+    "height": 296
   }
 }

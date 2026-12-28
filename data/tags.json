@@ -2805,6 +2805,21 @@
       "food",
       "home",
       "work-role"
+    ],
+    "isbn-9784560072479": [
+      "writing-prose",
+      "daily-records",
+      "observe"
+    ],
+    "isbn-9784101175041": [
+      "reading",
+      "reading-again",
+      "language"
+    ],
+    "isbn-9784788516113": [
+      "language",
+      "family",
+      "language-study"
     ]
   }
 }
