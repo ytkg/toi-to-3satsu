@@ -1994,10 +1994,6 @@
       "play",
       "learning"
     ],
-    "isbn-9784480684318": [
-      "learning",
-      "failure"
-    ],
     "isbn-9784480512529": [
       "craft",
       "learning",
@@ -2036,10 +2032,6 @@
     "isbn-9784480440730": [
       "dialogue",
       "friendship"
-    ],
-    "isbn-9784480440587": [
-      "reading",
-      "memory"
     ],
     "isbn-9784480440327": [
       "care",
@@ -2229,10 +2221,6 @@
     "isbn-9784480076182": [
       "money",
       "friendship"
-    ],
-    "isbn-9784480076090": [
-      "dialogue",
-      "decision"
     ],
     "isbn-9784480076083": [
       "place",
@@ -2795,6 +2783,15 @@
       "care",
       "nature",
       "friendship"
+    ],
+    "isbn-9784861827877": [
+      "reading",
+      "memory"
+    ],
+    "isbn-9784762833144": [
+      "learning",
+      "teaching-and-handover",
+      "failure"
     ]
   }
 }

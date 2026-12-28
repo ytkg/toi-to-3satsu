@@ -1036,14 +1036,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480684660/"
   },
-  "isbn-9784480684318": {
-    "credit": "鈴木宏昭『私たちはどう学んでいるのか ─創発から見る認知の変化』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684318.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684318.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684318/"
-  },
   "isbn-9784480512529": {
     "credit": "ジョージ・スタイナー／高田康成 訳『師弟のまじわり』（筑摩書房刊）",
     "evidence": "https://www.chikumashobo.co.jp/contact/",
@@ -1115,14 +1107,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440730.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480440730/"
-  },
-  "isbn-9784480440587": {
-    "credit": "木内昇『転がるように 地を這うように ─私の杖となった文学の言葉たち』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480440587.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440587.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480440587/"
   },
   "isbn-9784480440327": {
     "credit": "天童荒太『包帯クラブ ルック・アット・ミー！ ─Ｔｈｅ Ｂａｎｄａｇｅ Ｃｌｕｂ Ｌｏｏｋ Ａｔ Ｍｅ！』（筑摩書房刊）",
@@ -1483,14 +1467,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076182.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480076182/"
-  },
-  "isbn-9784480076090": {
-    "credit": "船木亨『倫理学原論 ─直感的善悪と学問の憂鬱なすれちがい』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480076090.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076090.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480076090/"
   },
   "isbn-9784480076083": {
     "credit": "広井良典『商店街の復権 ─歩いて楽しめるコミュニティ空間』（筑摩書房刊）",
@@ -3035,5 +3011,33 @@
     "sha256": "0cbf8b3085022da54398b61928944676a4e13a878e99ecc4645456b3d1472d26",
     "width": 200,
     "height": 291
+  },
+  "isbn-9784861827877": {
+    "credit": "池澤夏樹『いつだって読むのは目の前の一冊なのだ』（作品社刊）",
+    "publisher": "作品社",
+    "file": "9784861827877.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784861827877",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784861827877",
+    "image": "https://cover.openbd.jp/9784861827877.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "b59813a8b6fd436aa1d1396adac7cdaa15cafb2b156288a982df952e85f28ded",
+    "width": 200,
+    "height": 288
+  },
+  "isbn-9784762833144": {
+    "credit": "鈴木克明 編著／美馬のゆり 編著／市川尚 著／渡辺雄貴 著／室田真男 著／竹岡篤永 著／冨永敦子 著／高橋暁子 著／根本淳子 著『学習設計マニュアルVer.2 ─「おとな」になるためのインストラクショナルデザイン』（北大路書房刊）",
+    "publisher": "北大路書房",
+    "file": "9784762833144.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784762833144",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784762833144",
+    "image": "https://cover.openbd.jp/9784762833144.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "92cc55b13882aec85d56f19efc3b5d1f6c368c901a90465b519b2391e7d2433a",
+    "width": 200,
+    "height": 288
   }
 }
