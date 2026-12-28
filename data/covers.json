@@ -892,14 +892,6 @@
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480062505/"
   },
-  "ud-decision": {
-    "credit": "ゲーリー・クライン 著／佐藤佑一 監訳『決断の法則』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480511379.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480511379.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480511379/"
-  },
   "ud-garden": {
     "credit": "湯本香樹実『夏の庭―The Friends―』（新潮文庫刊）",
     "evidence": "https://www.shinchosha.co.jp/help/ask.html",
@@ -1019,14 +1011,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480512635.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480512635/"
-  },
-  "isbn-9784480684943": {
-    "credit": "藤谷治『小説にできること』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480684943.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684943.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480684943/"
   },
   "isbn-9784480684196": {
     "credit": "若林芳樹『デジタル社会の地図の読み方 作り方』（筑摩書房刊）",
@@ -1427,14 +1411,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480440853.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480440853/"
-  },
-  "isbn-9784480440754": {
-    "credit": "宮崎智之 編『精選日本随筆選集 歓喜』（筑摩書房刊）",
-    "evidence": "https://www.chikumashobo.co.jp/contact/",
-    "file": "9784480440754.jpg",
-    "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480440754.jpg",
-    "publisher": "筑摩書房",
-    "source": "https://www.chikumashobo.co.jp/product/9784480440754/"
   },
   "isbn-9784480440389": {
     "credit": "オラフ・ステープルドン／中村能三 訳『シリウス』（筑摩書房刊）",
@@ -2963,5 +2939,47 @@
     "sha256": "5554059415556491d5d1b6b82900af8ca092c7b8ed815740a5c996740c7e1184",
     "width": 200,
     "height": 400
+  },
+  "isbn-9784788516182": {
+    "credit": "日本認知科学会 監修／山田歩 著／内村直之 ファシリテータ／植田一博 アドバイザー『選択と誘導の認知科学』（新曜社刊）",
+    "publisher": "新曜社",
+    "file": "9784788516182.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784788516182",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784788516182",
+    "image": "https://img.hanmoto.com/bd/img/9784788516182_600.jpg?lastupdated=2019-03-29T16%3A43%3A40%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "53ea7c552753e03e9670cc1da72bff78dac162947e195ebdc6a38f18c0ab05e3",
+    "width": 250,
+    "height": 367
+  },
+  "isbn-9784845920334": {
+    "credit": "アーシュラ・Ｋ・ル＝グウィン 著／大久保ゆう 訳『文体の舵をとれ ル＝グウィンの小説教室』（フィルムアート社刊）",
+    "publisher": "フィルムアート社",
+    "file": "9784845920334.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784845920334",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784845920334",
+    "image": "https://cover.openbd.jp/9784845920334.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "b28434b2376ccf58053398310aeedb2e176b34ffb3c2a39e666566f774001686",
+    "width": 200,
+    "height": 294
+  },
+  "isbn-9784766002386": {
+    "credit": "有元葉子『有元葉子 春夏秋冬うちの味』（暮しの手帖社刊）",
+    "publisher": "暮しの手帖社",
+    "file": "9784766002386.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784766002386",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784766002386",
+    "image": "https://img.hanmoto.com/bd/img/9784766002386_600.jpg?lastupdated=2024-02-03T10%3A11%3A19%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "373322889b33b1af8428b7cb46f9125df37f0275419bc1f0159658e833dc27e6",
+    "width": 600,
+    "height": 847
   }
 }

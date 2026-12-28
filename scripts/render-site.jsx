@@ -115,7 +115,7 @@ const coCredits = new Map([
   ['角田光代・河野丈洋', ['角田光代', '河野丈洋']],
 ]);
 const authorNames = credit => [...new Set(credit.split('／').flatMap(part => {
-  const name = part.trim().replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/, '');
+  const name = part.trim().replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真|ファシリテータ|アドバイザー)$/, '');
   return coCredits.get(name) || [name];
 }))];
 const authorId = name => createHash('sha256').update(name.normalize('NFC')).digest('hex').slice(0, 10);
@@ -775,10 +775,10 @@ function BookSchema(id) {
   const path = `books/${id}/`;
   const credits = {};
   for (const part of book.author.split('／')) {
-    const role = part.trim().match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/)?.[1];
+    const role = part.trim().match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真|ファシリテータ|アドバイザー)$/)?.[1];
     const properties = ({
       '訳': ['translator'], '編': ['editor'], '編訳': ['editor', 'translator'],
-      '監訳': ['contributor'], '絵': ['illustrator'], '写真': ['contributor'], '文・写真': ['author', 'contributor'],
+      '監訳': ['contributor'], 'ファシリテータ': ['contributor'], 'アドバイザー': ['contributor'], '絵': ['illustrator'], '写真': ['contributor'], '文・写真': ['author', 'contributor'],
     })[role] || ['author'];
     for (const name of authorNames(part)) {
       const person = { '@type': 'Person', name, url: BASE + `authors/${authorId(name)}/` };

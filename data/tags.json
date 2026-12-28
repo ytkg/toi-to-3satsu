@@ -1841,9 +1841,6 @@
     "ud-reflection": [
       "decision"
     ],
-    "ud-decision": [
-      "decision"
-    ],
     "ua-delicious-life": [
       "food",
       "seasons"
@@ -1984,10 +1981,6 @@
       "dialogue",
       "language",
       "writing-prose"
-    ],
-    "isbn-9784480684943": [
-      "reading",
-      "creativity"
     ],
     "isbn-9784480684196": [
       "map-landscape",
@@ -2198,10 +2191,6 @@
     "isbn-9784480440853": [
       "home",
       "food"
-    ],
-    "isbn-9784480440754": [
-      "seasons",
-      "observe"
     ],
     "isbn-9784480440389": [
       "care",
@@ -2786,6 +2775,21 @@
       "tools",
       "observe",
       "craft"
+    ],
+    "isbn-9784788516182": [
+      "decision",
+      "observe",
+      "work-role"
+    ],
+    "isbn-9784845920334": [
+      "reading",
+      "creativity",
+      "writing-prose"
+    ],
+    "isbn-9784766002386": [
+      "seasons",
+      "food",
+      "kitchen-improv"
     ]
   }
 }

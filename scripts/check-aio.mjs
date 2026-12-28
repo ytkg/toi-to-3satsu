@@ -55,6 +55,8 @@ const proust = schema('books/e-proust/index.html', 'Book');
 assert.deepEqual(proust.author.map(person => person.name), ['マルセル・プルースト']);
 assert.deepEqual(proust.translator.map(person => person.name), ['角田光代', '芳川泰久']);
 assert.deepEqual(schema('books/train/index.html', 'Book').editor.map(person => person.name), ['岸政彦']);
+const choice = schema('books/isbn-9784788516182/index.html', 'Book');
+assert.deepEqual(choice.contributor.map(person => person.name), ['内村直之', '植田一博']);
 for (const [id, selected] of Object.entries(questions)) {
   const path = `questions/${id}/index.html`;
   const page = schema(path, 'CollectionPage');
