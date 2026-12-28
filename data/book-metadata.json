@@ -995,12 +995,6 @@
     "published": "2021-03-10",
     "pages": 256
   },
-  "ub-classic-puzzles": {
-    "isbn": "978-4-10-610305-6",
-    "format": "新潮新書",
-    "published": "2009-03-16",
-    "pages": 192
-  },
   "ub-evening-drink": {
     "isbn": "978-4-480-51216-1",
     "format": "ちくま学芸文庫",
@@ -1852,5 +1846,12 @@
     "published": "2023-10-20",
     "pages": 208,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784909394941"
+  },
+  "isbn-9784845921454": {
+    "isbn": "9784845921454",
+    "format": "単行本",
+    "published": "2025-06-26",
+    "pages": 360,
+    "pages_source": "https://www.filmart.co.jp/books/978-4-8459-2145-4/"
   }
 }

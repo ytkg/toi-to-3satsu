@@ -1849,9 +1849,6 @@
       "observe",
       "mountain-walking"
     ],
-    "ub-classic-puzzles": [
-      "play"
-    ],
     "ub-renaissance": [
       "memory",
       "reading"
@@ -2791,6 +2788,9 @@
     "isbn-9784909394941": [
       "food",
       "kitchen-improv"
+    ],
+    "isbn-9784845921454": [
+      "play"
     ]
   }
 }

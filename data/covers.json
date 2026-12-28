@@ -384,12 +384,12 @@
     "source": "https://www.chikumashobo.co.jp/product/9784480815378/"
   },
   "friend": {
-    "credit": "菅野仁／著",
-    "evidence": "https://openbd.jp/terms/",
+    "credit": "菅野仁『友だち幻想』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
     "file": "9784480687807.jpg",
-    "image": "https://cover.openbd.jp/9784480687807.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480687807.jpg",
     "publisher": "筑摩書房",
-    "source": "https://api.openbd.jp/v1/get?isbn=9784480687807"
+    "source": "https://www.chikumashobo.co.jp/product/9784480687807/"
   },
   "give": {
     "credit": "マルセル・モース／著 吉田禎吾／翻訳 江川純一／翻訳",
@@ -732,14 +732,6 @@
     "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437372.jpg",
     "publisher": "筑摩書房",
     "source": "https://www.chikumashobo.co.jp/product/9784480437372/"
-  },
-  "ub-classic-puzzles": {
-    "credit": "吉田敬一『大人のための名作パズル』（新潮社刊）",
-    "evidence": "https://www.shinchosha.co.jp/help/ask.html#book-cover",
-    "file": "9784106103056.jpg",
-    "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610305/610305_xl.jpg",
-    "publisher": "新潮社",
-    "source": "https://www.shinchosha.co.jp/book/610305/"
   },
   "ub-evening-drink": {
     "credit": "飯野亮一『晩酌の誕生』（筑摩書房刊）",
@@ -3046,5 +3038,19 @@
     "sha256": "91d671cf08ce67afb5eee5fe5e83cd619b617c96311c7d208c830edbdaff3486",
     "width": 200,
     "height": 280
+  },
+  "isbn-9784845921454": {
+    "credit": "吉田寛 編著／井上明人 編著／松永伸司 編著／マーティン・ロート 編著『クリティカル・ワード ゲームスタディーズ 遊びから文化と社会を考える』（フィルムアート社刊）",
+    "publisher": "フィルムアート社",
+    "file": "9784845921454.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784845921454",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784845921454",
+    "image": "https://cover.openbd.jp/9784845921454.jpg",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+    "checked": "2026-12-28",
+    "sha256": "dcd454ce61fbd7dd1f33dc503aeeaa9fae921dc450d61991816575b60305e8d2",
+    "width": 200,
+    "height": 294
   }
 }
