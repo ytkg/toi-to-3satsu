@@ -529,5 +529,258 @@
     ],
     "reason": "田辺聖子の『文車日記』は愛読の古典をすすめる実践として、別の二問に採用した。この問いでは、松岡正剛が複数の書物をつなぐ読書を考える本、池澤夏樹が444冊を紹介する読書日記、作品への心の動きを親子で語る対話読書の三冊により、一冊に絞ることと説明のしやすさ、本当に心を動かされたものの違いを考えられるため維持した。",
     "reviewed": "2026-12-29"
+  },
+  "007": {
+    "before": [
+      "house",
+      "isbn-9784910512266",
+      "under"
+    ],
+    "after": [
+      "house",
+      "isbn-9784910512266",
+      "isbn-9784910954004"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910954004",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/429903/",
+      "https://www.hanmoto.com/bd/isbn/9784910512266",
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784004320012"
+    ],
+    "reason": "ケアの倫理は依存と関係性の理解には有効だが、自宅の不安を自分の生活から見直すという問いには安達の具体的な住居・本棚・食器の試行錯誤がより直接的。家守綺譚の物語と片づけ実践を残し、自分の気持ち／物との関わり／整える手順を分けた。",
+    "reviewed": "2026-12-29"
+  },
+  "weekday-guest-cup": {
+    "before": [
+      "d-espresso",
+      "isbn-9784865784381",
+      "a-mukoda-home"
+    ],
+    "after": [
+      "d-espresso",
+      "isbn-9784910954004",
+      "a-mukoda-home"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910954004",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480430496/",
+      "https://www.hanmoto.com/bd/isbn/9784910954004",
+      "https://www.shinchosha.co.jp/book/602103/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784865784381"
+    ],
+    "reason": "休息の歴史は労働から離れる社会的な枠組みを捉える一方、特別な器を日常へ持ち込む具体的な問いには安達の器や暮らしの選択が近い。コーヒーをめぐる小説と向田邦子の暮らしの随筆を残す。",
+    "reviewed": "2026-12-29"
+  },
+  "011": {
+    "before": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ],
+    "after": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784924523555",
+      "https://www.shinchosha.co.jp/book/602103/",
+      "https://www.chikumashobo.co.jp/product/9784480438256/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の自分で選ぶ器も比較したが、使わず大事にしてきた物を使う問いには、母の着物箪笥を開く記録、向田邦子の暮らしの道具、石田千の日常の食事で、以前の持ち主・家の物・使う場面を考えられる。三冊の焦点が既に揃っている。",
+    "reviewed": "2026-12-29"
+  },
+  "002": {
+    "before": [
+      "time",
+      "ua-daywalk",
+      "isbn-9784877232153"
+    ],
+    "after": [
+      "time",
+      "ua-daywalk",
+      "isbn-9784877232153"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+      "https://www.shinchosha.co.jp/book/105831/",
+      "https://www.hanmoto.com/bd/isbn/9784877232153"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の日々の手入れも候補だが、何もしないという問いでは生活改善の行動を求めないモモの時間、角田光代の小さい出来事、ソローの孤独な静けさが重ならず機能する。成果がない日を成し遂げたことから評価し直す必要はないという読み筋を優先。",
+    "reviewed": "2026-12-29"
+  },
+  "009": {
+    "before": [
+      "time",
+      "someday",
+      "isbn-9784865285420"
+    ],
+    "after": [
+      "time",
+      "someday",
+      "isbn-9784865285420"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+      "https://www.chikumashobo.co.jp/product/9784480440969/",
+      "https://www.hanmoto.com/bd/isbn/9784865285420"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の具体的改善も候補だが、予定を入れない価値を扱うには、モモの時間を取り戻す物語、ヨシタケの締切のない計画、好きな本を読む隠居の随筆を組み合わせる方が、未来の楽しみと現在の空白の双方を考えられる。",
+    "reviewed": "2026-12-29"
+  },
+  "008": {
+    "before": [
+      "meal",
+      "a-soup-road",
+      "isbn-9784326653935"
+    ],
+    "after": [
+      "meal",
+      "a-soup-road",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/136351/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/136351/",
+      "https://www.shinchosha.co.jp/book/610950/",
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の生活を自分に合わせ直す実践は候補。しかし茶の反復で意味が後から生まれる経験、土井の続けられる家庭料理、自己啓発研究の義務化という三方向が、習慣そのものの違いを説明できるため保持。",
+    "reviewed": "2026-12-29"
+  },
+  "rest-no-tally": {
+    "before": [
+      "kind-to-self",
+      "ud-less-life",
+      "isbn-9784326653935"
+    ],
+    "after": [
+      "kind-to-self",
+      "ud-less-life",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480685155/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480685155/",
+      "https://www.chikumashobo.co.jp/product/9784480424129/",
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の人格否定を伴わない改善と比較したが、この問いは改善そのものから外れる時間を扱う。セルフ・コンパッション、中島義道のより多く成すことへの批判、生活を管理する自己啓発研究を残し、休息の評価を個人と社会の両方から問い直せる。",
+    "reviewed": "2026-12-29"
+  },
+  "061": {
+    "before": [
+      "kind-to-self",
+      "time",
+      "isbn-9784326653935"
+    ],
+    "after": [
+      "kind-to-self",
+      "time",
+      "isbn-9784326653935"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480685155/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480685155/",
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の物選びも自分の扱いを考える素材だが、ご褒美を自己評価に変える問題にはセルフ・コンパッション・モモ・自己啓発研究の方が内面、物語、社会の三つの角度を保てる。",
+    "reviewed": "2026-12-29"
+  },
+  "067": {
+    "before": [
+      "e-own-time",
+      "c-witch",
+      "isbn-9784865285420"
+    ],
+    "after": [
+      "e-own-time",
+      "c-witch",
+      "isbn-9784865285420"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480439765/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480439765/",
+      "https://www.shinchosha.co.jp/book/125332/",
+      "https://www.hanmoto.com/bd/isbn/9784865285420"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910954004"
+    ],
+    "reason": "安達の暮らしに気持ちを通わせる記録も候補だが、夕方の空白に対して長田の詩的な随筆、学校から離れたまいの日常、隠居を考える読書の随筆は、時間を自分のものにする異なる具体像を保てる。",
+    "reviewed": "2026-12-29"
+  },
+  "006": {
+    "before": [
+      "isbn-9784750361857",
+      "thoughts",
+      "someday"
+    ],
+    "after": [
+      "isbn-9784750361857",
+      "thoughts",
+      "someday"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750361857",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784750361857",
+      "https://www.chikumashobo.co.jp/product/9784480439123/",
+      "https://www.chikumashobo.co.jp/product/9784480440969/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784865784381"
+    ],
+    "reason": "休息の歴史も効率化による余暇の変化を考える候補だが、AIと協働の社会的課題、思考を寝かせる知的営み、ヨシタケのいつかやりたいことを並べると、便利さと急ぎすぎが異なる問題だと読める。",
+    "reviewed": "2026-12-29"
+  },
+  "sleep-boundary-message": {
+    "before": [
+      "pd-sleepless",
+      "ue-reward",
+      "isbn-9784865784381"
+    ],
+    "after": [
+      "pd-sleepless",
+      "ue-reward",
+      "isbn-9784865784381"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/610593/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/610593/",
+      "https://www.shinchosha.co.jp/book/610969/",
+      "https://www.hanmoto.com/bd/isbn/9784865784381"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6"
+    ],
+    "reason": "モモの時間を奪う物語とも比較したが、眠れない夜の経験、報酬を期待する仕組み、労働と休息の歴史は、寝る前の連絡を切ることと心の緊張を解くことの違いに直接つながる。",
+    "reviewed": "2026-12-29"
   }
 }

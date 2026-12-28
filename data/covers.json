@@ -3136,5 +3136,19 @@
     "sha256": "ab8bbb37c6349b71de3eeebd657742196fd68bb06f76284f82559f298e24ad41",
     "width": 200,
     "height": 296
+  },
+  "isbn-9784910954004": {
+    "credit": "安達茉莉子『私の生活改善運動 THIS IS MY LIFE』（三輪舎刊）",
+    "publisher": "三輪舎",
+    "file": "9784910954004.jpg",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910954004",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784910954004",
+    "image": "https://img.hanmoto.com/bd/img/9784910954004_600.jpg?lastupdated=2026-10-23T15%3A42%3A16%2B09%3A00",
+    "rights_url": "https://www.hanmoto.com/bd/isbn/9784910954004",
+    "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。公式原画像を加工せず、書名・著者・出版社を明記して本紹介に使用。",
+    "checked": "2026-12-29",
+    "sha256": "c05d45d23cf8cf8d00d871f263251b0079a87ab399822b54e109b954e215c146",
+    "width": 600,
+    "height": 872
   }
 }
