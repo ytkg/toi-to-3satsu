@@ -2250,5 +2250,350 @@
     ],
     "reason": "『百の太陽／百の鏡』は写真によって関心を示す候補だが、既存は服そのものを見せる具体的な例、食・音楽・ことばが使われた生活場面、形容詞で特徴を切り分ける方法を扱う。抽象的な好きという語に具体物と場面を加え、伝える方法を考える構成が有効なため維持する。",
     "reviewed": "2026-12-29"
+  },
+  "051": {
+    "before": [
+      "train",
+      "b-my-father",
+      "isbn-9784907349363"
+    ],
+    "after": [
+      "train",
+      "b-my-father",
+      "isbn-9784907349363"
+    ],
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480816832",
+    "sources": [
+      "https://api.openbd.jp/v1/get?isbn=9784480816832",
+      "https://www.shinchosha.co.jp/book/351214/",
+      "https://www.hanmoto.com/bd/isbn/9784907349363"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784326654147"
+    ],
+    "reason": "『マンゴーと手榴弾』は人が生活を話す意味を理論から考える候補だが、既存の生活史の聞き書き、父を繰り返し描く回想漫画、年齢を重ねて過去の家族や友人を振り返る詩人の文章から、話すことで自分の暮らしの実感や見え方を確かめるという問いを三種類の実際の語りで読めるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "emergency-ingredient": {
+    "before": [
+      "isbn-9784910686066",
+      "isbn-9784909394941",
+      "ud-kitchen"
+    ],
+    "after": [
+      "isbn-9784910686066",
+      "isbn-9784909394941",
+      "ud-kitchen"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910686066",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784910686066",
+      "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "https://www.shinchosha.co.jp/book/135913/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/610950/"
+    ],
+    "reason": "日々の料理の土台を整える『一汁一菜でよいと至るまで』も家庭の食材を考える候補。既存三冊は乾物等の備えを使う調理例、その日に手に入る素材と偶然を受け止める料理論、悲しみを抱えた人にとって台所が支えになる小説という異なる視点で、常備品に頼る意味が実用と生活の両方から見えてくるので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "inherited-checklist": {
+    "before": [
+      "ub-toyota-shopfloor",
+      "isbn-9784875025924",
+      "isbn-9784534058553"
+    ],
+    "after": [
+      "ub-toyota-shopfloor",
+      "isbn-9784875025924",
+      "isbn-9784534058553"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/610768/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/610768/",
+      "https://www.hanmoto.com/bd/isbn/9784875025924",
+      "https://www.hanmoto.com/bd/isbn/9784534058553"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480072351/"
+    ],
+    "reason": "『ヒューマンエラーの心理学』も手順を守れない条件を分析する候補だが、既存の現場改善、工芸の師弟間の手わざの伝達、職場の問題の聞き取りと共有は、書かれた手順だけでなくその根拠となる判断・素材の見極め・目的を伝える具体例を持つため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "what-fits-in-queue": {
+    "before": [
+      "time",
+      "isbn-9784781618883",
+      "ua-mukoda-tokyo"
+    ],
+    "after": [
+      "time",
+      "isbn-9784781618883",
+      "ua-mukoda-tokyo"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+      "https://www.eastpress.co.jp/goods/detail/9784781618883",
+      "https://www.shinchosha.co.jp/book/610259/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480076083/"
+    ],
+    "reason": "『商店街の復権』も街の交流にとって共に過ごす時間を考える有力候補。ただし既存の時間節約を描く童話、秩序が生む安心と規範、昭和の町の具体的な買い物文化という三冊なら、待つ時間・共通の約束・偶然顔を合わせる接点の喪失を区別できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "finished-something-at-work": {
+    "before": [
+      "ud-less-life",
+      "b-novelist",
+      "isbn-9784788516182"
+    ],
+    "after": [
+      "ud-less-life",
+      "b-novelist",
+      "isbn-9784788516182"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480424129/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480424129/",
+      "https://www.shinchosha.co.jp/book/100169/",
+      "https://www.hanmoto.com/bd/isbn/9784788516182"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480425577/"
+    ],
+    "reason": "『自分の仕事をつくる』も作り手が守る仕事の価値を考える候補。既存の半隠退という生活に引く境界、推敲の終わりを自分で決める創作の実践、選ぶ条件を先に設ける認知科学は、仕事の完成度と自分の生活の境界を考える上で相互に補い合うため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "lose-the-tool-learn-the-motion": {
+    "before": [
+      "isbn-9784875025924",
+      "b-old-new-work",
+      "isbn-9784540212314"
+    ],
+    "after": [
+      "isbn-9784875025924",
+      "b-old-new-work",
+      "isbn-9784540212314"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784875025924",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784875025924",
+      "https://www.shinchosha.co.jp/book/105181/",
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480072351/"
+    ],
+    "reason": "『ヒューマンエラーの心理学』も人と道具の条件から失敗を考える候補。既存は伝統工芸士が技を受け渡す経験、昔からある仕事を現在に合わせて見直す出版の随筆、昔の道具で料理する実践。道具固有の動きと身体に残った知恵を具体例から考えるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "many-versions-of-one-character": {
+    "before": [
+      "isbn-9784774407715",
+      "ub-how-i-write",
+      "pd-bright-night"
+    ],
+    "after": [
+      "isbn-9784774407715",
+      "ub-how-i-write",
+      "pd-bright-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784774407715",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784774407715",
+      "https://www.shinchosha.co.jp/book/115935/",
+      "https://www.shinchosha.co.jp/book/123736/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784845920334"
+    ],
+    "reason": "『文体の舵をとれ』も人物を文章で描く創作技法の候補だが、既存は文と絵を分担して作る絵本作家の経験、文章をどう構成するか語る本、異なる関係の中で姿を見せる人物を描いた小説で、外見の変化と人物を識別する手がかりの違いを身近な読書体験から考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "books-that-travel-homes": {
+    "before": [
+      "isbn-9784480440891",
+      "isbn-9784910108285",
+      "isbn-9784910108117"
+    ],
+    "after": [
+      "isbn-9784480440891",
+      "isbn-9784910108285",
+      "isbn-9784910108117"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440891/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440891/",
+      "https://www.hanmoto.com/bd/isbn/9784910108285",
+      "https://www.hanmoto.com/bd/isbn/9784910108117"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440679/"
+    ],
+    "reason": "『本に狂う』も読書生活における本の存在を考えるエッセイ。ただし既存は積読そのものを捉え直す読書論、何年も置いて本に出会い直す読書随筆、所有する本が過去の場所や記憶とつながる読書エッセイで、箱に眠った本を再び運ぶ動機により直接対応するので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "notes-from-next-reader": {
+    "before": [
+      "isbn-9784622098805",
+      "isbn-9784480684271",
+      "isbn-9784480513779"
+    ],
+    "after": [
+      "isbn-9784622098805",
+      "isbn-9784480684271",
+      "isbn-9784480513779"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622098805",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784622098805",
+      "https://www.chikumashobo.co.jp/product/9784480684271/",
+      "https://www.chikumashobo.co.jp/product/9784480513779/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "『再読だけが創造的な読書術である』も読み返すときの新たな発見を語る候補だが、既存の一文ずつ読むカフカ論、物語が生じる場所をめぐる随筆、細部から読み解く『ボヴァリー夫人』論は、書き込みによって別の読者の視点を読み、自分の本文の読み直しに戻る問いを具体的な批評と物語から考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "practice-not-more-time": {
+    "before": [
+      "isbn-9784762833168",
+      "isbn-9784480684141",
+      "isbn-9784480075598"
+    ],
+    "after": [
+      "isbn-9784762833168",
+      "isbn-9784480684141",
+      "isbn-9784480075598"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762833168",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762833168",
+      "https://www.chikumashobo.co.jp/product/9784480684141/",
+      "https://www.chikumashobo.co.jp/product/9784480075598/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480072351/"
+    ],
+    "reason": "『ヒューマンエラーの心理学』は認知的な負荷を減らす候補。既存の競技で注意を切り替える実践、使えない表現を見直す外国語学習、一球ごとに練習方法を考えるゴルフという三種類の練習場面は、同じ時間で余計な反復や注意を減らす方法を具体的に比較できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "care-wild-being-or-back-off": {
+    "before": [
+      "isbn-9784877233396",
+      "isbn-9784480440389",
+      "isbn-9784480440204"
+    ],
+    "after": [
+      "isbn-9784877233396",
+      "isbn-9784480440389",
+      "isbn-9784480440204"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784877233396",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784877233396",
+      "https://www.chikumashobo.co.jp/product/9784480440389/",
+      "https://www.chikumashobo.co.jp/product/9784480440204/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784004320012"
+    ],
+    "reason": "『ケアの倫理』も他者の主体性を尊重する支援の候補。ただし既存は猫に居場所を譲る飼育の経験、人間の期待を背負う犬の小説、成果を目的に先置きしない意志を考える随筆で、動物を相手とする問いに実際の付き合い方・人間側の投影・見守る行為の考え方を分けて読めるので保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "when-translation-added-footnote": {
+    "before": [
+      "isbn-9784622098805",
+      "isbn-9784480513458",
+      "isbn-9784480512680"
+    ],
+    "after": [
+      "isbn-9784622098805",
+      "isbn-9784480513458",
+      "isbn-9784480512680"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784622098805",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784622098805",
+      "https://www.chikumashobo.co.jp/product/9784480513458/",
+      "https://www.chikumashobo.co.jp/product/9784480512680/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/"
+    ],
+    "reason": "『翻訳ってなんだろう？』は訳語を選ぶ仕事を考える候補だが、既存のカフカの新訳を細かく読む本、英語の語の来歴、原文の音や形を意識させる中国詩は、訳注ではなく原文に戻りたい理由を構文・語の歴史・詩のリズムという別々の観点から示すので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "describe-clothes-without-style": {
+    "before": [
+      "ub-fashion",
+      "isbn-9784480077271",
+      "isbn-9784480440136"
+    ],
+    "after": [
+      "ub-fashion",
+      "isbn-9784480077271",
+      "isbn-9784480440136"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480684936/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480684936/",
+      "https://www.chikumashobo.co.jp/product/9784480077271/",
+      "https://www.chikumashobo.co.jp/product/9784480440136/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784000245517"
+    ],
+    "reason": "『百の太陽／百の鏡』は見たものを写真に残して意識する候補。しかし既存の服の意味を考える講義、形容詞を使い分ける語学の本、着こなしの遊びを絵と言葉で表現する随筆は、似合うという評語でなく見たものの具体的な特徴を伝える今回の問いを直接扱えるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "last-piece-on-the-plate": {
+    "before": [
+      "a-chopsticks",
+      "isbn-9784540251245",
+      "isbn-9784480440488"
+    ],
+    "after": [
+      "a-chopsticks",
+      "isbn-9784762801679",
+      "isbn-9784480440488"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480438256/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480438256/",
+      "https://www.hanmoto.com/bd/isbn/9784762801679",
+      "https://www.chikumashobo.co.jp/product/9784480440488/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784540251245"
+    ],
+    "reason": "食・農・風景をめぐる往復書簡は食卓の関係を広く考える候補だが、人間関係の暗黙のルールを扱う社会心理学の本は最後の一口を尋ねるふるまいそのものを捉えやすい。食卓の記憶を扱う随筆と人間関係の距離を考える本を残し、規範という異なる説明を加える。変更前と変更後の両書籍も同日紙版と出典・書影利用条件を確認した。",
+    "reviewed": "2026-12-29"
+  },
+  "visiting-parents-for-no-reason": {
+    "before": [
+      "isbn-9784101267715",
+      "isbn-9784480440303",
+      "isbn-9784861871139"
+    ],
+    "after": [
+      "isbn-9784101267715",
+      "isbn-9784480440303",
+      "isbn-9784861871139"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/126771/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/126771/",
+      "https://www.chikumashobo.co.jp/product/9784480440303/",
+      "https://www.hanmoto.com/bd/isbn/9784861871139"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440488/"
+    ],
+    "reason": "『人間関係を半分降りる』も家族と距離を取ることを考える候補だが、既存の母娘の異なる語り、母が記した日記と娘の記憶、親密さとケア労働を捉え直す研究は、親を訪ねる動機を義務だけで考えないよう、親子の見え方・記憶・社会的関係の三面を保つため維持する。",
+    "reviewed": "2026-12-29"
   }
 }
