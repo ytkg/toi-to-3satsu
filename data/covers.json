@@ -192,12 +192,18 @@
     "source": "https://www.shinchosha.co.jp/book/125332/"
   },
   "chat": {
-    "credit": "東畑開人／著",
-    "evidence": "https://openbd.jp/terms/",
+    "credit": "東畑開人『聞く技術 聞いてもらう技術』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
     "file": "9784480075093.jpg",
-    "image": "https://cover.openbd.jp/9784480075093.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075093.jpg",
     "publisher": "筑摩書房",
-    "source": "https://api.openbd.jp/v1/get?isbn=9784480075093"
+    "source": "https://www.chikumashobo.co.jp/product/9784480075093/",
+    "rights_url": "https://www.chikumashobo.co.jp/contact/",
+    "conditions": "出版社公式サイトで事前申請なしの書影利用を確認。本紹介に公式原画像を加工せず、書名・著者名・出版社名とともに掲載。",
+    "checked": "2026-12-29",
+    "sha256": "26ae00d93ed2a9ac00a08cf1097a8395ab1dfb7460003e55a39d19ee9049afb9",
+    "width": 735,
+    "height": 1200
   },
   "consumption": {
     "credit": "貞包英之",

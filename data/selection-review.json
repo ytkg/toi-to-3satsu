@@ -1196,5 +1196,189 @@
     ],
     "reason": "対話をデザインするは会話の場づくりに役立つが、ここでは会話をうまく成立させる方法より、関係の違いそのものを考える人間関係の研究が直接的。心理学と友だちの多様な関係を描く小説を残す。",
     "reviewed": "2026-12-29"
+  },
+  "022": {
+    "before": [
+      "isbn-9784762832888",
+      "chat",
+      "c-listen"
+    ],
+    "after": [
+      "isbn-9784762832888",
+      "chat",
+      "c-listen"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762832888",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762832888",
+      "https://www.chikumashobo.co.jp/product/9784480075093/",
+      "https://www.chikumashobo.co.jp/product/9784480096685/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784762801679"
+    ],
+    "reason": "人間関係のルールとスキルは友人関係の違いを考える候補だが、返事のない状況に意味を付けてしまう心の働き、聞いてもらう側の孤独、発話を待つ側の沈黙という既存三冊の異なる立場が直接的。聞く技術 聞いてもらう技術の書影は出版社公式原画像に更新した。",
+    "reviewed": "2026-12-29"
+  },
+  "friendship-inherited-joke": {
+    "before": [
+      "body",
+      "isbn-9784480685001",
+      "isbn-9784326299430"
+    ],
+    "after": [
+      "body",
+      "isbn-9784480685001",
+      "isbn-9784326299430"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/352681/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/352681/",
+      "https://www.chikumashobo.co.jp/product/9784480685001/",
+      "https://www.hanmoto.com/bd/isbn/9784326299430"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784788516113"
+    ],
+    "reason": "温又柔の日本語と出自についての随筆も検討したが、英国の学校で多様な生徒が暮らす記録、聞き手ではなく話し手が伝え方を変える日本語の実践、参加者が新たな共通の物語をつくる対話の場という三方向は、内輪の前提を問い直すために適切。",
+    "reviewed": "2026-12-29"
+  },
+  "apology-before-explanation": {
+    "before": [
+      "c-listen",
+      "pd-error",
+      "isbn-9784762832888"
+    ],
+    "after": [
+      "c-listen",
+      "pd-error",
+      "isbn-9784762832888"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480096685/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480096685/",
+      "https://www.chikumashobo.co.jp/product/9784480072351/",
+      "https://www.hanmoto.com/bd/isbn/9784762832888"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480072290/"
+    ],
+    "reason": "対話をデザインするは話し合う場の構成を考える候補。ここでは先に相手の話を聴き終えること、失敗の原因は別途説明できること、双方の解釈が異なることを扱う既存三冊が、謝罪と原因説明の順番に具体的につながる。",
+    "reviewed": "2026-12-29"
+  },
+  "048": {
+    "before": [
+      "b-not-angry",
+      "isbn-9784480077271",
+      "isbn-9784750323978"
+    ],
+    "after": [
+      "b-not-angry",
+      "isbn-9784480077271",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440785/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440785/",
+      "https://www.chikumashobo.co.jp/product/9784480077271/",
+      "https://www.hanmoto.com/bd/isbn/9784750323978"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784788516113"
+    ],
+    "reason": "温又柔の随筆では言語と出自の関係を考えられるが、一つの言い回しに込める不満、英語の形容詞のニュアンス、助詞や省略から捉える心と言葉の仕組みという三冊で、感情の再解釈を日常会話と外国語にまたがって考えられる。",
+    "reviewed": "2026-12-29"
+  },
+  "borrowed-expression-in-texts": {
+    "before": [
+      "isbn-9784865280418",
+      "isbn-9784480685582",
+      "isbn-9784480513311"
+    ],
+    "after": [
+      "isbn-9784865280418",
+      "isbn-9784480685582",
+      "isbn-9784480513311"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "https://www.chikumashobo.co.jp/product/9784480685582/",
+      "https://www.chikumashobo.co.jp/product/9784480513311/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784788516113"
+    ],
+    "reason": "温又柔の随筆も複数言語の間にある言葉の選び方を考えられる。ただし片岡の日本語と英語の用例、言語の維持・消失の研究、実際の使用に基づく英語の習得という三冊は、他者の言い回しだけを別の場へ持ち出すと伝わらない意味を具体的に捉えられる。",
+    "reviewed": "2026-12-29"
+  },
+  "quotation-in-someone-elses-mouth": {
+    "before": [
+      "b-translation",
+      "pb50-creative-reread",
+      "isbn-9784750323978"
+    ],
+    "after": [
+      "b-translation",
+      "pb50-creative-reread",
+      "isbn-9784750323978"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480683236/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/",
+      "https://www.chikumashobo.co.jp/product/9784480816825/",
+      "https://www.hanmoto.com/bd/isbn/9784750323978"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784845920334"
+    ],
+    "reason": "文体の舵をとれは視点や省略を扱う実作の候補だが、翻訳で言葉の使われ方を確かめ、再読で前後の文脈へ戻り、言語学から意味が成り立つ仕組みを捉える三冊の方が、一節を切り出したときの誤読防止に対応する。",
+    "reviewed": "2026-12-29"
+  },
+  "honest-words-without-story": {
+    "before": [
+      "isbn-9784480512635",
+      "isbn-9784845920334",
+      "isbn-9784480684271"
+    ],
+    "after": [
+      "isbn-9784480512635",
+      "isbn-9784845920334",
+      "isbn-9784480684271"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480512635/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480512635/",
+      "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "https://www.chikumashobo.co.jp/product/9784480684271/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784750323978"
+    ],
+    "reason": "こころとことばは意味と心の働きという別の視点を与えるが、文章の機能、小説の視点と語り方、物語の成立を扱う三冊は、事実を読みやすく整えることと出来事を創作することの境界を考える構成なので保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "outline-as-promise": {
+    "before": [
+      "pb50-many-reading",
+      "isbn-9784480440679",
+      "isbn-9784910108117"
+    ],
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784480440679",
+      "isbn-9784910108117"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480688071/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480688071/",
+      "https://www.chikumashobo.co.jp/product/9784480440679/",
+      "https://www.hanmoto.com/bd/isbn/9784910108117"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "再読だけが創造的な読書術であるは読後に本と向き合う点で参考になるが、目次から読み始める時の期待には多読による連想、草森の幅広い題材の配列、管の書評・読書論が並ぶ一冊という三つの具体例がより直接的。",
+    "reviewed": "2026-12-29"
   }
 }
