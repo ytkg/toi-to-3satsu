@@ -1790,5 +1790,235 @@
     ],
     "reason": "偶然の出会いを活かす職業選択の考え方から、実際に転職を重ねた人が経験をどう意味づけるかの研究へ替える。選んだ後に引き受けるという問いにより直接的で、自分で決める物語・モンテーニュ論と異なる実証的な視点を加える。",
     "reviewed": "2026-12-29"
+  },
+  "003": {
+    "before": [
+      "minimal",
+      "isbn-9784910512266",
+      "give"
+    ],
+    "after": [
+      "minimal",
+      "isbn-9784910512266",
+      "give"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480435743/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480435743/",
+      "https://www.hanmoto.com/bd/isbn/9784910512266",
+      "https://api.openbd.jp/v1/get?isbn=9784480091994"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "reason": "片づけを働きかける本を社会学的に調べる『日常に侵入する自己啓発』も、何を残すかの判断を問い直す候補。既存は物を減らす本人の体験、少しずつ片づける具体的な手順、受け取った物に伴う人との関係という三つの異なる視点で、手放す瞬間に自分の価値観が表れる問いを直接考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "005": {
+    "before": [
+      "a-soup-road",
+      "a-chopsticks",
+      "isbn-9784540201141"
+    ],
+    "after": [
+      "a-soup-road",
+      "a-chopsticks",
+      "isbn-9784540201141"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/610950/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/610950/",
+      "https://www.chikumashobo.co.jp/product/9784480438256/",
+      "https://www.hanmoto.com/bd/isbn/9784540201141"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/136351/"
+    ],
+    "reason": "季節と反復を茶道から考える『日日是好日』も候補だが、毎日の献立そのものが問われている。既存の家庭料理論、箸を持つ日常の随筆、食事を作ってきた記憶とレシピの三冊を保持する。同じ献立でも具材・季節・人との関係が変わることを具体的に読める。",
+    "reviewed": "2026-12-29"
+  },
+  "042": {
+    "before": [
+      "ub-fashion",
+      "b-translation",
+      "isbn-9784845923151"
+    ],
+    "after": [
+      "ub-fashion",
+      "b-translation",
+      "isbn-9784845923151"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480684936/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480684936/",
+      "https://www.chikumashobo.co.jp/product/9784480683236/",
+      "https://www.hanmoto.com/bd/isbn/9784845923151"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480077271/"
+    ],
+    "reason": "『形容詞がわかれば英語がわかる』は性質を具体的に言葉にする候補。既存の服をめぐる文化的な意味、翻訳で異なる言葉を持つ他者へ伝える工夫、文学を分析する読書術は、好みを例として見せ、相手に伝わる形にし、具体的な一文を選ぶ三つの手段を示しており、問いの幅を狭めないよう維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "096": {
+    "before": [
+      "c-own-work",
+      "isbn-9784911191019",
+      "house"
+    ],
+    "after": [
+      "c-own-work",
+      "isbn-9784911191019",
+      "house"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480425577/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480425577/",
+      "https://www.hanmoto.com/bd/isbn/9784911191019",
+      "https://www.shinchosha.co.jp/book/429903/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480424129/"
+    ],
+    "reason": "役割を減らして自由を取り戻す『人生を〈半分〉降りる』も生活を変える問いの候補。既存は仕事の根にある価値、五人の女性の暮らしの基準、住み手を変えながら家の関係を守る小説で、仕事・個人の生活・場所の何を残したいかを異なる角度で可視化できるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "camera-alone-or-with": {
+    "before": [
+      "isbn-9784000245517",
+      "ua-daywalk",
+      "uc-drains"
+    ],
+    "after": [
+      "isbn-9784000245517",
+      "ua-daywalk",
+      "uc-drains"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784000245517",
+      "https://www.shinchosha.co.jp/book/105831/",
+      "https://www.chikumashobo.co.jp/product/9784480434814/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684974/"
+    ],
+    "reason": "『フィールドワークってなんだろう』では観察する人が何を見るかを考えられるが、既存は写真の制作と記憶、散歩の日常、地上の痕跡を探す暗渠散歩。撮る準備をする場合と偶然見つける場合の違いを、実際に写真や歩行を扱う本がより具体的に示すため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "equal-split-after-order": {
+    "before": [
+      "give",
+      "isbn-9784901908368",
+      "c-dialogue"
+    ],
+    "after": [
+      "give",
+      "isbn-9784901908368",
+      "c-dialogue"
+    ],
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480091994",
+    "sources": [
+      "https://api.openbd.jp/v1/get?isbn=9784480091994",
+      "https://www.hanmoto.com/bd/isbn/9784901908368",
+      "https://www.chikumashobo.co.jp/product/9784480072290/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784762801679"
+    ],
+    "reason": "『人間関係のルールとスキル』も暗黙の了解が関係を形づくる候補。既存は贈与交換の義務と返礼を考える人類学、対人関係の繰り返す反応を見る交流分析、互いの関心から話す対話論で、金額と関係を区別した上で予算の話をどの時点で共有するかを読めるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "date-on-backside": {
+    "before": [
+      "isbn-9784000245517",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "after": [
+      "isbn-9784000245517",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784000245517",
+      "https://www.shinchosha.co.jp/book/591003/",
+      "https://www.shinchosha.co.jp/book/355361/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910947037"
+    ],
+    "reason": "写真と日記である『長い間』も日時と家族の記憶を結ぶ有力な題材だが、既存は写真作品を記憶と結ぶ随筆、感覚をきっかけに過去が戻る小説、家族の記憶を他者の語りでたどる本。それぞれ写真に付ける情報・情報以外に残る記憶・誰に尋ねるかという異なる手がかりを扱うため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "temporary-house-rule": {
+    "before": [
+      "pd-spin",
+      "pa-housework",
+      "isbn-9784491053936"
+    ],
+    "after": [
+      "pd-spin",
+      "pa-housework",
+      "isbn-9784491053936"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/136063/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/136063/",
+      "https://www.shinchosha.co.jp/book/313872/",
+      "https://www.hanmoto.com/bd/isbn/9784491053936"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "reason": "片づけの本に表れる自己啓発を論じる『日常に侵入する自己啓発』も家庭内の規範を考える候補だが、既存の生活の変化を描く小説、刻々と変わる家事を扱う随筆、親子の約束を話して試す実践書は、仮の規則が定着する場面と見直す契機を生活そのものから具体的に示すので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "ask-in-another-language": {
+    "before": [
+      "isbn-9784480684141",
+      "isbn-9784480685001",
+      "isbn-9784480513311"
+    ],
+    "after": [
+      "isbn-9784480684141",
+      "isbn-9784480685001",
+      "isbn-9784480513311"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480684141/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480684141/",
+      "https://www.chikumashobo.co.jp/product/9784480685001/",
+      "https://www.chikumashobo.co.jp/product/9784480513311/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/"
+    ],
+    "reason": "翻訳論も単語の正しさと相手に届く表現の違いを示す候補。ただし外国語を実際に学ぶ方法、相手の言語力に配慮したやさしい日本語、読む・話す等の練習を区別する英語習得論は、助けを求める側と受け取る側の双方がその場で使える言葉を探す問いに直接つながるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "friend-as-emergency-contact": {
+    "before": [
+      "isbn-9784861871139",
+      "isbn-9784480077394",
+      "isbn-9784480684981"
+    ],
+    "after": [
+      "isbn-9784861871139",
+      "isbn-9784480077394",
+      "isbn-9784480684981"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784861871139",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784861871139",
+      "https://www.chikumashobo.co.jp/product/9784480077394/",
+      "https://www.chikumashobo.co.jp/product/9784480684981/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784004320012"
+    ],
+    "reason": "『ケアの倫理』は支援する人とされる人の責任を考える候補。既存の親密圏とケア労働の研究、独居高齢者の住まいのルポ、孤独を否定せず社会の孤立を考える本は、親族に限らない緊急連絡先という具体的な制度と関係を、社会的条件・住む場所・友人との距離から捉えるため維持する。",
+    "reviewed": "2026-12-29"
   }
 }
