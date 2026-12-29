@@ -1629,5 +1629,166 @@
     ],
     "reason": "『自分の時間へ』は本と記憶を共にすることを考えるより広い候補。既存の積読の技術、十六年にわたる書評の集成、本を巡る書評・読書論集は、未読・再読・他者との本の関係をそれぞれ扱い、本を所有する価値を読了だけで決めないという問いに直接結びつく。",
     "reviewed": "2026-12-29"
+  },
+  "family-door-keys": {
+    "before": [
+      "house",
+      "isbn-9784901908368",
+      "isbn-9784480077394"
+    ],
+    "after": [
+      "house",
+      "isbn-9784901908368",
+      "isbn-9784480077394"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/429903/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/429903/",
+      "https://www.hanmoto.com/bd/isbn/9784901908368",
+      "https://www.chikumashobo.co.jp/product/9784480077394/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440488/"
+    ],
+    "reason": "『人間関係を半分降りる』も距離を取り直す候補だが、既存は別人の家を任される物語、会話で期待を確かめる交流分析、独居の住まいと最期を取材したルポを組み合わせており、合鍵の意味を訪問・約束・支援の異なる面から読めるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "friendship-host-signup": {
+    "before": [
+      "isbn-9784326299430",
+      "ud-less-life",
+      "ud-kitchen"
+    ],
+    "after": [
+      "isbn-9784326299430",
+      "ud-less-life",
+      "ud-kitchen"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784326299430",
+      "https://www.chikumashobo.co.jp/product/9784480424129/",
+      "https://www.shinchosha.co.jp/book/135913/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784762801679"
+    ],
+    "reason": "長期の人間関係にある暗黙のルールを論じる『人間関係のルールとスキル』も候補。既存の対話の場づくり、引き受ける役割の再配分、血縁の外で居場所をつくる小説は当番を交代するという具体的な問いを場・負担・迎え入れる関係の側から考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "first-job-introduction": {
+    "before": [
+      "isbn-9784480440778",
+      "isbn-9784480684127",
+      "isbn-9784534058553"
+    ],
+    "after": [
+      "isbn-9784480440778",
+      "b-old-new-work",
+      "isbn-9784534058553"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440778/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440778/",
+      "https://www.shinchosha.co.jp/book/105181/",
+      "https://www.hanmoto.com/bd/isbn/9784534058553"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684127/"
+    ],
+    "reason": "日本社会の国際比較より、小さな出版社の仕事を当事者が語る随筆のほうが、肩書には収まらない実際の働き方を説明する問いに直結する。対談と職場の具体的な課題を扱う二冊は保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "old-label-in-drawer": {
+    "before": [
+      "ub-renaissance",
+      "isbn-9784910512266",
+      "minimal"
+    ],
+    "after": [
+      "isbn-9784326653935",
+      "isbn-9784910512266",
+      "minimal"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784326653935",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784326653935",
+      "https://www.hanmoto.com/bd/isbn/9784910512266",
+      "https://www.chikumashobo.co.jp/product/9784480435743/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480074744/"
+    ],
+    "reason": "情報分類の歴史より、片づけと自己啓発の関係を分析する研究が収納という具体的な問いに近い。実用的な片づけと物を減らす体験に、整理という行為そのものを問い直す視点を加える。",
+    "reviewed": "2026-12-29"
+  },
+  "bad-day-words": {
+    "before": [
+      "isbn-9784480440730",
+      "isbn-9784006023720",
+      "isbn-9784480440327"
+    ],
+    "after": [
+      "chat",
+      "isbn-9784006023720",
+      "isbn-9784480440327"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480075093/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480075093/",
+      "https://www.hanmoto.com/bd/isbn/9784006023720",
+      "https://www.chikumashobo.co.jp/product/9784480440327/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440730/"
+    ],
+    "reason": "道化を演じる主人公の小説よりも、聞くことと聞いてもらうことを直接論じる本を選ぶ。一度答えた言葉を覆しても聞いてもらえる関係の問いに直接対応する。既存の聞く側と聞かれる側を考える本、説明を強いない小説と合わせる。",
+    "reviewed": "2026-12-29"
+  },
+  "dictionary-entry-example": {
+    "before": [
+      "writing-reader",
+      "isbn-9784865280418",
+      "isbn-9784480513311"
+    ],
+    "after": [
+      "b-translation",
+      "isbn-9784865280418",
+      "isbn-9784480513311"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480683236/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/",
+      "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "https://www.chikumashobo.co.jp/product/9784480513311/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480917430/"
+    ],
+    "reason": "多様な文章を読む読本から、語が具体的な文脈でどう働くかを考える翻訳論に替える。語学エッセイ・英語学習の実践と合わせて、用例が定義に加える情報を三つの角度から考える。",
+    "reviewed": "2026-12-29"
+  },
+  "097": {
+    "before": [
+      "c-unplanned",
+      "c-witch",
+      "isbn-9784622096955"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "c-witch",
+      "isbn-9784622096955"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762830525",
+      "https://www.shinchosha.co.jp/book/125332/",
+      "https://www.hanmoto.com/bd/isbn/9784622096955"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480685391/"
+    ],
+    "reason": "偶然の出会いを活かす職業選択の考え方から、実際に転職を重ねた人が経験をどう意味づけるかの研究へ替える。選んだ後に引き受けるという問いにより直接的で、自分で決める物語・モンテーニュ論と異なる実証的な視点を加える。",
+    "reviewed": "2026-12-29"
   }
 }
