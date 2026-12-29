@@ -3198,5 +3198,35 @@
     "sha256": "de03a017c0401e792779f41e055b0eb972b02ec74c89c2c846b3729a680a6d7f",
     "width": 200,
     "height": 284
+  },
+  "isbn-9784480441096": {
+    "credit": "谷川嘉浩 著／朱喜哲 著／杉谷和哉 著／三宅香帆 解説『増補 ネガティヴ・ケイパビリティで生きる 答えを急がず立ち止まる力』（筑摩書房刊）",
+    "evidence": "https://www.chikumashobo.co.jp/contact/",
+    "file": "9784480441096.jpg",
+    "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441096.jpg",
+    "publisher": "筑摩書房",
+    "source": "https://www.chikumashobo.co.jp/product/9784480441096/",
+    "review_status": "allowed-book-introduction",
+    "checked": "2026-12-29",
+    "rights_url": "https://www.chikumashobo.co.jp/contact/",
+    "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+    "sha256": "8ffee99f2f3fd13125c3dd7ed335d2ecc94b26c3b050c56f4f427a532cac46ac",
+    "width": 852,
+    "height": 1200
+  },
+  "isbn-9784864124508": {
+    "credit": "高岡里衣『子どもでいられなかったわたしたちへ ヤングケアラー「その後」を生きる』（子どもの未来社刊）",
+    "evidence": "https://www.hanmoto.com/bd/isbn/9784864124508",
+    "file": "9784864124508.jpg",
+    "image": "https://img.hanmoto.com/bd/img/9784864124508_600.jpg?lastupdated=2026-02-03T13%3A50%3A50%2B09%3A00",
+    "publisher": "子どもの未来社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864124508",
+    "review_status": "allowed-book-introduction",
+    "checked": "2026-12-29",
+    "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+    "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+    "sha256": "2bc9736f2bf58079f93850eb1a12b797625ffdbe1ad157517298c3d083387fb0",
+    "width": 600,
+    "height": 875
   }
 }

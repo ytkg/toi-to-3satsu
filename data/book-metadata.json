@@ -1923,5 +1923,19 @@
     "published": "1992-05-03",
     "pages": 392,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784762801679"
+  },
+  "isbn-9784480441096": {
+    "isbn": "9784480441096",
+    "format": "ちくま文庫",
+    "published": "2026-06-10",
+    "pages": 432,
+    "pages_source": "https://www.chikumashobo.co.jp/product/9784480441096/"
+  },
+  "isbn-9784864124508": {
+    "isbn": "9784864124508",
+    "format": "単行本",
+    "published": "2025-11-25",
+    "pages": 248,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784864124508"
   }
 }

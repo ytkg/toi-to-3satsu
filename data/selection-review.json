@@ -3216,5 +3216,101 @@
     ],
     "reason": "『本をたがやす』は年月を経て本に出会い直す読書随筆として候補。既存三冊は言葉が人の中に残る物語、幼い時の読書で強く印象に残った場面を再読する漫画、童謡や紙芝居の記憶をもとに創作する絵本作家の文章で、筋を忘れても残る言葉・絵・声を異なる形で考えられるため維持する。",
     "reviewed": "2026-12-29"
+  },
+  "101": {
+    "before": [
+      "isbn-9784480685599",
+      "isbn-9784866678375",
+      "isbn-9784788516182"
+    ],
+    "after": [
+      "isbn-9784480441096",
+      "isbn-9784762830525",
+      "isbn-9784788516182"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480441096/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480441096/",
+      "https://www.hanmoto.com/bd/isbn/9784762830525",
+      "https://www.hanmoto.com/bd/isbn/9784788516182"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480685599/",
+      "https://www.hanmoto.com/bd/isbn/9784866678375"
+    ],
+    "reason": "進路選択と迷いの整理を扱う二冊から、結論を急がず問いを保つ哲学の鼎談、転職経験者が実際に経験の意味を組み立て直す質的研究へ替える。決めた後の迷いそのものを、結論への態度・後年の実例・判断条件の認知科学の三面から考えられるようにする。",
+    "reviewed": "2026-12-29"
+  },
+  "sharing-choice-with-future": {
+    "before": [
+      "isbn-9784788516182",
+      "isbn-9784480684387",
+      "e-life-map"
+    ],
+    "after": [
+      "isbn-9784788516182",
+      "isbn-9784480441096",
+      "ud-reflection"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784788516182",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784788516182",
+      "https://www.chikumashobo.co.jp/product/9784480441096/",
+      "https://www.chikumashobo.co.jp/product/9784480077172/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684387/",
+      "https://www.chikumashobo.co.jp/product/9784480864833/"
+    ],
+    "reason": "若者の進路の選び直しを扱う本と人生を地図にする本に代え、判断の不確かさを残すことを論じる鼎談と自分の考えを吟味する哲学書を組み合わせる。将来の自分が考えを変えたとき、そのことを失敗とせず検討できる構成にし、選択肢の仕組みを扱う認知科学は維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "care-is-not-a-debt": {
+    "before": [
+      "c-carers",
+      "isbn-9784787235022",
+      "ud-letters-family"
+    ],
+    "after": [
+      "isbn-9784864124508",
+      "under",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784864124508",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784864124508",
+      "https://www.hanmoto.com/bd/isbn/9784004320012",
+      "https://www.shinchosha.co.jp/book/355361/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684240/",
+      "https://www.hanmoto.com/bd/isbn/9784787235022"
+    ],
+    "reason": "ヤングケアラーの一般的な入門書と家族のケアを国際比較する研究に代え、介護が終わった後に人生を再構築した当事者の手記と、支え合う関係の倫理を扱う本を選ぶ。世話の役割をいつまでも返礼として引き受ける必要があるか、個人の経験と倫理の両方から考えるため。家族の料理を次の世代へ渡す記録は維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "care-weekday-number": {
+    "before": [
+      "c-carers",
+      "under",
+      "isbn-9784811807157"
+    ],
+    "after": [
+      "isbn-9784864124508",
+      "under",
+      "isbn-9784911495001"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784864124508",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784864124508",
+      "https://www.hanmoto.com/bd/isbn/9784004320012",
+      "https://www.hanmoto.com/bd/isbn/9784911495001"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684240/",
+      "https://www.hanmoto.com/bd/isbn/9784811807157"
+    ],
+    "reason": "ヤングケアラーに関する一般的な説明から、長期介護と日常の学業・労働を両立してきた本人の記録へ替える。地域活動の記録に代わり、福祉の現場で本人の生活を支える具体的工夫を扱う新しい取材記を選び、助けを頼む本人の時間と継続できる支援を考える構成を具体化する。ケアの倫理は維持する。",
+    "reviewed": "2026-12-29"
   }
 }
