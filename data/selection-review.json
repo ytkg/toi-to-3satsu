@@ -2595,5 +2595,350 @@
     ],
     "reason": "『人間関係を半分降りる』も家族と距離を取ることを考える候補だが、既存の母娘の異なる語り、母が記した日記と娘の記憶、親密さとケア労働を捉え直す研究は、親を訪ねる動機を義務だけで考えないよう、親子の見え方・記憶・社会的関係の三面を保つため維持する。",
     "reviewed": "2026-12-29"
+  },
+  "017": {
+    "before": [
+      "c-teach",
+      "isbn-9784480684912",
+      "isbn-9784875025924"
+    ],
+    "after": [
+      "ub-toyota-shopfloor",
+      "isbn-9784480684912",
+      "isbn-9784875025924"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/610768/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/610768/",
+      "https://www.chikumashobo.co.jp/product/9784480684912/",
+      "https://www.hanmoto.com/bd/isbn/9784875025924"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480430533/"
+    ],
+    "reason": "一般的な説明の組み立てを扱う教授法の本に代え、職場で人を育てる場面まで具体的に扱う現場の取材記を選ぶ。学び方の多様性を問う人類学・師弟による工芸の伝承と、現代の職場の実例が補い合う。比較した元の紙版は通常4～5日以内に発送と表示され、直接在庫ありとは確認できなかった。",
+    "reviewed": "2026-12-29"
+  },
+  "049": {
+    "before": [
+      "isbn-9784480513779",
+      "isbn-9784845923151",
+      "isbn-9784480441140"
+    ],
+    "after": [
+      "isbn-9784480513779",
+      "isbn-9784845923151",
+      "isbn-9784480441140"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480513779/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480513779/",
+      "https://www.hanmoto.com/bd/isbn/9784845923151",
+      "https://www.chikumashobo.co.jp/product/9784480441140/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784845920334"
+    ],
+    "reason": "『文体の舵をとれ』も書かない情報を含む文章の組み立てを学ぶ候補。既存はフローベールの細部を読む批評、叙述や視点から作品を読む実践、全てを説明しないトレヴァーの短編で、書かなかった一文の働きを実際の小説と分析の両方から読めるので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "077": {
+    "before": [
+      "isbn-9784863111349",
+      "uc-rain-people",
+      "meal"
+    ],
+    "after": [
+      "isbn-9784863111349",
+      "uc-rain-people",
+      "meal"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784863111349",
+      "https://www.shinchosha.co.jp/book/336215/",
+      "https://www.shinchosha.co.jp/book/136351/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784781417370"
+    ],
+    "reason": "『俳句日記2024 花信草信』も天気と季節を表す言葉の候補だが、既存は雨が残す痕跡を撮影した写真集、雨そのものへの科学的関心を持つ研究者の小説、茶道の稽古で季節を受け取る随筆。見る・調べる・身体で感じる三つの方法から雨の日の喜びを考えられるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "reading-final-scene-twice": {
+    "before": [
+      "isbn-9784480440099",
+      "isbn-9784910108285",
+      "isbn-9784480684271"
+    ],
+    "after": [
+      "isbn-9784480440099",
+      "isbn-9784910108285",
+      "isbn-9784480684271"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440099/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440099/",
+      "https://www.hanmoto.com/bd/isbn/9784910108285",
+      "https://www.chikumashobo.co.jp/product/9784480684271/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "『再読だけが創造的な読書術である』も読み返す意味を考えるが、既存は作者の解説が添わる少女漫画、読者が年月とともに変化する読書随筆、架空の町で物語について考える作品で、伏線を知った後の描写・感情・人物の見え方を異なる形式から考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "remembered-by-someone-else": {
+    "before": [
+      "isbn-9784991417306",
+      "ud-single-child",
+      "train"
+    ],
+    "after": [
+      "isbn-9784991417306",
+      "ud-single-child",
+      "train"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784991417306",
+      "https://www.shinchosha.co.jp/book/134936/",
+      "https://api.openbd.jp/v1/get?isbn=9784480816832"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784907349363"
+    ],
+    "reason": "『記憶の小舟』も家族の過去を今の言葉で書く候補だが、既存は祖母の戦時体験を起点に多数の人が自分の同じ日付を記す本、団地で育った二人の小説、他者が東京での生活を語る聞き書き。体験していない記憶を受け継ぐことと複数の立場で思い出すことの違いが具体的なため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "voice-on-the-page": {
+    "before": [
+      "isbn-9784534059857",
+      "isbn-9784480512680",
+      "isbn-9784480685261"
+    ],
+    "after": [
+      "isbn-9784534059857",
+      "isbn-9784480512680",
+      "isbn-9784480685261"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784534059857",
+      "https://www.chikumashobo.co.jp/product/9784480512680/",
+      "https://www.chikumashobo.co.jp/product/9784480685261/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/"
+    ],
+    "reason": "『翻訳ってなんだろう？』も文の受け取られ方が変わる候補だが、既存はチャットで伝わらない調子を補う実務書、声がなくても響きを感じる中国詩、読み手の知識や視点を考える文章論で、声の情報を文字に渡す工夫と読む人が補う気持ちを区別できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "hidden-detail-that-matters": {
+    "before": [
+      "b-eccentric-art",
+      "b-novelist",
+      "isbn-9784000245517"
+    ],
+    "after": [
+      "b-eccentric-art",
+      "b-novelist",
+      "isbn-9784000245517"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480089090/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480089090/",
+      "https://www.shinchosha.co.jp/book/100169/",
+      "https://www.hanmoto.com/bd/isbn/9784000245517"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784845923151"
+    ],
+    "reason": "『創作者のための読書術』は表現の細部を意識する候補だが、既存は絵の小さな描写に特徴を見いだす絵画論、書き手が積み重ねる仕事を語る小説家の随筆、写真に対象との出会いを残す美術家の文章という三つの創作実践。受け手に見えにくい工夫の価値を具体的に比較できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "taste-name-journey": {
+    "before": [
+      "pa-localtaste",
+      "isbn-9784540251245",
+      "isbn-9784480075628"
+    ],
+    "after": [
+      "pa-localtaste",
+      "isbn-9784540251245",
+      "isbn-9784480075628"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/306474/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/306474/",
+      "https://www.hanmoto.com/bd/isbn/9784540251245",
+      "https://www.chikumashobo.co.jp/product/9784480075628/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "reason": "『昔の道具で郷土ごはん』も調理と土地の文化を知る候補。既存は各地の暮らしと味覚の取材、土地の食事・農業・風景をめぐる対話、酒とその歴史や文化を語る本で、由来を後で知ることで再び味わったときの感覚がどう変わるかを複数の飲食場面から考えられるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "save-the-clean-towel": {
+    "before": [
+      "pa-housework",
+      "isbn-9784781618883",
+      "pa-table-night"
+    ],
+    "after": [
+      "pa-housework",
+      "isbn-9784781618883",
+      "pa-table-night"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/313872/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/313872/",
+      "https://www.eastpress.co.jp/goods/detail/9784781618883",
+      "https://www.shinchosha.co.jp/book/105839/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784326653935"
+    ],
+    "reason": "片づけの言説を調べる『日常に侵入する自己啓発』も順序にこだわる背景の候補だが、既存は日常家事の細かな過程、清潔と秩序が自由に及ぼす影響、食卓を囲んだ記憶の随筆。順を守る実用、規範の強さ、家族から受け継いだ習慣を区別できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "where-to-eat-alone": {
+    "before": [
+      "ud-kitchen",
+      "isbn-9784909394941",
+      "isbn-9784594099848"
+    ],
+    "after": [
+      "ud-kitchen",
+      "isbn-9784909394941",
+      "isbn-9784594099848"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/135913/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/135913/",
+      "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "https://www.hanmoto.com/bd/isbn/9784594099848"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/610950/"
+    ],
+    "reason": "『一汁一菜でよいと至るまで』も食事を構えず食べる候補。既存は台所が居場所となる小説、その日手に入る素材から料理を組み立てる随筆、一人で食べる喜びを漫画や随筆で語るアンソロジーで、場所と形式にとらわれない食べ方を考える今回の問いにより直接対応するため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "care-dropped-off-kit": {
+    "before": [
+      "isbn-9784540251245",
+      "ua-utensils",
+      "pa-housework"
+    ],
+    "after": [
+      "isbn-9784540251245",
+      "ua-utensils",
+      "pa-housework"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540251245",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784540251245",
+      "https://www.shinchosha.co.jp/book/602197/",
+      "https://www.shinchosha.co.jp/book/313872/"
+    ],
+    "compared": [
+      "https://api.openbd.jp/v1/get?isbn=9784480091994"
+    ],
+    "reason": "『贈与論』は受け取ることで返す義務が生まれる仕組みを考える候補。ただし既存は食を届ける関係の往復書簡、長く使う道具を選ぶ実践、家事の細かな負担を扱う随筆で、容器の返却を求めないことの具体的な意味を相手の手間・道具・家事から捉える構成のため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "learn-with-wrong-tool": {
+    "before": [
+      "isbn-9784540212314",
+      "isbn-9784480513397",
+      "isbn-9784480440136"
+    ],
+    "after": [
+      "isbn-9784540212314",
+      "isbn-9784480513397",
+      "isbn-9784480440136"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540212314",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784540212314",
+      "https://www.chikumashobo.co.jp/product/9784480513397/",
+      "https://www.chikumashobo.co.jp/product/9784480440136/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784875025924"
+    ],
+    "reason": "『七人の女性伝統工芸士』も身体に技を伝える候補だが、既存は昔の調理道具を実際に使う経験、日常のロウソクから現象を学ぶ講義、着こなしや絵を自由に楽しむ随筆で、代わりの道具を使うことで手順・原理・表現の目的が浮かぶ三つの具体例になるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "why-call-it-practice": {
+    "before": [
+      "isbn-9784480075598",
+      "ub-evening-drink",
+      "isbn-9784480439291"
+    ],
+    "after": [
+      "isbn-9784480075598",
+      "ub-evening-drink",
+      "isbn-9784480439291"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480075598/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480075598/",
+      "https://www.chikumashobo.co.jp/product/9784480512161/",
+      "https://www.chikumashobo.co.jp/product/9784480439291/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480424129/"
+    ],
+    "reason": "『人生を〈半分〉降りる』は効率や役割から距離を取る候補。既存のゴルフの練習と上達に関する本、家庭で晩酌を楽しむ習慣をたどる本、うまくいくことだけを人生の基準にしないエッセイは、上達を目的とする趣味と成果を求めない繰り返しの双方から問いを考えられるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "sounds-before-meanings": {
+    "before": [
+      "isbn-9784480513458",
+      "isbn-9784480512680",
+      "isbn-9784774407715"
+    ],
+    "after": [
+      "isbn-9784480513458",
+      "isbn-9784480512680",
+      "isbn-9784774407715"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480513458/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480513458/",
+      "https://www.chikumashobo.co.jp/product/9784480512680/",
+      "https://www.hanmoto.com/bd/isbn/9784774407715"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/"
+    ],
+    "reason": "『翻訳ってなんだろう？』も意味と響きを伝える技術を考える候補だが、既存の英語の歴史、古典漢詩の原文・書き下し等、絵本や詩の創作経験は、意味を知る前に言葉と出会うときの音やリズムの違いに、言語の歴史・詩の実物・作り手の三つの面から触れられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "plain-language-notice": {
+    "before": [
+      "isbn-9784534059857",
+      "isbn-9784480685261",
+      "isbn-9784480512635"
+    ],
+    "after": [
+      "isbn-9784480685001",
+      "isbn-9784480685261",
+      "isbn-9784480512635"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480685001/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480685001/",
+      "https://www.chikumashobo.co.jp/product/9784480685261/",
+      "https://www.chikumashobo.co.jp/product/9784480512635/"
+    ],
+    "compared": [
+      "https://www.njg.co.jp/book/9784534059857/"
+    ],
+    "reason": "メール・チャット一般のコミュニケーションより、情報を必要とする人にわかりやすい日本語で届けることを具体的に論じる本へ替える。読み手との知識の差を考える文章技術と、文構造の曖昧さを分析する本を残し、対象読者の言語力に応じるという視点を加える。変更前後の紙版在庫と書影を同日確認した。",
+    "reviewed": "2026-12-29"
   }
 }
