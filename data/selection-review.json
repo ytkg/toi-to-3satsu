@@ -2940,5 +2940,281 @@
     ],
     "reason": "メール・チャット一般のコミュニケーションより、情報を必要とする人にわかりやすい日本語で届けることを具体的に論じる本へ替える。読み手との知識の差を考える文章技術と、文構造の曖昧さを分析する本を残し、対象読者の言語力に応じるという視点を加える。変更前後の紙版在庫と書影を同日確認した。",
     "reviewed": "2026-12-29"
+  },
+  "050": {
+    "before": [
+      "never",
+      "isbn-9784910108285",
+      "isbn-9784480440891"
+    ],
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784910108285",
+      "isbn-9784480440891"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480688071/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480688071/",
+      "https://www.hanmoto.com/bd/isbn/9784910108285",
+      "https://www.chikumashobo.co.jp/product/9784480440891/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480837165/"
+    ],
+    "reason": "未読本をどう語るかを論じる本から、自分に合った多読・少読などの読み方を具体的に考える読書論へ替える。読み切れないことの後ろめたさより、どこまで読むかを自分で判断する視点が今回の問いに近い。再読の随筆と積読論は維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "night-shift-clock": {
+    "before": [
+      "ub-evening-drink",
+      "isbn-9784865281385",
+      "pd-sleepless"
+    ],
+    "after": [
+      "ub-evening-drink",
+      "pd-bright-night",
+      "pd-sleepless"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480512161/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480512161/",
+      "https://www.shinchosha.co.jp/book/123736/",
+      "https://www.shinchosha.co.jp/book/610593/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784865281385"
+    ],
+    "reason": "歩行の広い精神史から、夜に働いたりラジオを聴いたりする若者たちを描いた現代日本の小説へ替える。昼夜の違いを夜の仕事・人の関係という具体的な場面から考え、晩酌の歴史と眠れない経験を語る随筆を維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "after-i-dont-know": {
+    "before": [
+      "isbn-9784534059857",
+      "isbn-9784480439659",
+      "isbn-9784480075734"
+    ],
+    "after": [
+      "isbn-9784534059857",
+      "isbn-9784480439659",
+      "c-dialogue"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784534059857",
+      "https://www.chikumashobo.co.jp/product/9784480439659/",
+      "https://www.chikumashobo.co.jp/product/9784480072290/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075734/"
+    ],
+    "reason": "問いの前提を考える哲学講義から、参加者が互いの関心を明確にして対話を進める具体的な考え方へ替える。職場の文章の実践と弱音を言葉にする本は残し、わからないことを共有した後に共に考える関係を主題にした本を加える。",
+    "reviewed": "2026-12-29"
+  },
+  "family-favorite-dish": {
+    "before": [
+      "pa-table-night",
+      "a-eat-together",
+      "isbn-9784491053936"
+    ],
+    "after": [
+      "pa-table-night",
+      "ua-daywalk",
+      "isbn-9784491053936"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105839/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/105839/",
+      "https://www.shinchosha.co.jp/book/105831/",
+      "https://www.hanmoto.com/bd/isbn/9784491053936"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/131134/"
+    ],
+    "reason": "故人との食の思い出をたどる随筆より、身近な好みを人にどう伝えるかという関心が明確な食の随筆を選ぶ。家族の料理を描く短編と、親子で意見を聞き合う実践書と合わせて、好みを変えた本人と周囲の受け取り方を考える。",
+    "reviewed": "2026-12-29"
+  },
+  "shared-grief-anniversary": {
+    "before": [
+      "isbn-9784991417306",
+      "pa-cold-night",
+      "e-forget"
+    ],
+    "after": [
+      "isbn-9784991417306",
+      "pa-cold-night",
+      "isbn-9784907349363"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784991417306",
+      "https://www.shinchosha.co.jp/book/133913/",
+      "https://www.hanmoto.com/bd/isbn/9784907349363"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480842909/"
+    ],
+    "reason": "忘却を知的整理として捉える本より、家族や友人を見送り記憶を呼び戻すことそのものを扱う随筆に替える。多数の人の同じ日付の日記と、犬を亡くした日の小説を維持し、後から語り直す記憶の時期を考える視点を加える。",
+    "reviewed": "2026-12-29"
+  },
+  "nice-choice-twice": {
+    "before": [
+      "ue-reward",
+      "ud-decidable",
+      "isbn-9784781618883"
+    ],
+    "after": [
+      "ue-reward",
+      "isbn-9784842918815",
+      "isbn-9784781618883"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/610969/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/610969/",
+      "https://www.hanmoto.com/bd/isbn/9784842918815",
+      "https://www.eastpress.co.jp/goods/detail/9784781618883"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480062505/"
+    ],
+    "reason": "迷ったときの決断を扱う一般的な本から、自分への評価と周囲との比較が行動に影響する仕組みを考える社会心理学の入門書へ替える。報酬の神経的側面と社会の規範を扱う二冊は残し、褒められたことによって自分の見方が変わるという心理的側面を加える。",
+    "reviewed": "2026-12-29"
+  },
+  "cloud-next-town": {
+    "before": [
+      "uc-rain-people",
+      "isbn-9784863111349",
+      "isbn-9784480684226"
+    ],
+    "after": [
+      "uc-rain-people",
+      "isbn-9784863111349",
+      "isbn-9784480684974"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/336215/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/336215/",
+      "https://www.hanmoto.com/bd/isbn/9784863111349",
+      "https://www.chikumashobo.co.jp/product/9784480684974/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684226/"
+    ],
+    "reason": "地球の形成や生命の長い歴史を扱う本では雨の分布についての問いとの距離があるため、他者の話を聞いて自分の見え方を問い直すフィールドワークの本に替える。雨を科学的に観察する人物の小説と雨が残す形を写す写真集は維持し、他の場所の人の情報から考え直す視点を加える。",
+    "reviewed": "2026-12-29"
+  },
+  "feedback-right-away": {
+    "before": [
+      "isbn-9784762833168",
+      "isbn-9784480441065",
+      "isbn-9784480439659"
+    ],
+    "after": [
+      "isbn-9784762833168",
+      "pd-error",
+      "isbn-9784480439659"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762833168",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762833168",
+      "https://www.chikumashobo.co.jp/product/9784480072351/",
+      "https://www.chikumashobo.co.jp/product/9784480439659/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480441065/"
+    ],
+    "reason": "学ぶ場の雰囲気を考える本から、失敗が起きる認知と環境の条件を分析する心理学の本へ替える。競技者の感情と注意に向き合う本、弱音を言葉にする本を残し、気持ちを受け止めることと後で原因を検討することを区別する構成にする。",
+    "reviewed": "2026-12-29"
+  },
+  "new-voice-on-reread": {
+    "before": [
+      "isbn-9784845920334",
+      "isbn-9784480441140",
+      "isbn-9784480440099"
+    ],
+    "after": [
+      "isbn-9784845920334",
+      "isbn-9784480441140",
+      "isbn-9784480440099"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845920334",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "https://www.chikumashobo.co.jp/product/9784480441140/",
+      "https://www.chikumashobo.co.jp/product/9784480440099/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "『再読だけが創造的な読書術である』も読み直す際の発見を考える候補。ただし既存の視点人物を変える小説技法、ささやかな振る舞いが余韻を残す短編、少女漫画を大人になって読み直す題材は、脇役に改めて目を向けたときの視点・言葉・表情を具体的に考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "saying-cannot-in-meeting": {
+    "before": [
+      "isbn-9784534058553",
+      "isbn-9784480439659",
+      "isbn-9784480685261"
+    ],
+    "after": [
+      "isbn-9784534058553",
+      "isbn-9784480439659",
+      "isbn-9784480685261"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784534058553",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784534058553",
+      "https://www.chikumashobo.co.jp/product/9784480439659/",
+      "https://www.chikumashobo.co.jp/product/9784480685261/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480072290/"
+    ],
+    "reason": "『対話をデザインする』は考えの違いを話し合う候補。既存は職場の問題を共同で具体化する手順、弱音を言える状態を考える絵と言葉、相手に意図が届く文章の組み立てで、できないと伝えた後に条件を共有する仕事の場と、発言する側の気持ちの両方を考えられるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "return-reading-a-sentence": {
+    "before": [
+      "isbn-9784480513779",
+      "isbn-9784480440679",
+      "isbn-9784480441140"
+    ],
+    "after": [
+      "isbn-9784480513779",
+      "isbn-9784480440679",
+      "isbn-9784480441140"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480513779/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480513779/",
+      "https://www.chikumashobo.co.jp/product/9784480440679/",
+      "https://www.chikumashobo.co.jp/product/9784480441140/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "『再読だけが創造的な読書術である』も同じ文章へ戻る理由を考える候補だが、既存は細部の響き合いを読み込む批評、読むたびに思い出すものが変わる読書随筆、何気ない台詞が読み返すと意味を帯びる短編。理解できない以外にも一文にとどまる理由を批評・体験・作品から検討できるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "stories-kids-dont-remember": {
+    "before": [
+      "ub-charm",
+      "isbn-9784480440099",
+      "isbn-9784774407715"
+    ],
+    "after": [
+      "ub-charm",
+      "isbn-9784480440099",
+      "isbn-9784774407715"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480437372/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480437372/",
+      "https://www.chikumashobo.co.jp/product/9784480440099/",
+      "https://www.hanmoto.com/bd/isbn/9784774407715"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910108285"
+    ],
+    "reason": "『本をたがやす』は年月を経て本に出会い直す読書随筆として候補。既存三冊は言葉が人の中に残る物語、幼い時の読書で強く印象に残った場面を再読する漫画、童謡や紙芝居の記憶をもとに創作する絵本作家の文章で、筋を忘れても残る言葉・絵・声を異なる形で考えられるため維持する。",
+    "reviewed": "2026-12-29"
   }
 }
