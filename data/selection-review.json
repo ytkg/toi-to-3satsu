@@ -1399,5 +1399,235 @@
     ],
     "reason": "既存「家を出てから、実家でしか通じない言葉があると気づくのはなぜ？」は家庭の内外で通じる語の差、「外国語で助けを求めるとき、正しい文より先に覚えたいのは何？」は切迫した場面で助けを求める問い。新着は言語を選び直す行為が相手との関係に与える意味。母語と出自、日本語と英語の表現、聞き手の負担という三つの異なる視点を揃えた。言語学に消えそうなことばを守れるのかも比較したが、言葉を存続させる社会的条件よりは、この場でどう話すかに焦点を合わせた。",
     "reviewed": "2026-12-29"
+  },
+  "004": {
+    "before": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "ua-mukoda-tokyo"
+    ],
+    "after": [
+      "isbn-9784924523555",
+      "a-mukoda-home",
+      "ua-mukoda-tokyo"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784924523555",
+      "https://www.shinchosha.co.jp/book/602103/",
+      "https://www.shinchosha.co.jp/book/610259/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910947037"
+    ],
+    "reason": "写真と日記で関係を追う『長い間』も記憶の題材だが、持ち物の発見という問いには着物の箪笥を開く取材、実物の食器や小物から日常を復元する写真・文章、品物を取り巻く昭和の街と習慣を読む評論が具体的。向田邦子関連の二冊は物自体と物の周囲にあった社会という視点を分けて保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "019": {
+    "before": [
+      "b-old-new-work",
+      "isbn-9784750361857",
+      "meal"
+    ],
+    "after": [
+      "b-old-new-work",
+      "isbn-9784750361857",
+      "meal"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105181/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/105181/",
+      "https://www.hanmoto.com/bd/isbn/9784750361857",
+      "https://www.shinchosha.co.jp/book/136351/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480424129/"
+    ],
+    "reason": "半隠退の暮らしを語る『人生を〈半分〉降りる』は効率主義から距離を取る候補。ただし既存の小規模出版の実践、AI時代の社会思想史、茶道の反復と季節という三冊なら、手間の価値と効率化の異なる関係を仕事・思想・生活の各場面で対照できる。",
+    "reviewed": "2026-12-29"
+  },
+  "026": {
+    "before": [
+      "b-my-father",
+      "isbn-9784101267715",
+      "isbn-9784907300081"
+    ],
+    "after": [
+      "b-my-father",
+      "isbn-9784101267715",
+      "isbn-9784907300081"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/351214/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/351214/",
+      "https://www.shinchosha.co.jp/book/126771/",
+      "https://www.hanmoto.com/bd/isbn/9784907300081"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440303/"
+    ],
+    "reason": "『明るい方へ』は両親の記録と娘の視点を照合するが、既存三冊は漫画家の父の個性的な習慣を見つめる日常、母娘の食い違う語り、母の晩年を通して自らを見つめる自伝という形式が異なる。親に似る嬉しさと怖さを親密さと自立の双方から考えられる。",
+    "reviewed": "2026-12-29"
+  },
+  "071": {
+    "before": [
+      "time",
+      "isbn-9784622096955",
+      "e-own-time"
+    ],
+    "after": [
+      "time",
+      "isbn-9784622096955",
+      "e-own-time"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/978-4-00-114127-6",
+      "https://www.hanmoto.com/bd/isbn/9784622096955",
+      "https://www.chikumashobo.co.jp/product/9784480439765/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/136351/"
+    ],
+    "reason": "茶道の季節や手順を味わう『日日是好日』も時間の候補だが、灰色の男の節約を描く童話、16世紀のモンテーニュを読み生き方を問う随筆、他者や本や記憶と共に過ごす詩人の文章という三冊が、時間を取り返すことと自分のものとして味わうことの違いをより広く考えさせる。",
+    "reviewed": "2026-12-29"
+  },
+  "094": {
+    "before": [
+      "isbn-9784762830525",
+      "c-witch",
+      "kind-to-self"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "c-witch",
+      "kind-to-self"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762830525",
+      "https://www.shinchosha.co.jp/book/125332/",
+      "https://www.chikumashobo.co.jp/product/9784480685155/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480077172/"
+    ],
+    "reason": "『自省のすすめ』も自分の過去の判断を考え直す候補。既存の転職研究は辞める選択を複数の経験から捉え、学校から離れた少女の物語は一時的な中断と決別を分け、セルフケアの本は負担の見極めを具体化するため、続けた長さだけで納得を決めない構成を保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "friendship-good-news-first": {
+    "before": [
+      "c-friendship",
+      "isbn-9784910693019",
+      "pd-bright-night"
+    ],
+    "after": [
+      "c-friendship",
+      "isbn-9784910693019",
+      "pd-bright-night"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/134922/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/134922/",
+      "https://www.hanmoto.com/bd/isbn/9784910693019",
+      "https://www.shinchosha.co.jp/book/123736/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784326299430"
+    ],
+    "reason": "『対話でゆるくサバイバル』も会話の場に参加する関係を考えるが、友人関係の多様さを描く小説、相手を決めつけず聴く技術、ラジオを介した日常の出会いを描く小説が、知らせの受け手を選ぶ理由により具体的につながる。",
+    "reviewed": "2026-12-29"
+  },
+  "walk-away-from-explanation": {
+    "before": [
+      "isbn-9784480513496",
+      "ud-reflection",
+      "isbn-9784911191019"
+    ],
+    "after": [
+      "isbn-9784480513496",
+      "ud-reflection",
+      "isbn-9784911191019"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480513496/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480513496/",
+      "https://www.chikumashobo.co.jp/product/9784480077172/",
+      "https://www.hanmoto.com/bd/isbn/9784911191019"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684981/"
+    ],
+    "reason": "『ぼっちのままで居場所を見つける』は一人でいる自由を社会から考える候補。説明すること自体の限界を言語哲学から考え、自分で判断を考え直す実践を読み、五人の女性の語りに他人の視線から距離を置く生き方を見る既存三冊は、他人への弁明と自己理解を区別できる。",
+    "reviewed": "2026-12-29"
+  },
+  "family-ordinary-record": {
+    "before": [
+      "isbn-9784910947037",
+      "ua-mukoda-tokyo",
+      "isbn-9784480440303"
+    ],
+    "after": [
+      "isbn-9784910947037",
+      "ua-mukoda-tokyo",
+      "isbn-9784480440303"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784910947037",
+      "https://www.shinchosha.co.jp/book/610259/",
+      "https://www.chikumashobo.co.jp/product/9784480440303/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/351214/"
+    ],
+    "reason": "『ぼくのお父さん』は日常の父の習慣を漫画で残す点で候補だが、伯母と甥の日常を十年にわたり追う写真と日記、昭和の買い物先や街を再構成する評論、母が残した日記と後年の娘の文章が、日付のある生活記録を後年読む三種類の手がかりを共に示す。",
+    "reviewed": "2026-12-29"
+  },
+  "friendship-by-quietness": {
+    "before": [
+      "isbn-9784101058375",
+      "isbn-9784480684981",
+      "isbn-9784877233396"
+    ],
+    "after": [
+      "isbn-9784101058375",
+      "isbn-9784480684981",
+      "isbn-9784877233396"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105837/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/105837/",
+      "https://www.chikumashobo.co.jp/product/9784480684981/",
+      "https://www.hanmoto.com/bd/isbn/9784877233396"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/135913/"
+    ],
+    "reason": "『キッチン』も同居と孤独を題材にするが、一緒に飲食する時間のエッセイ、孤独と孤立を区別する文化批評、猫との非言語的な共同生活のエッセイという三冊なら、沈黙に同調を要求しない関係を身近な場面と社会的な視点から考えられる。",
+    "reviewed": "2026-12-29"
+  },
+  "keep-book-after-reading": {
+    "before": [
+      "isbn-9784480440891",
+      "isbn-9784861827877",
+      "isbn-9784910108117"
+    ],
+    "after": [
+      "isbn-9784480440891",
+      "isbn-9784861827877",
+      "isbn-9784910108117"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480440891/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480440891/",
+      "https://www.hanmoto.com/bd/isbn/9784861827877",
+      "https://www.hanmoto.com/bd/isbn/9784910108117"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480439765/"
+    ],
+    "reason": "『自分の時間へ』は本と記憶を共にすることを考えるより広い候補。既存の積読の技術、十六年にわたる書評の集成、本を巡る書評・読書論集は、未読・再読・他者との本の関係をそれぞれ扱い、本を所有する価値を読了だけで決めないという問いに直接結びつく。",
+    "reviewed": "2026-12-29"
   }
 }
