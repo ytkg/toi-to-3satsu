@@ -1012,6 +1012,10 @@
       {
         "id": "bookshop-handwritten-recommendation",
         "text": "本屋で、売上ランキングと店員の手書きのおすすめでは、何を頼りに本を選ぶ？"
+      },
+      {
+        "id": "language-switch-changes-distance",
+        "text": "伝える内容は同じでも、話す言語が変わると、相手との距離も変わる？"
       }
     ]
   },

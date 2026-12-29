@@ -1459,6 +1459,11 @@
       "reading",
       "neighborhood-shops",
       "decision"
+    ],
+    "language-switch-changes-distance": [
+      "language",
+      "language-study",
+      "dialogue"
     ]
   },
   "books": {
