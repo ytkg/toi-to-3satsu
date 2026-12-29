@@ -2020,5 +2020,235 @@
     ],
     "reason": "『ケアの倫理』は支援する人とされる人の責任を考える候補。既存の親密圏とケア労働の研究、独居高齢者の住まいのルポ、孤独を否定せず社会の孤立を考える本は、親族に限らない緊急連絡先という具体的な制度と関係を、社会的条件・住む場所・友人との距離から捉えるため維持する。",
     "reviewed": "2026-12-29"
+  },
+  "063": {
+    "before": [
+      "isbn-9784907349363",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "after": [
+      "isbn-9784907349363",
+      "e-proust",
+      "ud-letters-family"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784907349363",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784907349363",
+      "https://www.shinchosha.co.jp/book/591003/",
+      "https://www.shinchosha.co.jp/book/355361/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784000245517"
+    ],
+    "reason": "写真と記憶の関係を扱う『百の太陽／百の鏡』も候補だが、写真がない日を思い出す問いには家族や友人の記憶を言葉にする井坂洋子の随筆、味覚から記憶が戻るプルースト、家庭料理を通じた家族の記録が、言葉・感覚・手の作業からそれぞれ手がかりを示すため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "taste-we-stop": {
+    "before": [
+      "ua-daywalk",
+      "isbn-9784540201141",
+      "pa-localtaste"
+    ],
+    "after": [
+      "ua-daywalk",
+      "isbn-9784540201141",
+      "pa-localtaste"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/105831/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/105831/",
+      "https://www.hanmoto.com/bd/isbn/9784540201141",
+      "https://www.shinchosha.co.jp/book/306474/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480438256/"
+    ],
+    "reason": "食事の日々を振り返る『箸もてば』も記憶から味を考える候補。既存三冊は食の好みにまつわる人目と言葉、子どものころの食卓の記憶、地域で育った料理と生活という異なる側面を扱っており、味覚だけが変化したと決めつけない今回の問いにより具体的につながる。",
+    "reviewed": "2026-12-29"
+  },
+  "gift-returned-tag": {
+    "before": [
+      "give",
+      "friend",
+      "isbn-9784788516182"
+    ],
+    "after": [
+      "give",
+      "friend",
+      "isbn-9784788516182"
+    ],
+    "source": "https://api.openbd.jp/v1/get?isbn=9784480091994",
+    "sources": [
+      "https://api.openbd.jp/v1/get?isbn=9784480091994",
+      "https://www.chikumashobo.co.jp/product/9784480687807/",
+      "https://www.hanmoto.com/bd/isbn/9784788516182"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440488/"
+    ],
+    "reason": "人間関係の距離を考える『人間関係を半分降りる』も相手へ判断を委ねる候補だが、贈与の返礼、親しさと適切な距離、選択肢や既定設定が判断に及ぼす影響という既存三冊が、贈る側と受け取る側の関係に交換可能という条件が加わる意味を異なる視点で説明できるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "rules-from-my-last-job": {
+    "before": [
+      "isbn-9784762830525",
+      "ub-toyota-shopfloor",
+      "b-old-new-work"
+    ],
+    "after": [
+      "isbn-9784762830525",
+      "ub-toyota-shopfloor",
+      "b-old-new-work"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784762830525",
+      "https://www.shinchosha.co.jp/book/610768/",
+      "https://www.shinchosha.co.jp/book/105181/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784534058553"
+    ],
+    "reason": "職場の問題を現場の面談で解決する実践書も新しい職場で学ぶ候補。既存は転職経験者の仕事観の研究、トヨタでの現場改善の実例、以前のものを現在の仕事として考える出版の随筆。仕事観・手順・価値の三つを分け、前職の成功をそのまま移しにくい理由を考えられるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "practice-and-pressure": {
+    "before": [
+      "pd-error",
+      "isbn-9784762833168",
+      "isbn-9784480684141"
+    ],
+    "after": [
+      "pd-error",
+      "isbn-9784762833168",
+      "isbn-9784480684141"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480072351/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480072351/",
+      "https://www.hanmoto.com/bd/isbn/9784762833168",
+      "https://www.chikumashobo.co.jp/product/9784480684141/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480077301/"
+    ],
+    "reason": "『読書思考トレーニング』は読む知識を出力に使う練習を扱う候補だが、本番の条件が練習と違う問いでは認知的なエラー、競技でプレッシャーを抱えながら注意を向ける方法、会話に使う英語を練習する方法の方が具体的な状況に即しているため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "footnotes-that-open-a-door": {
+    "before": [
+      "b-translation",
+      "e-proust",
+      "isbn-9784622098805"
+    ],
+    "after": [
+      "b-translation",
+      "e-proust",
+      "isbn-9784622098805"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480683236/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480683236/",
+      "https://www.shinchosha.co.jp/book/591003/",
+      "https://www.hanmoto.com/bd/isbn/9784622098805"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480816825/"
+    ],
+    "reason": "『再読だけが創造的な読書術である』は読み直しで新たな発見をする候補だが、既存の翻訳と語感、細部が記憶を呼び戻す小説、作品を一文ずつ訳して解説する読解の案内は、本文を中断して得た知識が戻ったときどんな意味を持つかを考える三種類の題材になるため維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "wash-for-return": {
+    "before": [
+      "pa-housework",
+      "kind-to-self",
+      "isbn-9784910686066"
+    ],
+    "after": [
+      "pa-housework",
+      "kind-to-self",
+      "isbn-9784910686066"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/313872/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/313872/",
+      "https://www.chikumashobo.co.jp/product/9784480685155/",
+      "https://www.hanmoto.com/bd/isbn/9784910686066"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784910512266"
+    ],
+    "reason": "少しずつ部屋と心を整える『スモールフィット片づけ』も小さな準備の候補。既存三冊は台所の前後の家事、未来の自分を気遣うセルフケア、材料や調理を工夫し手間を減らす実践で、帰宅してからの負担を先に減らす意味を台所の作業と自分の気持ちから考えられるので維持する。",
+    "reviewed": "2026-12-29"
+  },
+  "chores-after-moving-in": {
+    "before": [
+      "isbn-9784861871139",
+      "isbn-9784101267715",
+      "isbn-9784910693019"
+    ],
+    "after": [
+      "isbn-9784861871139",
+      "pa-housework",
+      "isbn-9784910693019"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784861871139",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784861871139",
+      "https://www.shinchosha.co.jp/book/313872/",
+      "https://www.hanmoto.com/bd/isbn/9784910693019"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/126771/"
+    ],
+    "reason": "母娘の認識の違いを描いた小説から、毎日の家事の実際を扱う随筆へ替える。一緒に暮らして知る見えない仕事そのものを例から考えられるようにし、ケア労働の研究と負担を言葉にして話す技術を残す。両版を同日の在庫、書影、出典から比較した。",
+    "reviewed": "2026-12-29"
+  },
+  "how-to-help-across-days": {
+    "before": [
+      "isbn-9784911495001",
+      "isbn-9784480077394",
+      "isbn-9784480440303"
+    ],
+    "after": [
+      "isbn-9784911495001",
+      "isbn-9784480077394",
+      "isbn-9784480440303"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784911495001",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784911495001",
+      "https://www.chikumashobo.co.jp/product/9784480077394/",
+      "https://www.chikumashobo.co.jp/product/9784480440303/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784004320012"
+    ],
+    "reason": "『ケアの倫理』も支援を継続する責任を問う候補。ただし既存の福祉の現場記録、単身高齢者の住宅と制度の取材、親子の記録から小さな支えを読み直す本は、翌日の具体的な困りごとを本人・制度・家族の視点から捉えるため保持する。",
+    "reviewed": "2026-12-29"
+  },
+  "name-what-you-like": {
+    "before": [
+      "ub-fashion",
+      "isbn-9784865280418",
+      "isbn-9784480077271"
+    ],
+    "after": [
+      "ub-fashion",
+      "isbn-9784865280418",
+      "isbn-9784480077271"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480684936/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480684936/",
+      "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "https://www.chikumashobo.co.jp/product/9784480077271/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784000245517"
+    ],
+    "reason": "『百の太陽／百の鏡』は写真によって関心を示す候補だが、既存は服そのものを見せる具体的な例、食・音楽・ことばが使われた生活場面、形容詞で特徴を切り分ける方法を扱う。抽象的な好きという語に具体物と場面を加え、伝える方法を考える構成が有効なため維持する。",
+    "reviewed": "2026-12-29"
   }
 }
